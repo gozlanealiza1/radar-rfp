@@ -1,6 +1,64 @@
 [
  {
   "score": 3,
+  "id": "TED:833737-2026",
+  "source": "TED",
+  "ref": "833737-2026",
+  "titre": "Pologne – Micros et haut-parleurs – Wynajem infrastruktury technicznej wraz z obsługą na wydarzenia programowe realizowane w Centrum Nauki Kopernik",
+  "acheteur": "Centrum Nauki Kopernik",
+  "pays": "POL",
+  "publie": "2026-12-01",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/833737-2026",
+  "type": "Attribution",
+  "cpv": [
+   "32340000",
+   "32342000",
+   "32343000",
+   "38652100",
+   "31500000",
+   "32333000",
+   "39150000",
+   "64228000"
+  ],
+  "pourquoi": [
+   "CPV 64228100",
+   "CPV 64228000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 3,
+  "id": "TED:834942-2026",
+  "source": "TED",
+  "ref": "834942-2026",
+  "titre": "Espagne – Retransmission de programmes de radio – Radio y televisión municipales Bailén",
+  "acheteur": "Alcaldía del Ayuntamiento de Bailén",
+  "pays": "ESP",
+  "publie": "2026-12-01",
+  "date_limite": "2027-01-04",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/834942-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64228200",
+   "92221000",
+   "64228200",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 64228200"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 3,
   "id": "TED:828517-2026",
   "source": "TED",
   "ref": "828517-2026",
@@ -138,7 +196,185 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-11-30"
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzZSdEpyMDFZOHhONllLM1lEdHRaZUdxOWNxQllNU2pfMlJlak5JVmR5RGxwcXdpZ0VVQXlxQnowU3dXbEdrci1jVjJHcVlHeUppUWd2NDQ5RXVRVTZsck9tWmRYSUEwYXpHcWJtM1l5M1lZSE5USURycU1pdUFkNm5RRHZPbFJFSDE0LWJTUVVERGdfQWNiXzZRMmwyZ0d4VEliMnlR?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzZSdEpyMDFZOHhONllLM1lEdHRaZUdxOWNxQllNU2pfMlJlak5JVmR5RGxwcXdpZ0VVQXlxQnowU3dXbEdrci1jVjJHcVlHeUppUWd2NDQ5RXVRVTZsck9tWmRYSUEwYXpHcWJtM1l5M1lZSE5USURycU1pdUFkNm5RRHZPbFJFSDE0LWJTUVVERGdfQWNiXzZRMmwyZ0d4VEliMnlR?oc=5",
+  "titre": "ICC RELEASES INVITATION TO TENDER FOR AUSTRALIA MEDIA RIGHTS - ICC",
+  "acheteur": "ICC",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzZSdEpyMDFZOHhONllLM1lEdHRaZUdxOWNxQllNU2pfMlJlak5JVmR5RGxwcXdpZ0VVQXlxQnowU3dXbEdrci1jVjJHcVlHeUppUWd2NDQ5RXVRVTZsck9tWmRYSUEwYXpHcWJtM1l5M1lZSE5USURycU1pdUFkNm5RRHZPbFJFSDE0LWJTUVVERGdfQWNiXzZRMmwyZ0d4VEliMnlR?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : beIN \"invitation to tender\""
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmFGenBWTUhaVmJzSEt4WkpzdUJGZThRT1ZQamNVR1lLRU10dmhjYWZ6d3I4bVpJZUlMMXV6azJkSzRyWkdxMWh5emJwN2NpNDFLNWZoeldIVlE5LVZXYzB0NmsyWnp0bDcwbXVNUXFyZ1AyMGhvM0ptSy1RYnEzQXFJa3pjcFpXWkhacHBUUzZ0RGZDVndWdWpqY3VCWFRheFZsbjA3eGZVR3Jl?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmFGenBWTUhaVmJzSEt4WkpzdUJGZThRT1ZQamNVR1lLRU10dmhjYWZ6d3I4bVpJZUlMMXV6azJkSzRyWkdxMWh5emJwN2NpNDFLNWZoeldIVlE5LVZXYzB0NmsyWnp0bDcwbXVNUXFyZ1AyMGhvM0ptSy1RYnEzQXFJa3pjcFpXWkhacHBUUzZ0RGZDVndWdWpqY3VCWFRheFZsbjA3eGZVR3Jl?oc=5",
+  "titre": "ICC opens tender for media rights in Australia for 2028 to 2031 across four packages - MediaBrief",
+  "acheteur": "MediaBrief",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmFGenBWTUhaVmJzSEt4WkpzdUJGZThRT1ZQamNVR1lLRU10dmhjYWZ6d3I4bVpJZUlMMXV6azJkSzRyWkdxMWh5emJwN2NpNDFLNWZoeldIVlE5LVZXYzB0NmsyWnp0bDcwbXVNUXFyZ1AyMGhvM0ptSy1RYnEzQXFJa3pjcFpXWkhacHBUUzZ0RGZDVndWdWpqY3VCWFRheFZsbjA3eGZVR3Jl?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : beIN \"invitation to tender\""
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 1,
+  "id": "Presse:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkVSTkxXOENpWnpzMmxjNWNDd1JVbW9tbnJ5VTBxX2t6ci1ZQkh3cjZadTl3RlNHR2FMWWFjcGlaNUVmbGdpWGNuVUVxdDhNWW5KNEZTMjBqR3pMbFg0MWFPUEZxM3JiQlVKRS1FUldpWVluU1J2Q1pQSVJyMkVmZ3BhbVVYUTdHN3l4RVA5X1VJaTZBNnQtVGozaHU4ZXFpZ3hKWWIyeVpocFdRVVpOWHFNVU1hU1Q5dzFN?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkVSTkxXOENpWnpzMmxjNWNDd1JVbW9tbnJ5VTBxX2t6ci1ZQkh3cjZadTl3RlNHR2FMWWFjcGlaNUVmbGdpWGNuVUVxdDhNWW5KNEZTMjBqR3pMbFg0MWFPUEZxM3JiQlVKRS1FUldpWVluU1J2Q1pQSVJyMkVmZ3BhbVVYUTdHN3l4RVA5X1VJaTZBNnQtVGozaHU4ZXFpZ3hKWWIyeVpocFdRVVpOWHFNVU1hU1Q5dzFN?oc=5",
+  "titre": "Qatar's beIN Sports submits highest bid for Turkey soccer broadcast rights - Reuters",
+  "acheteur": "Reuters",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkVSTkxXOENpWnpzMmxjNWNDd1JVbW9tbnJ5VTBxX2t6ci1ZQkh3cjZadTl3RlNHR2FMWWFjcGlaNUVmbGdpWGNuVUVxdDhNWW5KNEZTMjBqR3pMbFg0MWFPUEZxM3JiQlVKRS1FUldpWVluU1J2Q1pQSVJyMkVmZ3BhbVVYUTdHN3l4RVA5X1VJaTZBNnQtVGozaHU4ZXFpZ3hKWWIyeVpocFdRVVpOWHFNVU1hU1Q5dzFN?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "beIN"
+  ],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 1,
+  "id": "Presse:https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUJMYTlmV2Q0b0Q4el9TVjFFYXBPZXZBeVlKZm85UUx3YkdyaGMzZUFnc214eko0ZFJLOVdteVQzNVVBckdEMVNxRmU3VE5oalQ2cERaNVZFMXZ5Z05nY2FNTjdHc3I0emdHdEM5QnBoZER5MG00eURYTWtIS0cyRTEzamN4RjM1SVFJVFYxa3RDZG9ZLW9FWUpXSWdRZjNsZ0pKcW5BR2RQeHpUNlVn0gG0AUFVX3lxTE1zd2I4MzNpN3lfV2dwR2lIdjFaSkJDd0d4S09GcmozaENqNDdsbldwTWRzcUxBMkFRXzNCVm5NeGlpT0dKTE9ma0tMa0hpMk9LeEtVNFBzdDZqOVFmb2lWWEFzYV9lZndPeWpIc3VCck5XeWxPS3E3ZGlfaGU4c0pfZFF3eVNna3pEcWNGWVZieXZxS3hVbXNqdjJPQk9YYUdLaHJWMnU4eHFUSnRWNmdDc2I1cg?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUJMYTlmV2Q0b0Q4el9TVjFFYXBPZXZBeVlKZm85UUx3YkdyaGMzZUFnc214eko0ZFJLOVdteVQzNVVBckdEMVNxRmU3VE5oalQ2cERaNVZFMXZ5Z05nY2FNTjdHc3I0emdHdEM5QnBoZER5MG00eURYTWtIS0cyRTEzamN4RjM1SVFJVFYxa3RDZG9ZLW9FWUpXSWdRZjNsZ0pKcW5BR2RQeHpUNlVn0gG0AUFVX3lxTE1zd2I4MzNpN3lfV2dwR2lIdjFaSkJDd0d4S09GcmozaENqNDdsbldwTWRzcUxBMkFRXzNCVm5NeGlpT0dKTE9ma0tMa0hpMk9LeEtVNFBzdDZqOVFmb2lWWEFzYV9lZndPeWpIc3VCck5XeWxPS3E3ZGlfaGU4c0pfZFF3eVNna3pEcWNGWVZieXZxS3hVbXNqdjJPQk9YYUdLaHJWMnU4eHFUSnRWNmdDc2I1cg?oc=5",
+  "titre": "beIN Sports retains Turkish football broadcast rights with $342M bid | Daily Sabah - Daily Sabah",
+  "acheteur": "Daily Sabah",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUJMYTlmV2Q0b0Q4el9TVjFFYXBPZXZBeVlKZm85UUx3YkdyaGMzZUFnc214eko0ZFJLOVdteVQzNVVBckdEMVNxRmU3VE5oalQ2cERaNVZFMXZ5Z05nY2FNTjdHc3I0emdHdEM5QnBoZER5MG00eURYTWtIS0cyRTEzamN4RjM1SVFJVFYxa3RDZG9ZLW9FWUpXSWdRZjNsZ0pKcW5BR2RQeHpUNlVn0gG0AUFVX3lxTE1zd2I4MzNpN3lfV2dwR2lIdjFaSkJDd0d4S09GcmozaENqNDdsbldwTWRzcUxBMkFRXzNCVm5NeGlpT0dKTE9ma0tMa0hpMk9LeEtVNFBzdDZqOVFmb2lWWEFzYV9lZndPeWpIc3VCck5XeWxPS3E3ZGlfaGU4c0pfZFF3eVNna3pEcWNGWVZieXZxS3hVbXNqdjJPQk9YYUdLaHJWMnU4eHFUSnRWNmdDc2I1cg?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "beIN"
+  ],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 1,
+  "id": "Presse:https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnFwazhnb0c1TmQ5cTdPZXVLLThfWkJnYWZfeUNFMkpYWXZDU0dEa0hQaXQ5MUFRZWNqczNhUmtOMzZzOXp5Wnc3VU1Gb19qbmR0TlRkQ2M5a19wRURGRTBLZTY3QThUXzRKd1gyR1dBemk3NkxaNlpPbFloUTJEODM3MEZCanBJOC1mcXJSSGtEZlpwd1ZQSjg0Q3h5SWQtOGNrUjVtdGlCZTJBTWdobEpuVXBwUmJCcHY3M0lSalViT3JtVzYyd1g4UzR5Q2FYT3fSAdIBQVVfeXFMTkZxcGs4Z29HNU5kOXE3T2V1Sy04X1pCZ2FmX3lDRTJKWFl2Q1NHRGtIUGl0OTFBUWVjanMzYVJrTjM2czl6eVp3N1VNRm9fam5kdE5UZENjOWtfcEVERkUwS2U2N0E4VF80SndYMkdXQXppNzZMWjZaT2xZaFEyRDgzNzBGQmpwSTgtZnFyUkhrRGZacHdWUEo4NEN4eUlkLThja1I1bXRpQmUyQU1naGxKblVwcFJiQnB2NzNJUmpVYk9ybVc2MndYOFM0eUNhWE93?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnFwazhnb0c1TmQ5cTdPZXVLLThfWkJnYWZfeUNFMkpYWXZDU0dEa0hQaXQ5MUFRZWNqczNhUmtOMzZzOXp5Wnc3VU1Gb19qbmR0TlRkQ2M5a19wRURGRTBLZTY3QThUXzRKd1gyR1dBemk3NkxaNlpPbFloUTJEODM3MEZCanBJOC1mcXJSSGtEZlpwd1ZQSjg0Q3h5SWQtOGNrUjVtdGlCZTJBTWdobEpuVXBwUmJCcHY3M0lSalViT3JtVzYyd1g4UzR5Q2FYT3fSAdIBQVVfeXFMTkZxcGs4Z29HNU5kOXE3T2V1Sy04X1pCZ2FmX3lDRTJKWFl2Q1NHRGtIUGl0OTFBUWVjanMzYVJrTjM2czl6eVp3N1VNRm9fam5kdE5UZENjOWtfcEVERkUwS2U2N0E4VF80SndYMkdXQXppNzZMWjZaT2xZaFEyRDgzNzBGQmpwSTgtZnFyUkhrRGZacHdWUEo4NEN4eUlkLThja1I1bXRpQmUyQU1naGxKblVwcFJiQnB2NzNJUmpVYk9ybVc2MndYOFM0eUNhWE93?oc=5",
+  "titre": "Qatar's beIN Sports submits highest bid for Turkey soccer broadcast rights - Devdiscourse",
+  "acheteur": "Devdiscourse",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnFwazhnb0c1TmQ5cTdPZXVLLThfWkJnYWZfeUNFMkpYWXZDU0dEa0hQaXQ5MUFRZWNqczNhUmtOMzZzOXp5Wnc3VU1Gb19qbmR0TlRkQ2M5a19wRURGRTBLZTY3QThUXzRKd1gyR1dBemk3NkxaNlpPbFloUTJEODM3MEZCanBJOC1mcXJSSGtEZlpwd1ZQSjg0Q3h5SWQtOGNrUjVtdGlCZTJBTWdobEpuVXBwUmJCcHY3M0lSalViT3JtVzYyd1g4UzR5Q2FYT3fSAdIBQVVfeXFMTkZxcGs4Z29HNU5kOXE3T2V1Sy04X1pCZ2FmX3lDRTJKWFl2Q1NHRGtIUGl0OTFBUWVjanMzYVJrTjM2czl6eVp3N1VNRm9fam5kdE5UZENjOWtfcEVERkUwS2U2N0E4VF80SndYMkdXQXppNzZMWjZaT2xZaFEyRDgzNzBGQmpwSTgtZnFyUkhrRGZacHdWUEo4NEN4eUlkLThja1I1bXRpQmUyQU1naGxKblVwcFJiQnB2NzNJUmpVYk9ybVc2MndYOFM0eUNhWE93?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "beIN"
+  ],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDJOX1RNVEh2ZXB3d3k5RUY5ZFRvOHdZY0tvZC1ZSnhCS1FEOVAyVC1vRXlJMzdtS25ZaTlvLUd4RnZISUg2N0pqSUwxWU1XenhocnlHM0ExeEpWTlZBRG5zTTRIckFnY1Bld013eGpiQnVqWlphSW1telFJaXFnMEg0RHo4RzRFTzl1QTAtYjJ3UkM1S2p4SkMxeFYxcmJyZUFvT3BPWGJYZVFTOHh4Sw?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDJOX1RNVEh2ZXB3d3k5RUY5ZFRvOHdZY0tvZC1ZSnhCS1FEOVAyVC1vRXlJMzdtS25ZaTlvLUd4RnZISUg2N0pqSUwxWU1XenhocnlHM0ExeEpWTlZBRG5zTTRIckFnY1Bld013eGpiQnVqWlphSW1telFJaXFnMEg0RHo4RzRFTzl1QTAtYjJ3UkM1S2p4SkMxeFYxcmJyZUFvT3BPWGJYZVFTOHh4Sw?oc=5",
+  "titre": "beIN Media wins Turkish Super Lig broadcasting tender with $340M bid - Türkiye Today",
+  "acheteur": "Türkiye Today",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDJOX1RNVEh2ZXB3d3k5RUY5ZFRvOHdZY0tvZC1ZSnhCS1FEOVAyVC1vRXlJMzdtS25ZaTlvLUd4RnZISUg2N0pqSUwxWU1XenhocnlHM0ExeEpWTlZBRG5zTTRIckFnY1Bld013eGpiQnVqWlphSW1telFJaXFnMEg0RHo4RzRFTzl1QTAtYjJ3UkM1S2p4SkMxeFYxcmJyZUFvT3BPWGJYZVFTOHh4Sw?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : beIN tender broadcast"
+  ],
+  "comptes": [
+   "beIN"
+  ],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMiekFVX3lxTE5UUEU5bUJjclJHdmJDdlEwZ1J2RV83YTk0MnVsTkF4Mm9Bcm1FNy1UV3ExbkFsaVF6RG85amY2V2FDN1NMSlR0eDg2UksxSVBnU3Joa3I1REpRdEU5aUc3anJ0YTNEbWNkTmNQSXo3QVpWNnlFU2VBNWJn?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UUEU5bUJjclJHdmJDdlEwZ1J2RV83YTk0MnVsTkF4Mm9Bcm1FNy1UV3ExbkFsaVF6RG85amY2V2FDN1NMSlR0eDg2UksxSVBnU3Joa3I1REpRdEU5aUc3anJ0YTNEbWNkTmNQSXo3QVpWNnlFU2VBNWJn?oc=5",
+  "titre": "beIN Media Group Retains Süper Lig Rights With $342M Bid - ShiftDelete.Net",
+  "acheteur": "ShiftDelete.Net",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UUEU5bUJjclJHdmJDdlEwZ1J2RV83YTk0MnVsTkF4Mm9Bcm1FNy1UV3ExbkFsaVF6RG85amY2V2FDN1NMSlR0eDg2UksxSVBnU3Joa3I1REpRdEU5aUc3anJ0YTNEbWNkTmNQSXo3QVpWNnlFU2VBNWJn?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : beIN tender broadcast"
+  ],
+  "comptes": [
+   "beIN"
+  ],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-01"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd25vTVlDM2tnRGdfTHV5c2xOOWNUSHpzVHp6UzdwdGJtWFc1Q2pMUGdjajIwbVd1WmNJa21fNXdfVUdKNmFQSGRKZEpPa19uUm8wa1ZjMlFWTkF5UWI5bjNfMFFkc014di1DRnBfVGNHNHQ1X0NXekcxb0pmRWlpb1FaeHpDdXVmY0VLM2lPV0cxek03anotZ0pmUVNUVEt0d0YtRGE3N0ttNnR2bHBrNmdjS0l3N3FyVTNVcTd2ZGxxU3NQb1RnMFZaS0VWdm5WVXJXd1ljMGU?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd25vTVlDM2tnRGdfTHV5c2xOOWNUSHpzVHp6UzdwdGJtWFc1Q2pMUGdjajIwbVd1WmNJa21fNXdfVUdKNmFQSGRKZEpPa19uUm8wa1ZjMlFWTkF5UWI5bjNfMFFkc014di1DRnBfVGNHNHQ1X0NXekcxb0pmRWlpb1FaeHpDdXVmY0VLM2lPV0cxek03anotZ0pmUVNUVEt0d0YtRGE3N0ttNnR2bHBrNmdjS0l3N3FyVTNVcTd2ZGxxU3NQb1RnMFZaS0VWdm5WVXJXd1ljMGU?oc=5",
+  "titre": "‘The World Before’ review: A remote Korean island plays host to tender coming-of-age romance - Screen Daily",
+  "acheteur": "Screen Daily",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd25vTVlDM2tnRGdfTHV5c2xOOWNUSHpzVHp6UzdwdGJtWFc1Q2pMUGdjajIwbVd1WmNJa21fNXdfVUdKNmFQSGRKZEpPa19uUm8wa1ZjMlFWTkF5UWI5bjNfMFFkc014di1DRnBfVGNHNHQ1X0NXekcxb0pmRWlpb1FaeHpDdXVmY0VLM2lPV0cxek03anotZ0pmUVNUVEt0d0YtRGE3N0ttNnR2bHBrNmdjS0l3N3FyVTNVcTd2ZGxxU3NQb1RnMFZaS0VWdm5WVXJXd1ljMGU?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-01"
  },
  {
   "score": 0,
@@ -1109,6 +1345,27 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-11-18"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpS3Q3ZXNzMkxtMVI4U09UYTlpanJDT3JPVVNueFVlcTVaS2wtZk9Ld0s1Yk1JMzZFWXB3NnQ1Tlg5Qzhrc0RNM3A0NVFjOFE?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpS3Q3ZXNzMkxtMVI4U09UYTlpanJDT3JPVVNueFVlcTVaS2wtZk9Ld0s1Yk1JMzZFWXB3NnQ1Tlg5Qzhrc0RNM3A0NVFjOFE?oc=5",
+  "titre": "Serie A opens Coppa Italia rights tender with expanded 32-team Serie C format option - 懂球帝",
+  "acheteur": "懂球帝",
+  "pays": "",
+  "publie": "2026-11-12",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpS3Q3ZXNzMkxtMVI4U09UYTlpanJDT3JPVVNueFVlcTVaS2wtZk9Ld0s1Yk1JMzZFWXB3NnQ1Tlg5Qzhrc0RNM3A0NVFjOFE?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-01"
  },
  {
   "score": 3,
