@@ -22,8 +22,8 @@
    "64228000"
   ],
   "pourquoi": [
-   "CPV 64228100",
-   "CPV 64228000"
+   "CPV 64228000",
+   "CPV 64228100"
   ],
   "comptes": [],
   "nature": "rfp",
@@ -166,37 +166,6 @@
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-11-30"
- },
- {
-  "score": 3,
-  "id": "TED:831344-2026",
-  "source": "TED",
-  "ref": "831344-2026",
-  "titre": "Tchéquie – Services de publicité – DNS – Zajištění mediálního prostoru na propagaci prevence",
-  "acheteur": "Zdravotní pojišťovna ministerstva vnitra České republiky",
-  "pays": "CZE",
-  "publie": "2026-11-30",
-  "date_limite": "",
-  "lien": "https://ted.europa.eu/fr/notice/-/detail/831344-2026",
-  "type": "Avis de marché",
-  "cpv": [
-   "79341000",
-   "79341400",
-   "79341000",
-   "79341000",
-   "79341000",
-   "79341000",
-   "79341000",
-   "79341000"
-  ],
-  "pourquoi": [
-   "CPV 92220000",
-   "CPV 92210000"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-01"
  },
  {
   "score": 0,
@@ -375,6 +344,37 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-01"
+ },
+ {
+  "score": 3,
+  "id": "TED:831344-2026",
+  "source": "TED",
+  "ref": "831344-2026",
+  "titre": "Tchéquie – Services de publicité – DNS – Zajištění mediálního prostoru na propagaci prevence",
+  "acheteur": "Zdravotní pojišťovna ministerstva vnitra České republiky",
+  "pays": "CZE",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/831344-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "79341000",
+   "79341400",
+   "79341000",
+   "79341000",
+   "79341000",
+   "79341000",
+   "79341000",
+   "79341000"
+  ],
+  "pourquoi": [
+   "CPV 92220000",
+   "CPV 92210000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-02"
  },
  {
   "score": 0,
