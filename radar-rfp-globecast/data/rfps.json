@@ -1,6 +1,198 @@
 [
  {
   "score": 3,
+  "id": "TED:840951-2026",
+  "source": "TED",
+  "ref": "840951-2026",
+  "titre": "Espagne – Services de télévision – Servicios técnicos de desarrollo de software, así como la operación sobre el mismo en producciones audiovisuales",
+  "acheteur": "Grupo Euskal Irrati Telebista - Departamento de Producción de ETB",
+  "pays": "ESP",
+  "publie": "2026-12-03",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/840951-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92220000",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-03"
+ },
+ {
+  "score": 3,
+  "id": "TED:841066-2026",
+  "source": "TED",
+  "ref": "841066-2026",
+  "titre": "France – Retransmission de programmes de télévision – Distribution of France 24 and RFI in North America and in Latin America",
+  "acheteur": "France Médias Monde SA",
+  "pays": "FRA",
+  "publie": "2026-12-03",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/841066-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64228100",
+   "64228100",
+   "64228100",
+   "64228100"
+  ],
+  "pourquoi": [
+   "CPV 64228100"
+  ],
+  "comptes": [
+   "France Médias Monde"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-03"
+ },
+ {
+  "score": 3,
+  "id": "TED:841593-2026",
+  "source": "TED",
+  "ref": "841593-2026",
+  "titre": "Espagne – Services de télévision – Servicios técnicos especializados de desarrollo de software, adaptación de gráficos y servicio de realidad aumentada/ realidad virtual, así como la operación sobre los mismos en producciones audiovisuales para elecciones y eventos similares",
+  "acheteur": "Grupo Euskal Irrati Telebista - Departamento de Producción de ETB",
+  "pays": "ESP",
+  "publie": "2026-12-03",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/841593-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92220000",
+   "92220000",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-03"
+ },
+ {
+  "score": 4,
+  "id": "TED:841934-2026",
+  "source": "TED",
+  "ref": "841934-2026",
+  "titre": "Espagne – Retransmission de programmes de télévision et de radio – Difusión de un canal de RTVE en el 2º multiplex autonómico de Cataluña",
+  "acheteur": "Compras de la Corporación de Radio y Televisión Española S.A.",
+  "pays": "ESP",
+  "publie": "2026-12-03",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/841934-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64228000",
+   "64228000"
+  ],
+  "pourquoi": [
+   "multiplex",
+   "CPV 64228000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-03"
+ },
+ {
+  "score": 3,
+  "id": "TED:842591-2026",
+  "source": "TED",
+  "ref": "842591-2026",
+  "titre": "Finlande – Retransmission de programmes de télévision – PSHVA-2330-2026, TV-ohjelmien julkista esittämistä koskeva lupa",
+  "acheteur": "Pohjois-Savon hyvinvointialue",
+  "pays": "FIN",
+  "publie": "2026-12-03",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/842591-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64228100",
+   "64228100"
+  ],
+  "pourquoi": [
+   "CPV 64228100"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-03"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQUhBLVFVZ2NmZDNwV2hrYWlEVzFycGpRZzdtT3ROX3c1aGs2NEJGYlExWlg5Tl82c0xwVmZxNDVWMlFHQ0NiNXpuSk95SzNadnUzNUxXRHlyVnNJVTdzNXYzV0Nhb1JZbkQzcHR1ZFo2LUhnOVBISkg4YkVuYnl3XzdUaHBnTHBfdXBfdzZUR0pQTi1SdmpLYnpXTTNxUzc0OUZDR3hpbXF4azlydjl5cmNLTXp5OGRhS2JodDJ4c0JYVmZsenZld0tWU2F6YXJNVi15eEM3enpCVnFDRzVqLVNvNG1jQVkzMzhBUnlBMkhjc2s?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQUhBLVFVZ2NmZDNwV2hrYWlEVzFycGpRZzdtT3ROX3c1aGs2NEJGYlExWlg5Tl82c0xwVmZxNDVWMlFHQ0NiNXpuSk95SzNadnUzNUxXRHlyVnNJVTdzNXYzV0Nhb1JZbkQzcHR1ZFo2LUhnOVBISkg4YkVuYnl3XzdUaHBnTHBfdXBfdzZUR0pQTi1SdmpLYnpXTTNxUzc0OUZDR3hpbXF4azlydjl5cmNLTXp5OGRhS2JodDJ4c0JYVmZsenZld0tWU2F6YXJNVi15eEM3enpCVnFDRzVqLVNvNG1jQVkzMzhBUnlBMkhjc2s?oc=5",
+  "titre": "Droits du foot : Canal+ cède deux compétitions européennes à BeIN Sports, juste avant l'appel d'offres de la Ligue 1 - Les Echos",
+  "acheteur": "Les Echos",
+  "pays": "",
+  "publie": "2026-12-02",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQUhBLVFVZ2NmZDNwV2hrYWlEVzFycGpRZzdtT3ROX3c1aGs2NEJGYlExWlg5Tl82c0xwVmZxNDVWMlFHQ0NiNXpuSk95SzNadnUzNUxXRHlyVnNJVTdzNXYzV0Nhb1JZbkQzcHR1ZFo2LUhnOVBISkg4YkVuYnl3XzdUaHBnTHBfdXBfdzZUR0pQTi1SdmpLYnpXTTNxUzc0OUZDR3hpbXF4azlydjl5cmNLTXp5OGRhS2JodDJ4c0JYVmZsenZld0tWU2F6YXJNVi15eEM3enpCVnFDRzVqLVNvNG1jQVkzMzhBUnlBMkhjc2s?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : \"Canal+\" \"appel d'offres\""
+  ],
+  "comptes": [
+   "beIN",
+   "Canal+"
+  ],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-03"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcG9PUFhWTjJVUHZpVTJkWmZzR1pDNWpDdWx1VU9rRUFZd1FKTV9rc2xqNzVRUUNENGF1VnQwcHBaNmVDTFBEczVaQlpab3J4TUtzdVdoZDNZVDZWaVJhOVJNQ1p5ZkRIRGpyTTNjV2RmSlVaVDRKbXFJaWhTQXU3TEJRY00wWHN6ZVVRV3pHSlhyNU9adVVfSlpQaFFscDJLdnc1UDJiYnpsTW8?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcG9PUFhWTjJVUHZpVTJkWmZzR1pDNWpDdWx1VU9rRUFZd1FKTV9rc2xqNzVRUUNENGF1VnQwcHBaNmVDTFBEczVaQlpab3J4TUtzdVdoZDNZVDZWaVJhOVJNQ1p5ZkRIRGpyTTNjV2RmSlVaVDRKbXFJaWhTQXU3TEJRY00wWHN6ZVVRV3pHSlhyNU9adVVfSlpQaFFscDJLdnc1UDJiYnpsTW8?oc=5",
+  "titre": "Liga Portugal issues production tender, Benfica continue centralization fight - Sportcal",
+  "acheteur": "Sportcal",
+  "pays": "",
+  "publie": "2026-12-02",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcG9PUFhWTjJVUHZpVTJkWmZzR1pDNWpDdWx1VU9rRUFZd1FKTV9rc2xqNzVRUUNENGF1VnQwcHBaNmVDTFBEczVaQlpab3J4TUtzdVdoZDNZVDZWaVJhOVJNQ1p5ZkRIRGpyTTNjV2RmSlVaVDRKbXFJaWhTQXU3TEJRY00wWHN6ZVVRV3pHSlhyNU9adVVfSlpQaFFscDJLdnc1UDJiYnpsTW8?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-03"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUt2enFiOUJQVEdXdEZTRFI0SVhwVW85WnE2X2t0LVNHRElVV3k0dmxsZU5XbEJOeC1CVHBpcUtnZHg2b3VhUFhyS1g5aXdvZExET21RQkZuTVo3MlpsOFpqc3NpdzJrdWV4UUt6bUV1VTNWRURVdHBVQUxyYWczdW9aNXlzdE5sZ05FVmczZG9XS2h0N2JzWDdIUTJRa3k2VGZrcF9SNV9CdWs5eGFiSHRXMjFrZGNvZVNxZHBLblI3WVo5WmpRM0NIUTJUaDRkb1Z4M19R?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUt2enFiOUJQVEdXdEZTRFI0SVhwVW85WnE2X2t0LVNHRElVV3k0dmxsZU5XbEJOeC1CVHBpcUtnZHg2b3VhUFhyS1g5aXdvZExET21RQkZuTVo3MlpsOFpqc3NpdzJrdWV4UUt6bUV1VTNWRURVdHBVQUxyYWczdW9aNXlzdE5sZ05FVmczZG9XS2h0N2JzWDdIUTJRa3k2VGZrcF9SNV9CdWs5eGFiSHRXMjFrZGNvZVNxZHBLblI3WVo5WmpRM0NIUTJUaDRkb1Z4M19R?oc=5",
+  "titre": "Prasar Bharati extends deadline for Doordarshan's international news content tender - Exchange4Media",
+  "acheteur": "Exchange4Media",
+  "pays": "",
+  "publie": "2026-12-02",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUt2enFiOUJQVEdXdEZTRFI0SVhwVW85WnE2X2t0LVNHRElVV3k0dmxsZU5XbEJOeC1CVHBpcUtnZHg2b3VhUFhyS1g5aXdvZExET21RQkZuTVo3MlpsOFpqc3NpdzJrdWV4UUt6bUV1VTNWRURVdHBVQUxyYWczdW9aNXlzdE5sZ05FVmczZG9XS2h0N2JzWDdIUTJRa3k2VGZrcF9SNV9CdWs5eGFiSHRXMjFrZGNvZVNxZHBLblI3WVo5WmpRM0NIUTJUaDRkb1Z4M19R?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-03"
+ },
+ {
+  "score": 3,
   "id": "TED:833737-2026",
   "source": "TED",
   "ref": "833737-2026",
@@ -56,6 +248,27 @@
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-01"
+ },
+ {
+  "score": 1,
+  "id": "Presse:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeFlNV0tfak5zX0lCcDN4WG5OZmdZaFU2cnlkWXc2aEk5T1hGeXFHem54ajFXb3ptb1NSNC1QeWxWZkFXUDFhYmFIRFlzR2xrTHJaU1hCQWZEcHk3NjhhVU8xQTROeFFpNWkxTUFJMWQxNUFKc3Vob1dXSDhJdUQ3dXAzcHBSSkxsd21TZ3p3TWxjbjR4QUQzODY0M0VGRy05UUNTelJWbXU5a0ZnY2o1eWVCZHdPNVpCbkJB?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeFlNV0tfak5zX0lCcDN4WG5OZmdZaFU2cnlkWXc2aEk5T1hGeXFHem54ajFXb3ptb1NSNC1QeWxWZkFXUDFhYmFIRFlzR2xrTHJaU1hCQWZEcHk3NjhhVU8xQTROeFFpNWkxTUFJMWQxNUFKc3Vob1dXSDhJdUQ3dXAzcHBSSkxsd21TZ3p3TWxjbjR4QUQzODY0M0VGRy05UUNTelJWbXU5a0ZnY2o1eWVCZHdPNVpCbkJB?oc=5",
+  "titre": "ICC Unveils Flexible 4-Package Broadcast Tender for Lucrative Australian Market - Sportscape Magazine",
+  "acheteur": "Sportscape Magazine",
+  "pays": "",
+  "publie": "2026-12-01",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeFlNV0tfak5zX0lCcDN4WG5OZmdZaFU2cnlkWXc2aEk5T1hGeXFHem54ajFXb3ptb1NSNC1QeWxWZkFXUDFhYmFIRFlzR2xrTHJaU1hCQWZEcHk3NjhhVU8xQTROeFFpNWkxTUFJMWQxNUFKc3Vob1dXSDhJdUQ3dXAzcHBSSkxsd21TZ3p3TWxjbjR4QUQzODY0M0VGRy05UUNTelJWbXU5a0ZnY2o1eWVCZHdPNVpCbkJB?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-03"
  },
  {
   "score": 3,
@@ -374,7 +587,7 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-12-02"
+  "vu_le": "2026-12-03"
  },
  {
   "score": 0,
