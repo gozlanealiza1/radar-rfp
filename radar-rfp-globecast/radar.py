@@ -617,7 +617,7 @@ SOURCES = [
     ("boamp", "BOAMP", "France : marchés publics", fetch_boamp),
     ("find_a_tender", "Find a Tender (UK)", "Royaume-Uni", fetch_fts),
     ("sam_gov", "SAM.gov (US)", "États-Unis : marchés fédéraux", fetch_sam),
-    ("sites", "Sites surveillés", "Dematis, plateformes d'achat, sites de prospects", fetch_pages),
+    ("sites", "Sites surveillés", "Plateformes d'achat, sites de prospects", fetch_pages),
     ("presse", "Presse", "Google Actualités : acteurs privés", fetch_news),
 ]
 
