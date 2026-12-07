@@ -475,13 +475,18 @@ NEWS_URL = "https://news.google.com/rss/search"
 
 
 def fetch_news(cfg, state, matcher):
-    items = []
+    items, failed = [], 0
     for q in cfg.get("recherches_presse", []):
         for hl, gl, ceid in (("fr", "FR", "FR:fr"), ("en", "US", "US:en")):
-            r = HTTP.get(NEWS_URL, params={"q": q + " when:30d", "hl": hl, "gl": gl, "ceid": ceid},
-                         timeout=TIMEOUT)
-            r.raise_for_status()
-            root = ET.fromstring(r.content)
+            try:
+                r = HTTP.get(NEWS_URL, params={"q": q + " when:30d", "hl": hl, "gl": gl, "ceid": ceid},
+                             timeout=TIMEOUT)
+                r.raise_for_status()
+                root = ET.fromstring(r.content)
+            except Exception:
+                failed += 1  # Google a refusé cette recherche : on attend et on passe à la suivante
+                time.sleep(20)
+                continue
             for entry in root.iter("item"):
                 title = html.unescape(entry.findtext("title") or "")
                 link = entry.findtext("link") or ""
@@ -497,8 +502,11 @@ def fetch_news(cfg, state, matcher):
                 items.append(make_item("Presse", link, title, src, "", published, "", link,
                                        "Article", [], reasons or [f"recherche : {q}"], targets,
                                        kind="signal", score=score))
-            time.sleep(1)
-    return items, []
+            time.sleep(5)
+    total = 2 * len(cfg.get("recherches_presse", []))
+    if total and failed == total:
+        raise RuntimeError("Google Actualités a refusé toutes les recherches (trop de demandes). Nouvel essai demain.")
+    return items, ([f"{failed} recherche(s) sur {total} refusée(s) par Google"] if failed else [])
 
 
 # ---------------------------------------------------------------------
