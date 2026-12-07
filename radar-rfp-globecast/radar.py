@@ -651,7 +651,7 @@ def build_page(cfg: dict, items: list[dict], state: dict) -> None:
         "maj": NOW_ISO,
         "aujourdhui": TODAY.isoformat(),
         "comptes": [t["nom"] for t in cfg.get("comptes_cibles", [])],
-        "sources": state.get("sources", {}),
+        "sources": {k: v for k, v in state.get("sources", {}).items() if k in {s[1] for s in SOURCES}},
         "items": items,
     }
     blob = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
