@@ -1,6 +1,30 @@
 [
  {
   "score": 3,
+  "id": "TED:849054-2026",
+  "source": "TED",
+  "ref": "849054-2026",
+  "titre": "Allemagne – Retransmission de programmes de télévision – Weitverkehrsnetze",
+  "acheteur": "Medienanstalt Rheinland-Pfalz, Anstalt des öffentlichen Rechts",
+  "pays": "DEU",
+  "publie": "2026-12-07",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/849054-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64228100",
+   "64228100"
+  ],
+  "pourquoi": [
+   "CPV 64228100"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-07"
+ },
+ {
+  "score": 3,
   "id": "TED:842938-2026",
   "source": "TED",
   "ref": "842938-2026",
