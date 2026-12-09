@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parent
 DATA_FILE = ROOT / "data" / "rfps.json"
 STATE_FILE = ROOT / "data" / "state.json"
 TEMPLATE_FILE = ROOT / "site" / "template.html"
+ACCOUNTS_FILE = ROOT / "comptes.csv"
 OUTPUT_FILE = ROOT / "docs" / "index.html"
 
 TODAY = dt.date.today()
@@ -136,6 +137,26 @@ def save_json(path: Path, data) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def load_accounts(cfg: dict) -> list[dict]:
+    """Comptes cibles depuis comptes.csv (Nom;Liste;Autres noms), sinon depuis config.yaml."""
+    if not ACCOUNTS_FILE.exists():
+        return [{"nom": t["nom"], "liste": t.get("liste", "Client"), "noms": t.get("noms") or [t["nom"]]}
+                for t in cfg.get("comptes_cibles", [])]
+    import csv
+    text = ACCOUNTS_FILE.read_text(encoding="utf-8-sig")
+    sep = ";" if text.count(";") >= text.count(",") else ","
+    accounts = []
+    for row in csv.DictReader(text.splitlines(), delimiter=sep):
+        row = {norm(k or "").strip(): (v or "").strip() for k, v in row.items()}
+        name = row.get("nom", "")
+        if not name:
+            continue
+        others = [n.strip() for n in row.get("autres noms", "").split("|") if n.strip()]
+        accounts.append({"nom": name, "liste": row.get("liste") or "Client",
+                         "noms": list(dict.fromkeys([name] + others))})
+    return accounts
+
+
 def since_date(state: dict, source: str, first_run_days: int) -> dt.date:
     last = state.get("sources", {}).get(source, {}).get("dernier_succes")
     if last:
@@ -165,8 +186,9 @@ class Matcher:
         self.cpv_weights = sorted(((str(k), int(v)) for k, v in weights.items()), key=lambda kv: -len(kv[0]))
         self.cpv_prefixes = [p for p, _ in self.cpv_weights]
         self.targets_all = bool(cfg.get("comptes_cibles_tout", False))
+        # un sigle court (BBC, ORF, RT...) n'est cherché que dans le nom de l'acheteur, pas dans le titre
         self.targets = [
-            (t["nom"], [term_regex(n) for n in t.get("noms", [])] or [term_regex(t["nom"])])
+            (t["nom"], [(term_regex(n), len(re.sub(r"[^a-z0-9]", "", norm(n))) <= 4) for n in t["noms"]])
             for t in cfg.get("comptes_cibles", [])
         ]
         self.tender_words = [term_regex(w) for w in cfg.get("presse_mots_obligatoires", [])]
@@ -197,8 +219,9 @@ class Matcher:
         reasons = strong_hits + weak_hits + [f"CPV {c}" for _, c in cpv_scored[:2]]
         if any(rx.search(text) for _, rx in self.excluded):
             score, reasons = 0, []  # mot exclu : l'avis est écarté
-        who = norm(" ".join([buyer or "", title or ""]))
-        targets = [name for name, rxs in self.targets if any(rx.search(who) for rx in rxs)]
+        who_buyer, who_all = norm(buyer or ""), norm(" ".join([buyer or "", title or ""]))
+        targets = [name for name, rxs in self.targets
+                   if any(rx.search(who_buyer if short else who_all) for rx, short in rxs)]
         keep = score >= self.threshold or bool(targets and (self.targets_all or score >= 1))
         return reasons, targets, score, keep
 
@@ -307,14 +330,15 @@ def fetch_ted(cfg, state, matcher):
 
     # Comptes cibles : tout ce qu'ils publient, sur une période plus longue
     since_t = since_date(state, "TED", first.get("ted_comptes_cibles", 365)).strftime("%Y%m%d")
-    for t in cfg.get("comptes_cibles", []):
-        for name in t.get("noms", [])[:2]:
-            q = f'buyer-name~"{name}" AND publication-date>={since_t}'
-            try:
-                notices += ted_query(q, max_pages=3)
-            except Exception as e:  # un compte qui échoue ne bloque pas les autres
-                warnings.append(f"{t['nom']} : {e}")
-            time.sleep(1)
+    names = sorted({n.replace('"', "") for t in cfg.get("comptes_cibles", []) for n in t["noms"]})
+    for i in range(0, len(names), 15):
+        chunk = names[i:i + 15]
+        q = "(" + " OR ".join(f'buyer-name~"{n}"' for n in chunk) + f") AND publication-date>={since_t}"
+        try:
+            notices += ted_query(q, max_pages=5)
+        except Exception as e:  # un paquet qui échoue ne bloque pas les autres
+            warnings.append(f"Comptes {chunk[0]}…{chunk[-1]} : {str(e)[:120]}")
+        time.sleep(1)
 
     for n in notices:
         it = ted_item(n, matcher)
@@ -617,6 +641,7 @@ SOURCES = [
     ("boamp", "BOAMP", "France : marchés publics", fetch_boamp),
     ("find_a_tender", "Find a Tender (UK)", "Royaume-Uni", fetch_fts),
     ("sam_gov", "SAM.gov (US)", "États-Unis : marchés fédéraux", fetch_sam),
+    ("sites", "Sites surveillés", "Plateformes d'achat, sites de prospects", fetch_pages),
     ("presse", "Presse", "Google Actualités : acteurs privés", fetch_news),
 ]
 
@@ -650,7 +675,7 @@ def build_page(cfg: dict, items: list[dict], state: dict) -> None:
         "titre": cfg.get("titre", "Radar RFP"),
         "maj": NOW_ISO,
         "aujourdhui": TODAY.isoformat(),
-        "comptes": [t["nom"] for t in cfg.get("comptes_cibles", [])],
+        "comptes": [{"nom": t["nom"], "liste": t["liste"]} for t in cfg.get("comptes_cibles", [])],
         "sources": {k: v for k, v in state.get("sources", {}).items() if k in {s[1] for s in SOURCES}},
         "items": items,
     }
@@ -663,6 +688,8 @@ def build_page(cfg: dict, items: list[dict], state: dict) -> None:
 
 def main() -> int:
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+    cfg["comptes_cibles"] = load_accounts(cfg)
+    log(f"{len(cfg['comptes_cibles'])} compte(s) cible(s) chargé(s)")
     state = load_json(STATE_FILE, {"sources": {}})
     state.setdefault("sources", {})
     existing = load_json(DATA_FILE, [])
@@ -695,8 +722,9 @@ def main() -> int:
     # Les réglages s'appliquent aussi à l'historique : on re-trie les avis déjà enregistrés
     refiltered = []
     for it in existing:
+        buyer = "" if it.get("nature") == "signal" else it.get("acheteur", "")
         reasons, targets, score, keep = matcher.evaluate(it.get("titre", ""), it.get("resume", ""),
-                                                         it.get("acheteur", ""), it.get("cpv", []))
+                                                         buyer, it.get("cpv", []))
         if it.get("nature") == "signal":
             keep = matcher.is_tender_title(it.get("titre", ""))
             reasons = reasons or it.get("pourquoi", [])
@@ -704,7 +732,7 @@ def main() -> int:
             keep, reasons = True, it.get("pourquoi", [])  # page en filtre "tout"
         if keep:
             it.update({"pourquoi": reasons[:6], "score": score,
-                       "comptes": sorted(set(targets) | set(it.get("comptes", [])) if targets else it.get("comptes", []))})
+                       "comptes": targets})
             refiltered.append(it)
     if len(refiltered) != len(existing):
         log(f"Historique re-trié avec les réglages actuels : {len(existing) - len(refiltered)} avis retiré(s)")
