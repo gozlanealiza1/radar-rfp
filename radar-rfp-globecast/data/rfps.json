@@ -22,8 +22,8 @@
    "64228000"
   ],
   "pourquoi": [
-   "CPV 64228100",
-   "CPV 64228000"
+   "CPV 64228000",
+   "CPV 64228100"
   ],
   "comptes": [],
   "nature": "rfp",
@@ -46,9 +46,7 @@
   "pourquoi": [
    "recherche : beIN tender broadcast"
   ],
-  "comptes": [
-   "beIN"
-  ],
+  "comptes": [],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-08"
@@ -69,9 +67,7 @@
   "pourquoi": [
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
-  "comptes": [
-   "beIN"
-  ],
+  "comptes": [],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-08"
@@ -90,11 +86,10 @@
   "type": "Article",
   "cpv": [],
   "pourquoi": [
-   "recherche : host broadcaster tender"
+   "recherche : host broadcaster tender",
+   "recherche : beIN tender broadcast"
   ],
-  "comptes": [
-   "beIN"
-  ],
+  "comptes": [],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-08"
@@ -124,6 +119,29 @@
   "vu_le": "2026-12-07"
  },
  {
+  "score": 1,
+  "id": "Find a Tender (UK):115398-2026",
+  "source": "Find a Tender (UK)",
+  "ref": "115398-2026",
+  "titre": "BBC Media and Broadcast Systems Integrator",
+  "acheteur": "BBC (British Broadcasting Corporation)",
+  "pays": "GBR",
+  "publie": "2026-12-07",
+  "date_limite": "",
+  "lien": "https://www.find-tender.service.gov.uk/Notice/115398-2026",
+  "type": "Attribution",
+  "cpv": [],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "BBC"
+  ],
+  "nature": "rfp",
+  "resume": "The BBC has established an open framework agreement for systems integration and installation which covers a wide range of areas including solution design, equipment supply and installation, software integration, workflows, configuration and installation, testing and handover.\nThe scope of the framew",
+  "vu_le": "2026-12-09"
+ },
+ {
   "score": 3,
   "id": "TED:842938-2026",
   "source": "TED",
@@ -142,7 +160,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -166,7 +186,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -190,7 +212,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -214,7 +238,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -238,7 +264,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -262,7 +290,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -286,7 +316,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -310,7 +342,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -364,7 +398,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -388,7 +424,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -412,7 +450,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -436,7 +476,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -460,7 +502,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -484,7 +528,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -508,7 +554,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -532,7 +580,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -556,7 +606,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -580,7 +632,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -604,7 +658,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -628,7 +684,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -652,7 +710,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -676,7 +736,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -700,7 +762,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -724,7 +788,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -748,7 +814,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -772,7 +840,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -796,7 +866,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -820,7 +892,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -844,7 +918,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -868,7 +944,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -892,7 +970,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -916,7 +996,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -980,7 +1062,7 @@
    "recherche : beIN tender broadcast"
   ],
   "comptes": [
-   "beIN"
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -1146,7 +1228,9 @@
    "multiplex",
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-03"
@@ -1216,7 +1300,7 @@
   ],
   "comptes": [
    "Canal+",
-   "beIN"
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -1260,8 +1344,7 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Canal+",
-   "beIN"
+   "Canal+"
   ],
   "nature": "signal",
   "resume": "",
@@ -1306,7 +1389,9 @@
   "pourquoi": [
    "recherche : host broadcaster tender"
   ],
-  "comptes": [],
+  "comptes": [
+   "Prasar Bharati"
+  ],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-04"
@@ -1328,7 +1413,7 @@
    "recherche : beIN tender broadcast"
   ],
   "comptes": [
-   "beIN"
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -1352,7 +1437,7 @@
    "recherche : \"Canal+\" tender broadcast"
   ],
   "comptes": [
-   "beIN"
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -1375,7 +1460,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "beIN"
+   "Disney",
+   "Warner Bros. Discovery"
   ],
   "nature": "signal",
   "resume": "",
@@ -1398,7 +1484,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Canal+"
+   "Canal+",
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -1422,7 +1509,7 @@
   ],
   "comptes": [
    "Canal+",
-   "beIN"
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -1445,7 +1532,7 @@
    "recherche : beIN tender broadcast"
   ],
   "comptes": [
-   "beIN"
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -1468,8 +1555,7 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Canal+",
-   "beIN"
+   "Canal+"
   ],
   "nature": "signal",
   "resume": "",
@@ -1512,7 +1598,9 @@
   "pourquoi": [
    "recherche : host broadcaster tender"
   ],
-  "comptes": [],
+  "comptes": [
+   "Prasar Bharati"
+  ],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-03"
@@ -1784,9 +1872,7 @@
   "pourquoi": [
    "broadcast"
   ],
-  "comptes": [
-   "beIN"
-  ],
+  "comptes": [],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-01"
@@ -1807,9 +1893,7 @@
   "pourquoi": [
    "broadcast"
   ],
-  "comptes": [
-   "beIN"
-  ],
+  "comptes": [],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-01"
@@ -1830,9 +1914,7 @@
   "pourquoi": [
    "broadcast"
   ],
-  "comptes": [
-   "beIN"
-  ],
+  "comptes": [],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-01"
@@ -1853,9 +1935,7 @@
   "pourquoi": [
    "recherche : beIN tender broadcast"
   ],
-  "comptes": [
-   "beIN"
-  ],
+  "comptes": [],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-01"
@@ -1876,9 +1956,7 @@
   "pourquoi": [
    "recherche : beIN tender broadcast"
   ],
-  "comptes": [
-   "beIN"
-  ],
+  "comptes": [],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-01"
@@ -2004,9 +2082,7 @@
   "pourquoi": [
    "broadcast"
   ],
-  "comptes": [
-   "beIN"
-  ],
+  "comptes": [],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-06"
@@ -2341,7 +2417,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-11-23"
@@ -2558,6 +2636,27 @@
  },
  {
   "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMi5AFBVV95cUxOai1HWFg1d29WRFBLcUNKaUxZTmZKWWdqYlhDRlI3VnFCMEJ4dl9mbHl5MXVvSnU2R2R3T0xpa2RPRmFTaWxOVE9jeG40MlR5RktDdzdqbFZ6SFpVdzZWZjBCWHlSNzR1T3FsRmtzRjJObV9ORHZlY3JlaVQzbXRnSmswVzM1LWZTNUViZHZrOWFkeHlNc2dvajBxS3Jnbl9KRHdNODg0UXZLMVNwWVNOUklaVTlZRnFfYVUxMFpRaWttRHhvZTRUbXpPUDhseGhnQl8zUE5wS2pXRGFRbUdNNzU4MGw?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOai1HWFg1d29WRFBLcUNKaUxZTmZKWWdqYlhDRlI3VnFCMEJ4dl9mbHl5MXVvSnU2R2R3T0xpa2RPRmFTaWxOVE9jeG40MlR5RktDdzdqbFZ6SFpVdzZWZjBCWHlSNzR1T3FsRmtzRjJObV9ORHZlY3JlaVQzbXRnSmswVzM1LWZTNUViZHZrOWFkeHlNc2dvajBxS3Jnbl9KRHdNODg0UXZLMVNwWVNOUklaVTlZRnFfYVUxMFpRaWttRHhvZTRUbXpPUDhseGhnQl8zUE5wS2pXRGFRbUdNNzU4MGw?oc=5",
+  "titre": "FIFA picks United States-led bid to host 2031 Women’s World Cup, UK bid for 2035 edition - 11Alive.com",
+  "acheteur": "11Alive.com",
+  "pays": "",
+  "publie": "2026-11-23",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOai1HWFg1d29WRFBLcUNKaUxZTmZKWWdqYlhDRlI3VnFCMEJ4dl9mbHl5MXVvSnU2R2R3T0xpa2RPRmFTaWxOVE9jeG40MlR5RktDdzdqbFZ6SFpVdzZWZjBCWHlSNzR1T3FsRmtzRjJObV9ORHZlY3JlaVQzbXRnSmswVzM1LWZTNUViZHZrOWFkeHlNc2dvajBxS3Jnbl9KRHdNODg0UXZLMVNwWVNOUklaVTlZRnFfYVUxMFpRaWttRHhvZTRUbXpPUDhseGhnQl8zUE5wS2pXRGFRbUdNNzU4MGw?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-09"
+ },
+ {
+  "score": 0,
   "id": "Presse:https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVMwQllrYlRvSUZzbVJjalo0Y3E1bV9sNFBrb1p0akJ1NENFZFpxcmtpbC1ZdlNPeWdPNllKVUZ0dUswa2x5ZzVwOHhjQ2xuSDA3NVc4cUxWaWlsYWdiWGFpU21idHdHRFJjdFVId2pYLS1tRFI1MGwweVlzMGU0VndKWDdGdkcyMXdJWFZxcERaUGlEVHdSNVBSWE1fMndrdHU1b1NNc2VESmRU?oc=5",
   "source": "Presse",
   "ref": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVMwQllrYlRvSUZzbVJjalo0Y3E1bV9sNFBrb1p0akJ1NENFZFpxcmtpbC1ZdlNPeWdPNllKVUZ0dUswa2x5ZzVwOHhjQ2xuSDA3NVc4cUxWaWlsYWdiWGFpU21idHdHRFJjdFVId2pYLS1tRFI1MGwweVlzMGU0VndKWDdGdkcyMXdJWFZxcERaUGlEVHdSNVBSWE1fMndrdHU1b1NNc2VESmRU?oc=5",
@@ -2753,7 +2852,9 @@
   "pourquoi": [
    "CPV 92221000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RAI"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-11-18"
@@ -2892,7 +2993,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-11-16"
@@ -3084,7 +3187,9 @@
   "pourquoi": [
    "encodage vidéo"
   ],
-  "comptes": [],
+  "comptes": [
+   "Radio France"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-11-10"
@@ -3279,7 +3384,9 @@
   "pourquoi": [
    "CPV 92221000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTÉ"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-11-06"
@@ -3679,7 +3786,9 @@
   "pourquoi": [
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
-  "comptes": [],
+  "comptes": [
+   "Ligue de Football Professionnel"
+  ],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-11-26"
@@ -3726,7 +3835,9 @@
    "multiplex",
    "CPV 64228100"
   ],
-  "comptes": [],
+  "comptes": [
+   "France Télévisions"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-11-02"
@@ -4324,7 +4435,9 @@
   "pourquoi": [
    "playout"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTÉ"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-10-23",
@@ -4382,7 +4495,9 @@
    "CPV 64228100",
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "TVP"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-10-23",
@@ -5579,7 +5694,9 @@
   "pourquoi": [
    "recherche : host broadcaster tender"
   ],
-  "comptes": [],
+  "comptes": [
+   "Disney"
+  ],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-10-06"
@@ -5860,7 +5977,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-09-30",
@@ -6114,7 +6233,9 @@
   "pourquoi": [
    "CPV 92221000"
   ],
-  "comptes": [],
+  "comptes": [
+   "ZDF"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-09-22",
@@ -6168,7 +6289,9 @@
   "pourquoi": [
    "CPV 64228000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTVE"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-09-22",
@@ -6194,7 +6317,9 @@
   "pourquoi": [
    "CPV 92220000"
   ],
-  "comptes": [],
+  "comptes": [
+   "ZDF"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-09-22",
@@ -6391,7 +6516,9 @@
   "pourquoi": [
    "CPV 92220000"
   ],
-  "comptes": [],
+  "comptes": [
+   "RTÉ"
+  ],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-09-14",
