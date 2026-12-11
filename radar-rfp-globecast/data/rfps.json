@@ -336,6 +336,27 @@
  },
  {
   "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMigwFBVV95cUxNazByNVdKckVoYXNDT3lCNDh6d2F6VmQ2U2kzNU5RRDdZNmpHUjNmNTlzbVFILUJTN09Ec2t4ME5QYjZGUFVLanF2aVQ4dkRINTFTa2Y0dVVabGpoNUozQURUOTh1UXpjY0ppRXVyLXBUX1Q0TnFOa3V0bUVZdFNMcmJkdw?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazByNVdKckVoYXNDT3lCNDh6d2F6VmQ2U2kzNU5RRDdZNmpHUjNmNTlzbVFILUJTN09Ec2t4ME5QYjZGUFVLanF2aVQ4dkRINTFTa2Y0dVVabGpoNUozQURUOTh1UXpjY0ppRXVyLXBUX1Q0TnFOa3V0bUVZdFNMcmJkdw?oc=5",
+  "titre": "BBC Puts Silent Witness Production Out to Tender for 2029 Series - gadget.qoo10.co.id",
+  "acheteur": "gadget.qoo10.co.id",
+  "pays": "",
+  "publie": "2026-12-09",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazByNVdKckVoYXNDT3lCNDh6d2F6VmQ2U2kzNU5RRDdZNmpHUjNmNTlzbVFILUJTN09Ec2t4ME5QYjZGUFVLanF2aVQ4dkRINTFTa2Y0dVVabGpoNUozQURUOTh1UXpjY0ppRXVyLXBUX1Q0TnFOa3V0bUVZdFNMcmJkdw?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-11"
+ },
+ {
+  "score": 0,
   "id": "Presse:https://news.google.com/rss/articles/CBMimgFBVV95cUxNSFhzeXRZaVlNZmdoNHlkZUw5eVRVWkRvZE1XSlpHVmh4R05jQy12UmJqR3hEdzFrSlBYbWVLaXBQMUg1QTE4X2lnRGVOSWJuV3ZQbjViNHFkS290d3UyYmpBV1ZzX1BjM3JWWXE0T0wzSGxpVk1qbjlHLWwwMUJNdmNEOUNOcjdIeWt1bjdOcU9qd1FfU29SWUJB?oc=5",
   "source": "Presse",
   "ref": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSFhzeXRZaVlNZmdoNHlkZUw5eVRVWkRvZE1XSlpHVmh4R05jQy12UmJqR3hEdzFrSlBYbWVLaXBQMUg1QTE4X2lnRGVOSWJuV3ZQbjViNHFkS290d3UyYmpBV1ZzX1BjM3JWWXE0T0wzSGxpVk1qbjlHLWwwMUJNdmNEOUNOcjdIeWt1bjdOcU9qd1FfU29SWUJB?oc=5",
@@ -1603,8 +1624,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Disney",
-   "Canal+"
+   "Canal+",
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -1764,8 +1785,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Warner Bros. Discovery",
-   "Disney"
+   "Disney",
+   "Warner Bros. Discovery"
   ],
   "nature": "signal",
   "resume": "",
@@ -1788,8 +1809,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Disney",
-   "Canal+"
+   "Canal+",
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -1812,8 +1833,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Disney",
-   "Canal+"
+   "Canal+",
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -2979,6 +3000,27 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-09"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEbjhGMGZYOU9GVzFEc0hZejBvdWJfSG4xVHFkWnVydktYV1E5c042WHkwclp1cG9VdGs0RTc4MHQzb3plY3ctRmJBRm5OV0hEeEw3em4yNHJSd0hNS25SZHFFNnRSSVNG?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEbjhGMGZYOU9GVzFEc0hZejBvdWJfSG4xVHFkWnVydktYV1E5c042WHkwclp1cG9VdGs0RTc4MHQzb3plY3ctRmJBRm5OV0hEeEw3em4yNHJSd0hNS25SZHFFNnRSSVNG?oc=5",
+  "titre": "Women's World Cup 2035: UK host bid is confirmed by Fifa - BBC",
+  "acheteur": "BBC",
+  "pays": "",
+  "publie": "2026-11-22",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEbjhGMGZYOU9GVzFEc0hZejBvdWJfSG4xVHFkWnVydktYV1E5c042WHkwclp1cG9VdGs0RTc4MHQzb3plY3ctRmJBRm5OV0hEeEw3em4yNHJSd0hNS25SZHFFNnRSSVNG?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-11"
  },
  {
   "score": 0,
