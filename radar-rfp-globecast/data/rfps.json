@@ -419,6 +419,28 @@
   "vu_le": "2026-12-08"
  },
  {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzc4R3BEZ0pmbXJXbkRRT2lERjA3YXQ3VmlFVFlSS2gtUXJjREd4UExXdVhFV3B4YWpyMjAwb3pHZ0lLM1NmSFp1bWRBWmpjcU82elBVamtmN1VQYXFkVWt2aWdXblZhQWJjRWJDV21IYk5UMlh6dWwyWGNWa3VRUlVfbTAwZGRqY2VEZHhtN1l2QQ?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzc4R3BEZ0pmbXJXbkRRT2lERjA3YXQ3VmlFVFlSS2gtUXJjREd4UExXdVhFV3B4YWpyMjAwb3pHZ0lLM1NmSFp1bWRBWmpjcU82elBVamtmN1VQYXFkVWt2aWdXblZhQWJjRWJDV21IYk5UMlh6dWwyWGNWa3VRUlVfbTAwZGRqY2VEZHhtN1l2QQ?oc=5",
+  "titre": "BeIN Sports win Ligue 1 broadcasting rights tender - Yahoo Sports",
+  "acheteur": "Yahoo Sports",
+  "pays": "",
+  "publie": "2026-12-08",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzc4R3BEZ0pmbXJXbkRRT2lERjA3YXQ3VmlFVFlSS2gtUXJjREd4UExXdVhFV3B4YWpyMjAwb3pHZ0lLM1NmSFp1bWRBWmpjcU82elBVamtmN1VQYXFkVWt2aWdXblZhQWJjRWJDV21IYk5UMlh6dWwyWGNWa3VRUlVfbTAwZGRqY2VEZHhtN1l2QQ?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : beIN tender broadcast",
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-13"
+ },
+ {
   "score": 3,
   "id": "TED:849054-2026",
   "source": "TED",
@@ -1383,7 +1405,8 @@
   "type": "Article",
   "cpv": [],
   "pourquoi": [
-   "recherche : beIN tender broadcast"
+   "recherche : beIN tender broadcast",
+   "recherche : \"Canal+\" tender broadcast"
   ],
   "comptes": [
    "Disney"
