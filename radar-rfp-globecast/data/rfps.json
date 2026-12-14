@@ -1,6 +1,35 @@
 [
  {
   "score": 3,
+  "id": "TED:865246-2026",
+  "source": "TED",
+  "ref": "865246-2026",
+  "titre": "Espagne – Retransmission de programmes de télévision et de radio – Acuerdo Marco-Transmisión en HD de señales de TV mediante mochilas 4G con medios de directo.",
+  "acheteur": "Compras de la Corporación de Radio y Televisión Española S.A.",
+  "pays": "ESP",
+  "publie": "2026-12-14",
+  "date_limite": "2027-01-14",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/865246-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64228000",
+   "64228000",
+   "64228000",
+   "64228000",
+   "64228000"
+  ],
+  "pourquoi": [
+   "CPV 64228000"
+  ],
+  "comptes": [
+   "RTVE"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
   "id": "TED:857323-2026",
   "source": "TED",
   "ref": "857323-2026",
