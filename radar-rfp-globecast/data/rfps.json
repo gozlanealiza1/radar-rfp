@@ -1957,6 +1957,38 @@
   "vu_le": "2026-12-06"
  },
  {
+  "score": 1,
+  "id": "TED:842333-2026",
+  "source": "TED",
+  "ref": "842333-2026",
+  "titre": "Allemagne – Stations terrestres de satellites – Umrüstung der Uplink-Station auf das DBS-Frequenzband in Potsdam",
+  "acheteur": "Rundfunk Berlin-Brandenburg",
+  "pays": "DEU",
+  "publie": "2026-12-03",
+  "date_limite": "2027-01-07",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/842333-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32533000",
+   "32530000",
+   "32531000",
+   "32532000",
+   "51320000",
+   "32533000",
+   "32530000",
+   "32531000"
+  ],
+  "pourquoi": [
+   "uplink"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
   "score": 0,
   "id": "Presse:https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQUhBLVFVZ2NmZDNwV2hrYWlEVzFycGpRZzdtT3ROX3c1aGs2NEJGYlExWlg5Tl82c0xwVmZxNDVWMlFHQ0NiNXpuSk95SzNadnUzNUxXRHlyVnNJVTdzNXYzV0Nhb1JZbkQzcHR1ZFo2LUhnOVBISkg4YkVuYnl3XzdUaHBnTHBfdXBfdzZUR0pQTi1SdmpLYnpXTTNxUzc0OUZDR3hpbXF4azlydjl5cmNLTXp5OGRhS2JodDJ4c0JYVmZsenZld0tWU2F6YXJNVi15eEM3enpCVnFDRzVqLVNvNG1jQVkzMzhBUnlBMkhjc2s?oc=5",
   "source": "Presse",
@@ -2121,6 +2153,64 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-07"
+ },
+ {
+  "score": 1,
+  "id": "TED:833144-2026",
+  "source": "TED",
+  "ref": "833144-2026",
+  "titre": "Allemagne – Matériel de production pour radiodiffusion et télévision – Erstellung von AV-Bearbeitungsräumen (Edit- und Ausbildungsräume)",
+  "acheteur": "Bayerischer Rundfunk A.d.ö.R.",
+  "pays": "DEU",
+  "publie": "2026-12-01",
+  "date_limite": "2027-01-12",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/833144-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32211000",
+   "92214000",
+   "32211000",
+   "92214000"
+  ],
+  "pourquoi": [
+   "CPV 92214000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:832979-2026",
+  "source": "TED",
+  "ref": "832979-2026",
+  "titre": "Pologne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Zakup i wdrożenie systemu do zarządzenia kanałami FAST (Free Ad-Supported Streaming Television)",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-12-01",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/832979-2026",
+  "type": "Attribution",
+  "cpv": [
+   "72000000",
+   "48820000",
+   "72263000",
+   "72000000",
+   "48820000",
+   "72263000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
  },
  {
   "score": 3,
@@ -3137,6 +3227,32 @@
   "vu_le": "2026-11-21"
  },
  {
+  "score": 1,
+  "id": "TED:809905-2026",
+  "source": "TED",
+  "ref": "809905-2026",
+  "titre": "France – Services de télécommunications – Transport secours du multiplex R1 à destination des émetteurs des sites pilotes TNT",
+  "acheteur": "France Télévisions",
+  "pays": "FRA",
+  "publie": "2026-11-20",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/809905-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64200000",
+   "64200000"
+  ],
+  "pourquoi": [
+   "multiplex"
+  ],
+  "comptes": [
+   "France Télévisions"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
   "score": 0,
   "id": "Presse:https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDdVUWpLd0hMSExjYXJGb2o0YXZiRVh1TUd1bTJ3d2djMzF5SFhDSWVnV0FUeGJMSFRWa2tIdVJUQXZ0V1lQMDBhaFpuc2xEb2dYVEE2bVJuMkdwVGtPOUpLWF9UMHdqUHY3TUJXYVRXNWFDUTJ5OW16Q2dhTmo1dmYybWU?oc=5",
   "source": "Presse",
@@ -3402,6 +3518,38 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-06"
+ },
+ {
+  "score": 2,
+  "id": "TED:797374-2026",
+  "source": "TED",
+  "ref": "797374-2026",
+  "titre": "Norvège – Services de radio et de télévision – NRK 2026 - 376 Framework agreement for the hire of support for OB production, technical programme equipment and services.",
+  "acheteur": "Norsk rikskringkasting AS",
+  "pays": "NOR",
+  "publie": "2026-11-17",
+  "date_limite": "2026-11-18",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/797374-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92200000",
+   "32210000",
+   "32320000",
+   "34114000",
+   "92110000",
+   "92200000",
+   "92200000",
+   "32210000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "NRK"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
  },
  {
   "score": 3,
@@ -3801,6 +3949,32 @@
   "vu_le": "2026-11-21"
  },
  {
+  "score": 2,
+  "id": "TED:775486-2026",
+  "source": "TED",
+  "ref": "775486-2026",
+  "titre": "Allemagne – Services de radio et de télévision – Durchführung des Fernseh- uns Showlichts sowie Riggings für eine Abend-/Primetimeshow des ZDF",
+  "acheteur": "Zweites Deutsches Fernsehen",
+  "pays": "DEU",
+  "publie": "2026-11-09",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/775486-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92200000",
+   "92200000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "ZDF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
   "score": 1,
   "id": "Presse:https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFlqWVlRZDRGQzFIdDYwYm5jNi1Nc1lGSkh5QTRUUFV0Mi1NX1MxRGJsREJ2bGFLLTNkaG41WDkwMUo0TzFlOWdmQmljZ2pzV0VuYTZEWGpmTHFKeHd3ZFVxUjlEQmtIUWIyUktiYWx3M0EyTzVpMXdBakNKRG1MX3pnMnRBdjZ1Y0lnaU1CcWhQYkZyTVFyRG8yZ1FXbURhWFE?oc=5",
   "source": "Presse",
@@ -3939,6 +4113,36 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-11-23"
+ },
+ {
+  "score": 1,
+  "id": "TED:773639-2026",
+  "source": "TED",
+  "ref": "773639-2026",
+  "titre": "Allemagne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Streaming Portal und ZDFheute",
+  "acheteur": "Zweites Deutsches Fernsehen",
+  "pays": "DEU",
+  "publie": "2026-11-06",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/773639-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "ZDF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
  },
  {
   "score": 0,
@@ -4513,6 +4717,36 @@
   "score": 3
  },
  {
+  "score": 1,
+  "id": "TED:755496-2026",
+  "source": "TED",
+  "ref": "755496-2026",
+  "titre": "Allemagne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Streaming Portal und ZDFheute",
+  "acheteur": "Zweites Deutsches Fernsehen",
+  "pays": "DEU",
+  "publie": "2026-10-30",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/755496-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "ZDF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
   "id": "TED:749339-2026",
   "source": "TED",
   "ref": "749339-2026",
@@ -4874,6 +5108,7 @@
   "vu_le": "2026-10-24"
  },
  {
+  "score": 3,
   "id": "TED:734027-2026",
   "source": "TED",
   "ref": "734027-2026",
@@ -4900,8 +5135,7 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-10-23",
-  "score": 3
+  "vu_le": "2026-10-23"
  },
  {
   "id": "TED:735253-2026",
@@ -4933,6 +5167,7 @@
   "score": 3
  },
  {
+  "score": 3,
   "id": "TED:737105-2026",
   "source": "TED",
   "ref": "737105-2026",
@@ -4960,8 +5195,7 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-10-23",
-  "score": 3
+  "vu_le": "2026-10-23"
  },
  {
   "score": 0,
@@ -5182,6 +5416,36 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-11-21"
+ },
+ {
+  "score": 1,
+  "id": "TED:731406-2026",
+  "source": "TED",
+  "ref": "731406-2026",
+  "titre": "Allemagne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Streaming Portal und ZDFheute",
+  "acheteur": "Zweites Deutsches Fernsehen",
+  "pays": "DEU",
+  "publie": "2026-10-22",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/731406-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "ZDF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
  },
  {
   "score": 0,
@@ -5734,6 +5998,62 @@
   "vu_le": "2026-11-03"
  },
  {
+  "score": 1,
+  "id": "TED:713145-2026",
+  "source": "TED",
+  "ref": "713145-2026",
+  "titre": "France – Services de télécommunications – Distribution satellite FTV vers les repreneurs en Europe, Maghreb et au Proche et Moyen-Orient",
+  "acheteur": "France Télévisions",
+  "pays": "FRA",
+  "publie": "2026-10-15",
+  "date_limite": "2026-11-13",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/713145-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64200000",
+   "64200000"
+  ],
+  "pourquoi": [
+   "satellite"
+  ],
+  "comptes": [
+   "France Télévisions"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:712121-2026",
+  "source": "TED",
+  "ref": "712121-2026",
+  "titre": "Irlande – Équipements et appareils de radio, de télévision, de communication, de télécommunication et équipements connexes – 24P012 RTÉ Satellite News Gathering Vehicle Framework",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2026-10-15",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/712121-2026",
+  "type": "Attribution",
+  "cpv": [
+   "32000000",
+   "34136000",
+   "32210000",
+   "32000000",
+   "34136000",
+   "32210000"
+  ],
+  "pourquoi": [
+   "satellite"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
   "id": "TED:709163-2026",
   "source": "TED",
   "ref": "709163-2026",
@@ -5918,6 +6238,38 @@
   "score": 4
  },
  {
+  "score": 2,
+  "id": "TED:703302-2026",
+  "source": "TED",
+  "ref": "703302-2026",
+  "titre": "Norvège – Services de radio et de télévision – NRK 2026 - 376 Framework agreement for the hire of support for OB production, technical programme equipment and services.",
+  "acheteur": "Norsk rikskringkasting AS",
+  "pays": "NOR",
+  "publie": "2026-10-12",
+  "date_limite": "2026-11-16",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/703302-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92200000",
+   "32210000",
+   "32320000",
+   "34114000",
+   "92110000",
+   "92200000",
+   "92200000",
+   "32210000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "NRK"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
   "id": "TED:696651-2026",
   "source": "TED",
   "ref": "696651-2026",
@@ -5991,6 +6343,36 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-10-09"
+ },
+ {
+  "score": 1,
+  "id": "TED:696999-2026",
+  "source": "TED",
+  "ref": "696999-2026",
+  "titre": "Allemagne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Streaming Portal und ZDFheute",
+  "acheteur": "Zweites Deutsches Fernsehen",
+  "pays": "DEU",
+  "publie": "2026-10-09",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/696999-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "ZDF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
  },
  {
   "id": "TED:694684-2026",
@@ -6202,6 +6584,36 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-11-03"
+ },
+ {
+  "score": 1,
+  "id": "TED:688774-2026",
+  "source": "TED",
+  "ref": "688774-2026",
+  "titre": "Allemagne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Streaming Portal und ZDFheute",
+  "acheteur": "Zweites Deutsches Fernsehen",
+  "pays": "DEU",
+  "publie": "2026-10-06",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/688774-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000",
+   "72000000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "ZDF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
  },
  {
   "id": "TED:682670-2026",
@@ -6676,6 +7088,7 @@
   "score": 3
  },
  {
+  "score": 3,
   "id": "TED:651916-2026",
   "source": "TED",
   "ref": "651916-2026",
@@ -6698,8 +7111,7 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-09-22",
-  "score": 3
+  "vu_le": "2026-09-22"
  },
  {
   "id": "TED:652280-2026",
@@ -6758,6 +7170,7 @@
   "score": 3
  },
  {
+  "score": 3,
   "id": "TED:653513-2026",
   "source": "TED",
   "ref": "653513-2026",
@@ -6782,8 +7195,7 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-09-22",
-  "score": 3
+  "vu_le": "2026-09-22"
  },
  {
   "id": "TED:649839-2026",
@@ -6840,6 +7252,7 @@
   "score": 3
  },
  {
+  "score": 1,
   "id": "TED:644669-2026",
   "source": "TED",
   "ref": "644669-2026",
@@ -6863,8 +7276,7 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-09-18",
-  "score": 1
+  "vu_le": "2026-09-18"
  },
  {
   "id": "TED:639924-2026",
@@ -6953,6 +7365,7 @@
   "score": 3
  },
  {
+  "score": 3,
   "id": "TED:631118-2026",
   "source": "TED",
   "ref": "631118-2026",
@@ -6981,8 +7394,7 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-09-14",
-  "score": 3
+  "vu_le": "2026-09-14"
  },
  {
   "id": "TED:625984-2026",
@@ -7201,6 +7613,7 @@
   "score": 3
  },
  {
+  "score": 1,
   "id": "TED:610081-2026",
   "source": "TED",
   "ref": "610081-2026",
@@ -7224,10 +7637,377 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-09-04",
-  "score": 1
+  "vu_le": "2026-09-04"
  },
  {
+  "score": 1,
+  "id": "TED:610541-2026",
+  "source": "TED",
+  "ref": "610541-2026",
+  "titre": "Irlande – Équipements et appareils de radio, de télévision, de communication, de télécommunication et équipements connexes – 24P012 RTÉ Satellite News Gathering Vehicle Framework",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2026-09-04",
+  "date_limite": "2026-10-02",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/610541-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32000000",
+   "34136000",
+   "32210000",
+   "32000000",
+   "34136000",
+   "32210000"
+  ],
+  "pourquoi": [
+   "satellite"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:607303-2026",
+  "source": "TED",
+  "ref": "607303-2026",
+  "titre": "Espagne – Services de télévision – ACUERDO MARCO PARA LA CONTRATACIÓN DEL SERVICIO DE SONIDO PARA LOS PROGRAMAS DE CANAL SUR RADIO Y TELEVISIÓN S.A.",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-09-03",
+  "date_limite": "2026-09-18",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/607303-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92220000",
+   "92221000",
+   "92220000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:608157-2026",
+  "source": "TED",
+  "ref": "608157-2026",
+  "titre": "Espagne – Services de télévision – ACUERDO MARCO PARA LA CONTRATACIÓN DEL SERVICIO DE GRÚA CABEZA CALIENTE PARA LOS PROGRAMAS DE CANAL SUR RADIO Y TELEVISIÓN S.A.",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-09-03",
+  "date_limite": "2026-09-18",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/608157-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92220000",
+   "92221000",
+   "92220000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:608672-2026",
+  "source": "TED",
+  "ref": "608672-2026",
+  "titre": "Espagne – Services de télévision – ACUERDO MARCO DEL SERVICIO DE ROTULACIÓN, GRAFISMO, INFOGRAFÍA Y OTROS EFECTOS PARA LOS PROGRAMAS DE CANAL SUR RADIO Y TELEVISIÓN S.A.",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-09-03",
+  "date_limite": "2026-09-18",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/608672-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92220000",
+   "92221000",
+   "92220000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:602643-2026",
+  "source": "TED",
+  "ref": "602643-2026",
+  "titre": "France – Logiciels et systèmes informatiques divers – Plateforme encodage vidéo",
+  "acheteur": "RADIO FRANCE",
+  "pays": "FRA",
+  "publie": "2026-09-01",
+  "date_limite": "2026-09-21",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/602643-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "48900000",
+   "48900000"
+  ],
+  "pourquoi": [
+   "encodage vidéo"
+  ],
+  "comptes": [
+   "Radio France"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:591154-2026",
+  "source": "TED",
+  "ref": "591154-2026",
+  "titre": "Allemagne – Services de radio – Rahmenvereinbarung zur Bereitstellung und Hosting des Verkehrsredaktionssystems XEBRIS FLOW (SaaS)",
+  "acheteur": "Bayerischer Rundfunk A.d.ö.R.",
+  "pays": "DEU",
+  "publie": "2026-08-27",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/591154-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92210000",
+   "72500000",
+   "92210000"
+  ],
+  "pourquoi": [
+   "CPV 92210000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:586317-2026",
+  "source": "TED",
+  "ref": "586317-2026",
+  "titre": "Irlande – Services de télévision – 26P024 RTÉ Music Returns Solution",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2026-08-25",
+  "date_limite": "2026-09-21",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/586317-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92220000",
+   "72212521",
+   "48521000",
+   "92220000",
+   "72212521",
+   "48521000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:580539-2026",
+  "source": "TED",
+  "ref": "580539-2026",
+  "titre": "Espagne – Retransmission de programmes de télévision – Servicio de producción de contenidos audiovisuales y continuidad, para el Consorcio de Televisión Digital de Televisión Local del Mar Menor",
+  "acheteur": "Consejo Rector del Consorcio Tdt Canal 1 Mar Menor Torre Pacheco",
+  "pays": "ESP",
+  "publie": "2026-08-21",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/580539-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64228100",
+   "92221000",
+   "64228100",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 64228100"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:574615-2026",
+  "source": "TED",
+  "ref": "574615-2026",
+  "titre": "France – Logiciels et systèmes informatiques divers – Plateforme encodage vidéo",
+  "acheteur": "RADIO FRANCE",
+  "pays": "FRA",
+  "publie": "2026-08-19",
+  "date_limite": "2026-09-18",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/574615-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "48900000",
+   "48900000"
+  ],
+  "pourquoi": [
+   "encodage vidéo"
+  ],
+  "comptes": [
+   "Radio France"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:550626-2026",
+  "source": "TED",
+  "ref": "550626-2026",
+  "titre": "Italie – Services d'études de marchés – servizio di indagine del mercato dei principali servizi VoD attivi in Italia, sia piattaforme OTT pay, sia free e dello streaming in Italia.",
+  "acheteur": "RAI - Radiotelevisione Italiana S.p.A. - A/ESE/EDI",
+  "pays": "ITA",
+  "publie": "2026-08-10",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/550626-2026",
+  "type": "Attribution",
+  "cpv": [
+   "79310000",
+   "79310000"
+  ],
+  "pourquoi": [
+   "streaming",
+   "ott"
+  ],
+  "comptes": [
+   "RAI"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:520226-2026",
+  "source": "TED",
+  "ref": "520226-2026",
+  "titre": "Pologne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Zakup i wdrożenie systemu do zarządzenia kanałami FAST (Free Ad-Supported Streaming Television)",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-07-28",
+  "date_limite": "2026-08-11",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/520226-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "48820000",
+   "72263000",
+   "72000000",
+   "48820000",
+   "72263000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:509185-2026",
+  "source": "TED",
+  "ref": "509185-2026",
+  "titre": "Irlande – Services de production télévisuelle – RTÉ Nationwide Packages Panel 2026",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2026-07-23",
+  "date_limite": "2026-08-24",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/509185-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92221000",
+   "92110000",
+   "92220000",
+   "92221000",
+   "92221000",
+   "92221000",
+   "92221000",
+   "92110000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:509837-2026",
+  "source": "TED",
+  "ref": "509837-2026",
+  "titre": "Pologne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Zakup i wdrożenie systemu do zarządzenia kanałami FAST (Free Ad-Supported Streaming Television)",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-07-23",
+  "date_limite": "2026-08-04",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/509837-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "48820000",
+   "72263000",
+   "72000000",
+   "48820000",
+   "72263000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
   "id": "TED:499350-2026",
   "source": "TED",
   "ref": "499350-2026",
@@ -7250,10 +8030,10 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-07-20",
-  "score": 3
+  "vu_le": "2026-07-20"
  },
  {
+  "score": 3,
   "id": "TED:498001-2026",
   "source": "TED",
   "ref": "498001-2026",
@@ -7276,10 +8056,182 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-07-20",
-  "score": 3
+  "vu_le": "2026-07-20"
  },
  {
+  "score": 1,
+  "id": "TED:498127-2026",
+  "source": "TED",
+  "ref": "498127-2026",
+  "titre": "Belgique – Équipements et appareils de radio, de télévision, de communication, de télécommunication et équipements connexes – Plateforme de traitement du son virtualisée de grade broadcast IP",
+  "acheteur": "RADIO-TELEVISION BELGE DE LA COMMUNAUTE FRANCAISE",
+  "pays": "BEL",
+  "publie": "2026-07-20",
+  "date_limite": "2026-07-23",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/498127-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32000000",
+   "32000000"
+  ],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "RTBF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:495873-2026",
+  "source": "TED",
+  "ref": "495873-2026",
+  "titre": "Allemagne – Services de radio et de télévision – Rahmenvereinbarungen zur Überlassung von Leiharbeitnehmern (Bühnentechnik und Beleuchtungstechnik)",
+  "acheteur": "Rundfunk Berlin-Brandenburg",
+  "pays": "DEU",
+  "publie": "2026-07-17",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/495873-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92200000",
+   "92200000",
+   "92200000",
+   "92200000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:492645-2026",
+  "source": "TED",
+  "ref": "492645-2026",
+  "titre": "Pologne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Zakup i wdrożenie systemu do zarządzenia kanałami FAST (Free Ad-Supported Streaming Television)",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-07-16",
+  "date_limite": "2026-07-28",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/492645-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "48820000",
+   "72263000",
+   "72000000",
+   "48820000",
+   "72263000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:474555-2026",
+  "source": "TED",
+  "ref": "474555-2026",
+  "titre": "Allemagne – Services de production télévisuelle – Studiobetreuung im ZDF-Sendezentrum Mainz",
+  "acheteur": "Zweites Deutsches Fernsehen",
+  "pays": "DEU",
+  "publie": "2026-07-09",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/474555-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92221000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "ZDF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:470151-2026",
+  "source": "TED",
+  "ref": "470151-2026",
+  "titre": "Pologne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Zakup i wdrożenie systemu do zarządzenia kanałami FAST (Free Ad-Supported Streaming Television)",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-07-08",
+  "date_limite": "2026-07-21",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/470151-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "48820000",
+   "72263000",
+   "72000000",
+   "48820000",
+   "72263000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:450917-2026",
+  "source": "TED",
+  "ref": "450917-2026",
+  "titre": "Irlande – Services de production télévisuelle – RTÉ Brussels Facilities",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2026-07-01",
+  "date_limite": "2026-02-09",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/450917-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92221000",
+   "98340000",
+   "92221000",
+   "92221000",
+   "92221000",
+   "98340000",
+   "98340000",
+   "98340000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
   "id": "TED:441956-2026",
   "source": "TED",
   "ref": "441956-2026",
@@ -7302,10 +8254,40 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-06-29",
-  "score": 1
+  "vu_le": "2026-06-29"
  },
  {
+  "score": 1,
+  "id": "TED:444231-2026",
+  "source": "TED",
+  "ref": "444231-2026",
+  "titre": "Pologne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Zakup i wdrożenie systemu do zarządzenia kanałami FAST (Free Ad-Supported Streaming Television)",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-06-29",
+  "date_limite": "2026-07-14",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/444231-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "48820000",
+   "72263000",
+   "72000000",
+   "48820000",
+   "72263000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
   "id": "TED:438571-2026",
   "source": "TED",
   "ref": "438571-2026",
@@ -7328,10 +8310,10 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-06-25",
-  "score": 3
+  "vu_le": "2026-06-25"
  },
  {
+  "score": 1,
   "id": "TED:433820-2026",
   "source": "TED",
   "ref": "433820-2026",
@@ -7355,10 +8337,1115 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-06-25",
-  "score": 1
+  "vu_le": "2026-06-25"
  },
  {
+  "score": 3,
+  "id": "TED:435012-2026",
+  "source": "TED",
+  "ref": "435012-2026",
+  "titre": "Norvège – Services de production télévisuelle – NRK 2026-504 Framework agreement for the hire of equipment and the procurement of services - lighting, sound, AV",
+  "acheteur": "Norsk rikskringkasting AS",
+  "pays": "NOR",
+  "publie": "2026-06-25",
+  "date_limite": "2026-08-19",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/435012-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92221000",
+   "32321200",
+   "32321300",
+   "51313000",
+   "79953000",
+   "92200000",
+   "92221000",
+   "32321200"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "NRK"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:431733-2026",
+  "source": "TED",
+  "ref": "431733-2026",
+  "titre": "Suède – Équipements et appareils de radio, de télévision, de communication, de télécommunication et équipements connexes – OB (Outside Broadcast) 2026",
+  "acheteur": "Sveriges Television Aktiebolag",
+  "pays": "SWE",
+  "publie": "2026-06-25",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/431733-2026",
+  "type": "Attribution",
+  "cpv": [
+   "32000000",
+   "64000000",
+   "32000000",
+   "64000000"
+  ],
+  "pourquoi": [
+   "outside broadcast"
+  ],
+  "comptes": [
+   "SVT"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:429202-2026",
+  "source": "TED",
+  "ref": "429202-2026",
+  "titre": "Allemagne – Services d'installation de matériel de communications – Lieferung und Montage von Broadcast-Funktionskomponenten, Verkabelung und Möbeln in den Regionalstudios Ulm, Karlsruhe, Freiburg, Kaiserslautern, Koblenz und Trier",
+  "acheteur": "Südwestrundfunk Anstalt des öffentlichen Rechts",
+  "pays": "DEU",
+  "publie": "2026-06-24",
+  "date_limite": "2026-07-23",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/429202-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "51300000",
+   "51310000",
+   "51300000",
+   "51310000"
+  ],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:421507-2026",
+  "source": "TED",
+  "ref": "421507-2026",
+  "titre": "Belgique – Équipements et appareils de radio, de télévision, de communication, de télécommunication et équipements connexes – Plateforme de traitement du son virtualisée de grade broadcast IP",
+  "acheteur": "RADIO-TELEVISION BELGE DE LA COMMUNAUTE FRANCAISE",
+  "pays": "BEL",
+  "publie": "2026-06-19",
+  "date_limite": "2026-07-23",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/421507-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32000000",
+   "32000000"
+  ],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "RTBF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:421666-2026",
+  "source": "TED",
+  "ref": "421666-2026",
+  "titre": "Allemagne – Services de radio et de télévision – Bereitstellung der Beleuchtungstechnik für die SWR Kultur–Klassik Abokonzerte mit dem SWR Symphonieorchester in der Liederhalle Stuttgart",
+  "acheteur": "Südwestrundfunk Anstalt des öffentlichen Rechts Neckarstr. 230 70190 Stuttgart",
+  "pays": "DEU",
+  "publie": "2026-06-19",
+  "date_limite": "2026-07-20",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/421666-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92200000",
+   "31000000",
+   "92200000",
+   "31000000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:418317-2026",
+  "source": "TED",
+  "ref": "418317-2026",
+  "titre": "Pays-Bas – Services de radio – Visual Radio Assist",
+  "acheteur": "Nederlandse Publieke Omroep",
+  "pays": "NLD",
+  "publie": "2026-06-18",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/418317-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92210000",
+   "92214000",
+   "92210000",
+   "92214000"
+  ],
+  "pourquoi": [
+   "CPV 92214000",
+   "CPV 92210000"
+  ],
+  "comptes": [
+   "NPO"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:412508-2026",
+  "source": "TED",
+  "ref": "412508-2026",
+  "titre": "Italie – Services de production télévisuelle – PROCEDURA ESCLUSA DALL'APPLICAZIONE DEL CODICE DEI CONTRATTI PUBBLICI AI SENSI DELLART. 56 DEL D. LGS. N. 36/2023, COMMA 1, LETT. F) E DELLART. 65 D. LGS. 208/2021, PER L'AFFIDAMENTO DEL SERVIZIO DI RIPRESE ELETTRONICHE ENG PER L'AREA METROPOLITANA DI ROMA PER LA RAI",
+  "acheteur": "RAI - Radiotelevisione Italiana S.p.A. - A/SRT/REC",
+  "pays": "ITA",
+  "publie": "2026-06-16",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/412508-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "92221000",
+   "92200000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "RAI"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:411739-2026",
+  "source": "TED",
+  "ref": "411739-2026",
+  "titre": "Allemagne – Services de radio et de télévision – Durchführung des Fernseh- uns Showlichts sowie Riggings für eine Abend-/Primetimeshow des ZDF",
+  "acheteur": "Zweites Deutsches Fernsehen",
+  "pays": "DEU",
+  "publie": "2026-06-16",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/411739-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92200000",
+   "92200000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "ZDF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:403298-2026",
+  "source": "TED",
+  "ref": "403298-2026",
+  "titre": "France – Services des postes et télécommunications – MARCHE DE SERVICE DE DIFFUSION EN MODE NUMERIQUE PAR VOIE HERTZIENNE TERRESTRE DU MULTIPLEX M2",
+  "acheteur": "RADIO FRANCE",
+  "pays": "FRA",
+  "publie": "2026-06-12",
+  "date_limite": "2026-07-10",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/403298-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64000000",
+   "64000000"
+  ],
+  "pourquoi": [
+   "multiplex"
+  ],
+  "comptes": [
+   "Radio France"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:398738-2026",
+  "source": "TED",
+  "ref": "398738-2026",
+  "titre": "Allemagne – Services de radio et de télévision – Bereitstellung und Betrieb einer CDN-Plattform zur Bereitstellung einer CDN-Plattform zur Ausspielung von AV-Inhalten im Internet",
+  "acheteur": "Westdeutscher Rundfunk",
+  "pays": "DEU",
+  "publie": "2026-06-10",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/398738-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92200000",
+   "92200000",
+   "92200000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:396728-2026",
+  "source": "TED",
+  "ref": "396728-2026",
+  "titre": "Italie – Services d'études de marchés – Servizio di studi e ricerche di mercato in ambito media e broadcast quali/quantitative.",
+  "acheteur": "RAI - Radiotelevisione Italiana S.p.A. - A/ESE/EDI",
+  "pays": "ITA",
+  "publie": "2026-06-10",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/396728-2026",
+  "type": "Attribution",
+  "cpv": [
+   "79310000",
+   "79310000",
+   "79310000",
+   "79310000"
+  ],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "RAI"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:393312-2026",
+  "source": "TED",
+  "ref": "393312-2026",
+  "titre": "Espagne – Services de télévision – CONTRATACIÓN MEDIANTE ACUERDO MARCO DE EMPRESARIOS PARA EL SERVICIO DE CONEXIONES EN DIRECTO MEDIANTE REDES MÓVILES CON EQUIPOS ENG (MOCHILAS)POR LOTES",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-06-09",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/393312-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92220000",
+   "92221000",
+   "92220000",
+   "92220000",
+   "92221000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:393825-2026",
+  "source": "TED",
+  "ref": "393825-2026",
+  "titre": "France – Services des postes et télécommunications – Marché de services relatif au Transport Terrestre des Programmes Nationaux et Régionaux",
+  "acheteur": "RADIO FRANCE",
+  "pays": "FRA",
+  "publie": "2026-06-09",
+  "date_limite": "2026-07-08",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/393825-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64000000",
+   "64000000",
+   "64228200"
+  ],
+  "pourquoi": [
+   "CPV 64228200"
+  ],
+  "comptes": [
+   "Radio France"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:389888-2026",
+  "source": "TED",
+  "ref": "389888-2026",
+  "titre": "Norvège – Services de télévision – NRK 2026 - 281 RFI - Workflow Provisioning System (WPS) for NRK's new production platform",
+  "acheteur": "Norsk rikskringkasting AS",
+  "pays": "NOR",
+  "publie": "2026-06-08",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/389888-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "92220000",
+   "32000000",
+   "32320000",
+   "64228000",
+   "92220000",
+   "32000000",
+   "32320000",
+   "64228000"
+  ],
+  "pourquoi": [
+   "CPV 92220000",
+   "CPV 64228000"
+  ],
+  "comptes": [
+   "NRK"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:387761-2026",
+  "source": "TED",
+  "ref": "387761-2026",
+  "titre": "Pologne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Zakup i wdrożenie systemu do zarządzenia kanałami FAST (Free Ad-Supported Streaming Television)",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-06-05",
+  "date_limite": "2026-07-07",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/387761-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "48820000",
+   "72263000",
+   "72000000",
+   "48820000",
+   "72263000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:375287-2026",
+  "source": "TED",
+  "ref": "375287-2026",
+  "titre": "Espagne – Services de radio et de télévision – SERVICIOS DE CABECERA, TRANSPORTE Y DIFUSIÓN POR TELEVISIÓN DIGITAL TERRESTRE (TDT) DE SERVICIOS PÚBLICOS DE COMUNICACIÓN AUDIOVISUAL TELEVISIVOS PRESTADOS POR LA AGENCIA PÚBLICA EMPRESARIAL DE LA RADIO Y TELEVISIÓN DE ANDALUCÍA (RTVA) A TRAVÉS DE SU SOCIEDAD FILIAL CANAL SUR RADIO Y TELEVISIÓN, S.A. (EN ADELANTE CSRTV).",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-06-02",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/375287-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92200000",
+   "92220000",
+   "32210000",
+   "32222000",
+   "32224000",
+   "32412100",
+   "51320000",
+   "32233000"
+  ],
+  "pourquoi": [
+   "CPV 92220000",
+   "CPV 92200000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:361096-2026",
+  "source": "TED",
+  "ref": "361096-2026",
+  "titre": "Pologne – Retransmission de programmes de télévision – Zakup usługi CDN MC/MO na potrzeby streamingu materiału wideo na okres 12 miesięcy z opcją przedłużenia na 48 miesięcy",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-05-27",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/361096-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64228100",
+   "64210000",
+   "64228100",
+   "64210000"
+  ],
+  "pourquoi": [
+   "CPV 64228100"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:352588-2026",
+  "source": "TED",
+  "ref": "352588-2026",
+  "titre": "Italie – Services de production télévisuelle – Procedura aperta art. 56, comma 1, lett.f) del D. Lgs. n. 36/2023 e dellart. 65 del D.lgs. 208/2021, articolata in n. 4 Lotti, per l'affidamento mediante la stipula di una Convenzione dell'esecuzione dell'attività di fornitura a noleggio con servizi accessori di montaggio, smontaggio ed assistenze tecniche di apparati di ripresa per le produzioni tele",
+  "acheteur": "RAI - Radiotelevisione Italiana S.p.A. - A/SRT/SDS",
+  "pays": "ITA",
+  "publie": "2026-05-22",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/352588-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "92221000",
+   "32240000",
+   "32210000",
+   "92221000",
+   "32240000",
+   "32210000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "RAI"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:345036-2026",
+  "source": "TED",
+  "ref": "345036-2026",
+  "titre": "Espagne – Services de télévision – SERVICIO DE GESTIÓN Y PROMOCIÓN DE ESPACIOS PUBLICITARIOS DE CANAL SUR TELEVISIÓN, CANAL SUR RADIO Y CANAL FIESTA RADIO EN SUS DESCONEXIONES PROVINCIALES DE TELEVISION Y RADIO",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-05-20",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/345036-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92220000",
+   "79540000",
+   "92220000",
+   "79540000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:341605-2026",
+  "source": "TED",
+  "ref": "341605-2026",
+  "titre": "Espagne – Services de télévision – ACUERDO MARCO PARA LA CONTRATACIÓN DEL SERVICIO DE UNIDADES MÓVILES DE TELEVISIÓN PARA LA COBERTURA DE RETRANSMISIONES Y/O GRABACIONES PARA CANAL SUR RADIO Y TELEVISIÓN S.A.",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-05-19",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/341605-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92220000",
+   "92221000",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:342321-2026",
+  "source": "TED",
+  "ref": "342321-2026",
+  "titre": "Belgique – Logiciels et systèmes d'information – Quality of experience in streaming",
+  "acheteur": "VRT",
+  "pays": "BEL",
+  "publie": "2026-05-19",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/342321-2026",
+  "type": "Attribution",
+  "cpv": [
+   "48000000",
+   "48000000"
+  ],
+  "pourquoi": [
+   "streaming"
+  ],
+  "comptes": [
+   "VRT"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:337567-2026",
+  "source": "TED",
+  "ref": "337567-2026",
+  "titre": "Allemagne, France – Services de radio et de télévision – CDN-Plattform zur Auslieferung von AV-Inhalten sowie Webseiten im Internet in drei Losen",
+  "acheteur": "Westdeutscher Rundfunk Köln",
+  "pays": "DEU",
+  "publie": "2026-05-18",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/337567-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92200000",
+   "92200000",
+   "92200000",
+   "92200000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:335544-2026",
+  "source": "TED",
+  "ref": "335544-2026",
+  "titre": "Espagne – Services de télévision – ACUERDO MARCO SERVICIO DE ILUMINACION PARA LOS PROGRAMAS DE CANAL SUR RADIO Y TELEVISION, S.A.",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-05-18",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/335544-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92220000",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:337281-2026",
+  "source": "TED",
+  "ref": "337281-2026",
+  "titre": "Espagne – Services de maintenance et de réparation de logiciels – SERVICIO DE ASISTENCIA TÉCNICA PARA EL SOPORTE, ADMINISTRACIÓN Y MANTENIMIENTO DEL SISTEMA DE EMISIONES Y CONTINUIDAD DE TELEVISIÓN PARA CANAL SUR RADIO Y TELEVISIÓN, S.A.",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-05-18",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/337281-2026",
+  "type": "Attribution",
+  "cpv": [
+   "72267000",
+   "72267100",
+   "72266000",
+   "50312610",
+   "50324100",
+   "92220000",
+   "72267000",
+   "72267100"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:338565-2026",
+  "source": "TED",
+  "ref": "338565-2026",
+  "titre": "Espagne – Services de télévision – CONTRATACIÓN MEDIANTE ACUERDO MARCO DE EMPRESARIOS PARA EL SERVICIO DE CONEXIONES EN DIRECTO MEDIANTE REDES MÓVILES CON EQUIPOS ENG (MOCHILAS)POR LOTES",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-05-18",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/338565-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92220000",
+   "92221000",
+   "92220000",
+   "92220000",
+   "92221000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:332187-2026",
+  "source": "TED",
+  "ref": "332187-2026",
+  "titre": "Italie – Services de production télévisuelle – CONSULTAZIONE DI MERCATO Servizio di riprese in movimento - per la copertura televisiva degli eventi ciclistici della Lega del ciclismo professionistico 2026 - presso varie località Italia - dal 24/06/2026 al 18/10/2026",
+  "acheteur": "RAI - Radiotelevisione Italiana S.p.A. - A/SRT/MNT",
+  "pays": "ITA",
+  "publie": "2026-05-15",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/332187-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "92221000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "RAI"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:319240-2026",
+  "source": "TED",
+  "ref": "319240-2026",
+  "titre": "Allemagne – Équipements et appareils de radio, de télévision, de communication, de télécommunication et équipements connexes – Studiobetreuung im Hauptstadtstudio (HSS) Berlin",
+  "acheteur": "Zweites Deutsches Fernsehen",
+  "pays": "DEU",
+  "publie": "2026-05-08",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/319240-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32000000",
+   "92220000",
+   "32000000",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [
+   "ZDF"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:312732-2026",
+  "source": "TED",
+  "ref": "312732-2026",
+  "titre": "Norvège – Services liés à la production de films cinématographiques ou de vidéos – NRK 2026-192 Procurement of Production Asset Management (PAM) solution (Stage 1)",
+  "acheteur": "Norsk rikskringkasting AS",
+  "pays": "NOR",
+  "publie": "2026-05-07",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/312732-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92112000",
+   "32351100",
+   "48300000",
+   "48311100",
+   "48329000",
+   "48517000",
+   "48521000",
+   "48611000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "NRK"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:309549-2026",
+  "source": "TED",
+  "ref": "309549-2026",
+  "titre": "Norvège – Services liés à la production de films cinématographiques ou de vidéos – NRK 2026-192 Procurement of Production Asset Management (PAM) solution (Stage 1)",
+  "acheteur": "Norsk rikskringkasting AS",
+  "pays": "NOR",
+  "publie": "2026-05-06",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/309549-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92112000",
+   "32351100",
+   "48300000",
+   "48311100",
+   "48329000",
+   "48517000",
+   "48521000",
+   "48611000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "NRK"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:308168-2026",
+  "source": "TED",
+  "ref": "308168-2026",
+  "titre": "France – Services de location de circuits par satellite – Services de capacités spatiales permanentes et occasionnelles",
+  "acheteur": "France Télévisions",
+  "pays": "FRA",
+  "publie": "2026-05-05",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/308168-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64214100",
+   "64214100"
+  ],
+  "pourquoi": [
+   "satellite"
+  ],
+  "comptes": [
+   "France Télévisions"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:292224-2026",
+  "source": "TED",
+  "ref": "292224-2026",
+  "titre": "Italie – Services de production télévisuelle – Procedura aperta per la fornitura a noleggio con servizi accessori di montaggio, smontaggio ed assistenze tecniche di corpi illuminanti per le produzioni televisive Rai della stagione 2026-2027, presso il Centro di Produzione TV di Roma “Raffaella Carrà” - Teulada, CPTV Saxa Rubra, CPRF Asiago ed altri studi/location esterne nel territorio della Città",
+  "acheteur": "RAI - Radiotelevisione Italiana S.p.A. - A/SRT/SDS",
+  "pays": "ITA",
+  "publie": "2026-04-29",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/292224-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "92221000",
+   "32320000",
+   "92221000",
+   "32320000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "RAI"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:294099-2026",
+  "source": "TED",
+  "ref": "294099-2026",
+  "titre": "Italie – Services de production télévisuelle – Procedura aperta ai sensi dell'art. 56, comma 1, lett. f) del D. Lgs. 36/2023 e dell'art. 65 del D.lgs. 208/2021, articolata in 2 Lotti, per l'affidamento mediante la stipula di una Convenzione dell'esecuzione dell'attività di fornitura a noleggio con servizi accessori di montaggio, smontaggio ed assistenze tecniche di corpi illuminanti per le produzi",
+  "acheteur": "RAI - Radiotelevisione Italiana S.p.A. - A/SRT/SDS",
+  "pays": "ITA",
+  "publie": "2026-04-29",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/294099-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "92221000",
+   "32320000",
+   "92221000",
+   "32320000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "RAI"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:258826-2026",
+  "source": "TED",
+  "ref": "258826-2026",
+  "titre": "Allemagne – Infrastructure de réseau – Rabatt-Rahmenvertrag zum Kauf von Networking- und Playout-Komponenten des Herstellers Imagine Communications",
+  "acheteur": "Deutsche Welle, Standort Bonn",
+  "pays": "DEU",
+  "publie": "2026-04-16",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/258826-2026",
+  "type": "Attribution",
+  "cpv": [
+   "32424000",
+   "32424000"
+  ],
+  "pourquoi": [
+   "playout"
+  ],
+  "comptes": [
+   "Deutsche Welle"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:242090-2026",
+  "source": "TED",
+  "ref": "242090-2026",
+  "titre": "Espagne – Services de maintenance et de réparation de logiciels – SERVICIO DE MANTENIMIENTO DE MEZCLADORES DE VÍDEO Y OTROS SISTEMAS TÉCNICOS DE LOS CONTROLES DE REALIZACIÓN DE CENTROS TERRITORIALES DE CANAL SUR RADIO Y TELEVISIÓN, S.A.",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-04-09",
+  "date_limite": "2026-05-11",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/242090-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72267000",
+   "72267100",
+   "72266000",
+   "50312610",
+   "50324100",
+   "92220000",
+   "79710000",
+   "79714000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:236316-2026",
+  "source": "TED",
+  "ref": "236316-2026",
+  "titre": "Suède – Équipements et appareils de radio, de télévision, de communication, de télécommunication et équipements connexes – OB (Outside Broadcast) 2026",
+  "acheteur": "Sveriges Television Aktiebolag",
+  "pays": "SWE",
+  "publie": "2026-04-07",
+  "date_limite": "2026-05-08",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/236316-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32000000",
+   "64000000",
+   "32000000",
+   "64000000"
+  ],
+  "pourquoi": [
+   "outside broadcast"
+  ],
+  "comptes": [
+   "SVT"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:189269-2026",
+  "source": "TED",
+  "ref": "189269-2026",
+  "titre": "Irlande – Services de recrutement – RTÉ Production Resources Agency Frameworks",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2026-03-19",
+  "date_limite": "2026-04-29",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/189269-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "79600000",
+   "92200000",
+   "79600000",
+   "79600000",
+   "79600000",
+   "92200000",
+   "92200000",
+   "92200000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:192067-2026",
+  "source": "TED",
+  "ref": "192067-2026",
+  "titre": "Italie – Services d'études de marchés – servizio di indagine del mercato dei principali servizi VoD attivi in Italia, sia piattaforme OTT pay, sia free e dello streaming in Italia.",
+  "acheteur": "RAI - Radiotelevisione Italiana S.p.A. - A/ESE/EDI",
+  "pays": "ITA",
+  "publie": "2026-03-19",
+  "date_limite": "2026-05-11",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/192067-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "79310000",
+   "79310000"
+  ],
+  "pourquoi": [
+   "streaming",
+   "ott"
+  ],
+  "comptes": [
+   "RAI"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:177789-2026",
+  "source": "TED",
+  "ref": "177789-2026",
+  "titre": "Irlande – Services de production télévisuelle – 25P058 RTÉ Multidubbing 2025",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2026-03-13",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/177789-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92221000",
+   "79530000",
+   "92220000",
+   "92221000",
+   "79530000",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:177651-2026",
+  "source": "TED",
+  "ref": "177651-2026",
+  "titre": "Pologne – Retransmission de programmes de télévision – Zakup usługi CDN MC/MO na potrzeby streamingu materiału wideo na okres 12 miesięcy z opcją przedłużenia na 48 miesięcy",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-03-13",
+  "date_limite": "2026-04-17",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/177651-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64228100",
+   "64210000",
+   "64228100",
+   "64210000"
+  ],
+  "pourquoi": [
+   "CPV 64228100"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
   "id": "TED:168988-2026",
   "source": "TED",
   "ref": "168988-2026",
@@ -7381,10 +9468,525 @@
   ],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-03-11",
-  "score": 3
+  "vu_le": "2026-03-11"
  },
  {
+  "score": 1,
+  "id": "TED:170319-2026",
+  "source": "TED",
+  "ref": "170319-2026",
+  "titre": "France – Services d'installation de matériel radio, de télévision, audio et vidéo – Prestations de câblage broadcast, équipements et prestations associées",
+  "acheteur": "France Télévisions",
+  "pays": "FRA",
+  "publie": "2026-03-11",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/170319-2026",
+  "type": "Attribution",
+  "cpv": [
+   "51310000",
+   "51310000",
+   "51310000",
+   "51310000"
+  ],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "France Télévisions"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:167911-2026",
+  "source": "TED",
+  "ref": "167911-2026",
+  "titre": "Portugal – Retransmission de programmes de télévision et de radio – CP 31/2025",
+  "acheteur": "Rádio e Televisão de Portugal, SA",
+  "pays": "PRT",
+  "publie": "2026-03-11",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/167911-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64228000",
+   "64228000"
+  ],
+  "pourquoi": [
+   "CPV 64228000"
+  ],
+  "comptes": [
+   "RTP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:164452-2026",
+  "source": "TED",
+  "ref": "164452-2026",
+  "titre": "Allemagne – Services de radio et de télévision – Bereitstellung und Betrieb einer CDN-Plattform zur Bereitstellung einer CDN-Plattform zur Ausspielung von AV-Inhalten im Internet",
+  "acheteur": "Westdeutscher Rundfunk",
+  "pays": "DEU",
+  "publie": "2026-03-10",
+  "date_limite": "2026-04-21",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/164452-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92200000",
+   "92200000",
+   "92200000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:165521-2026",
+  "source": "TED",
+  "ref": "165521-2026",
+  "titre": "Irlande – Services d'assistance informatique – 26P005 RTÉ Broadcast Technology Strategic Advice Framework",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2026-03-10",
+  "date_limite": "2026-04-10",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/165521-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72610000",
+   "72611000",
+   "72600000",
+   "72610000",
+   "72611000",
+   "72600000"
+  ],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:131549-2026",
+  "source": "TED",
+  "ref": "131549-2026",
+  "titre": "Allemagne – Infrastructure de réseau – Rabatt-Rahmenvertrag zum Kauf von Networking- und Playout-Komponenten des Herstellers Imagine Communications",
+  "acheteur": "Deutsche Welle, Standort Bonn",
+  "pays": "DEU",
+  "publie": "2026-02-25",
+  "date_limite": "2026-03-26",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/131549-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32424000",
+   "32424000"
+  ],
+  "pourquoi": [
+   "playout"
+  ],
+  "comptes": [
+   "Deutsche Welle"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:131306-2026",
+  "source": "TED",
+  "ref": "131306-2026",
+  "titre": "Irlande – Services de télévision – RTÉ Shooting Director Panel",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2026-02-25",
+  "date_limite": "2026-03-19",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/131306-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92220000",
+   "92221000",
+   "92220000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:133816-2026",
+  "source": "TED",
+  "ref": "133816-2026",
+  "titre": "Pologne – Services de location de circuits par satellite – Świadczenie usług w zakresie udostępnienia łączności satelitarnej na potrzeby rozpowszechniania programu TVP Polonia przez okres 12 miesięcy z opcją przedłużenia do 48 miesięcy",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-02-25",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/133816-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64214100",
+   "64214100"
+  ],
+  "pourquoi": [
+   "satellite"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:124179-2026",
+  "source": "TED",
+  "ref": "124179-2026",
+  "titre": "Belgique – Retransmission de programmes de radio – Distributiecontract FM-operaties",
+  "acheteur": "VRT",
+  "pays": "BEL",
+  "publie": "2026-02-23",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/124179-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64228200",
+   "64228200"
+  ],
+  "pourquoi": [
+   "CPV 64228200"
+  ],
+  "comptes": [
+   "VRT"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:111393-2026",
+  "source": "TED",
+  "ref": "111393-2026",
+  "titre": "Italie – Services de production télévisuelle – Consultazione preliminare di mercato, ai sensi dell'art. 77 co. 1 del d.lgs. n. 36/2023, per l'affidamento del Servizio con aeroplano atto ad assicurare la ricetrasmissione di riprese televisive",
+  "acheteur": "RAI - Radiotelevisione Italiana S.p.A. - A/SRT/REC",
+  "pays": "ITA",
+  "publie": "2026-02-17",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/111393-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "92221000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "RAI"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:110385-2026",
+  "source": "TED",
+  "ref": "110385-2026",
+  "titre": "Norvège – Services de télévision – NRK 2026/152 RFI - Live captioning software",
+  "acheteur": "Norsk Rikskringkasting AS (NRK)",
+  "pays": "NOR",
+  "publie": "2026-02-16",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/110385-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "92220000",
+   "32000000",
+   "48314000",
+   "72000000",
+   "92220000",
+   "32000000",
+   "48314000",
+   "72000000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [
+   "NRK"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:95880-2026",
+  "source": "TED",
+  "ref": "95880-2026",
+  "titre": "France – Services de production télévisuelle – Technische Dienstleistungen und Anmietung von Räumlichkeiten für das Korrespondenzbüro von ARTE G.E.I.E. in Berlin",
+  "acheteur": "ARTE G.E.I.E.",
+  "pays": "FRA",
+  "publie": "2026-02-10",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/95880-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92221000",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [
+   "Groupe ARTE"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:89500-2026",
+  "source": "TED",
+  "ref": "89500-2026",
+  "titre": "Allemagne – Matériel de production pour radiodiffusion et télévision – Lieferung, Integration und Wartung von Kamerarobotiksystemen",
+  "acheteur": "Deutsche Welle, Standort Berlin",
+  "pays": "DEU",
+  "publie": "2026-02-09",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/89500-2026",
+  "type": "Attribution",
+  "cpv": [
+   "32211000",
+   "92214000",
+   "32211000",
+   "92214000"
+  ],
+  "pourquoi": [
+   "CPV 92214000"
+  ],
+  "comptes": [
+   "Deutsche Welle"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 5,
+  "id": "TED:89688-2026",
+  "source": "TED",
+  "ref": "89688-2026",
+  "titre": "Pays-Bas – Services de radio et de télévision – Marktconsultatie Playout Radio",
+  "acheteur": "Nederlandse Publieke Omroep",
+  "pays": "NLD",
+  "publie": "2026-02-09",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/89688-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "92200000",
+   "48219000",
+   "72230000",
+   "72260000",
+   "92200000",
+   "48219000",
+   "72230000",
+   "72260000"
+  ],
+  "pourquoi": [
+   "playout",
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "NPO"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:83899-2026",
+  "source": "TED",
+  "ref": "83899-2026",
+  "titre": "Allemagne – Appareils d'éclairage et lampes électriques – Ersatz Hintergrundbeleuchtung Studio 1",
+  "acheteur": "Mitteldeutscher Rundfunk (MDR) - AdöR",
+  "pays": "DEU",
+  "publie": "2026-02-05",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/83899-2026",
+  "type": "Attribution",
+  "cpv": [
+   "31500000",
+   "31520000",
+   "32211000",
+   "92214000",
+   "31500000",
+   "31520000",
+   "32211000",
+   "92214000"
+  ],
+  "pourquoi": [
+   "CPV 92214000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:60178-2026",
+  "source": "TED",
+  "ref": "60178-2026",
+  "titre": "Allemagne – Services d'exploitation de salles de spectacles – Location Management BR Franken",
+  "acheteur": "Bayerischer Rundfunk A.d.ö.R.",
+  "pays": "DEU",
+  "publie": "2026-01-27",
+  "date_limite": "2026-02-26",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/60178-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92320000",
+   "50700000",
+   "70300000",
+   "92200000",
+   "92300000",
+   "98390000",
+   "92320000",
+   "50700000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:58206-2026",
+  "source": "TED",
+  "ref": "58206-2026",
+  "titre": "Tchéquie – Services relatifs aux logiciels – Broadcast management system",
+  "acheteur": "ČESKÁ TELEVIZE",
+  "pays": "CZE",
+  "publie": "2026-01-27",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/58206-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72260000",
+   "72253000",
+   "72261000",
+   "72262000",
+   "72263000",
+   "72265000",
+   "72267000",
+   "72260000"
+  ],
+  "pourquoi": [
+   "broadcast"
+  ],
+  "comptes": [
+   "Česká televize"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:56120-2026",
+  "source": "TED",
+  "ref": "56120-2026",
+  "titre": "France – Services de production télévisuelle – Technische Dienstleistungen und Anmietung von Räumlichkeiten für das Korrespondenzbüro von ARTE G.E.I.E. in Berlin",
+  "acheteur": "ARTE G.E.I.E.",
+  "pays": "FRA",
+  "publie": "2026-01-26",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/56120-2026",
+  "type": "Attribution",
+  "cpv": [
+   "92221000",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92220000"
+  ],
+  "comptes": [
+   "Groupe ARTE"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 2,
+  "id": "TED:55676-2026",
+  "source": "TED",
+  "ref": "55676-2026",
+  "titre": "Allemagne – Services de radio et de télévision – Rahmenvereinbarungen zur Überlassung von Leiharbeitnehmern (Bühnentechnik und Beleuchtungstechnik)",
+  "acheteur": "Rundfunk Berlin-Brandenburg",
+  "pays": "DEU",
+  "publie": "2026-01-26",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/55676-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92200000",
+   "92200000",
+   "92200000",
+   "92200000"
+  ],
+  "pourquoi": [
+   "CPV 92200000"
+  ],
+  "comptes": [
+   "ARD"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
   "id": "TED:42370-2026",
   "source": "TED",
   "ref": "42370-2026",
@@ -7405,10 +10007,10 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-01-21",
-  "score": 3
+  "vu_le": "2026-01-21"
  },
  {
+  "score": 3,
   "id": "TED:44757-2026",
   "source": "TED",
   "ref": "44757-2026",
@@ -7429,10 +10031,10 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-01-21",
-  "score": 3
+  "vu_le": "2026-01-21"
  },
  {
+  "score": 3,
   "id": "TED:45126-2026",
   "source": "TED",
   "ref": "45126-2026",
@@ -7453,10 +10055,10 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-01-21",
-  "score": 3
+  "vu_le": "2026-01-21"
  },
  {
+  "score": 3,
   "id": "TED:45289-2026",
   "source": "TED",
   "ref": "45289-2026",
@@ -7477,8 +10079,119 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-01-21",
-  "score": 3
+  "vu_le": "2026-01-21"
+ },
+ {
+  "score": 1,
+  "id": "TED:33318-2026",
+  "source": "TED",
+  "ref": "33318-2026",
+  "titre": "Pologne – Services de location de circuits par satellite – Świadczenie usług w zakresie udostępnienia łączności satelitarnej na potrzeby rozpowszechniania programu TVP Polonia przez okres 12 miesięcy z opcją przedłużenia do 48 miesięcy",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2026-01-16",
+  "date_limite": "2026-01-22",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/33318-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "64214100",
+   "64214100"
+  ],
+  "pourquoi": [
+   "satellite"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:851290-2025",
+  "source": "TED",
+  "ref": "851290-2025",
+  "titre": "Irlande – Services de production télévisuelle – RTÉ Brussels Facilities",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2025-12-22",
+  "date_limite": "2026-02-09",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/851290-2025",
+  "type": "Avis de marché",
+  "cpv": [
+   "92221000",
+   "98340000",
+   "92221000",
+   "92221000",
+   "92221000",
+   "98340000",
+   "98340000",
+   "98340000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 9,
+  "id": "TED:853146-2025",
+  "source": "TED",
+  "ref": "853146-2025",
+  "titre": "Irlande – Services de production télévisuelle – Mini Outside Broadcast Services Panel",
+  "acheteur": "Raidió Teilifís Éireann ( RTÉ )",
+  "pays": "IRL",
+  "publie": "2025-12-22",
+  "date_limite": "2026-02-11",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/853146-2025",
+  "type": "Avis de marché",
+  "cpv": [
+   "92221000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "broadcast services",
+   "outside broadcast",
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "RTÉ"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 1,
+  "id": "TED:846076-2025",
+  "source": "TED",
+  "ref": "846076-2025",
+  "titre": "Pologne – Services de location de circuits par satellite – Świadczenie usług w zakresie udostępnienia łączności satelitarnej na potrzeby rozpowszechniania programu TVP Polonia przez okres 12 miesięcy z opcją przedłużenia do 48 miesięcy",
+  "acheteur": "Telewizja Polska S.A. w likwidacji",
+  "pays": "POL",
+  "publie": "2025-12-19",
+  "date_limite": "2026-01-19",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/846076-2025",
+  "type": "Avis de marché",
+  "cpv": [
+   "64214100",
+   "64214100"
+  ],
+  "pourquoi": [
+   "satellite"
+  ],
+  "comptes": [
+   "TVP"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
  },
  {
   "id": "TED:816824-2025",
