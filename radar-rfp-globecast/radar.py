@@ -123,6 +123,11 @@ def to_date(value) -> str:
     m = re.search(r"\b(\d{4})(\d{2})(\d{2})\b", text)
     if m:
         return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+    for fmt in ("%d-%b-%y", "%d-%b-%Y", "%d %B %Y", "%d %b %Y"):  # 20-Jan-27, 20 January 2027
+        try:
+            return dt.datetime.strptime(text.strip()[:20].strip(), fmt).date().isoformat()
+        except ValueError:
+            pass
     return ""
 
 
@@ -211,8 +216,8 @@ class Matcher:
         def inside_other(k):
             nk = norm(k)
             return any(nk != o and term_regex(nk).search(o) for o in found)
-        strong_hits = [k for k in strong_hits if not inside_other(k)]
-        weak_hits = [k for k in weak_hits if not inside_other(k)]
+        strong_hits = list({norm(k): k for k in strong_hits if not inside_other(k)}.values())  # "téléport" = "teleport"
+        weak_hits = list({norm(k): k for k in weak_hits if not inside_other(k)}.values())
         cpv_scored = sorted(((self.cpv_weight(c), c) for c in set(cpvs)), reverse=True)
         cpv_scored = [(w, c) for w, c in cpv_scored if w > 0]
         best_cpv = cpv_scored[0][0] if cpv_scored else 0
@@ -545,6 +550,188 @@ def fetch_news(cfg, state, matcher):
 
 
 # ---------------------------------------------------------------------
+# Sources internationales (lot 1) : Banque mondiale, PNUD, Suisse, Canada, Espagne
+# Chaque source est indépendante : si l'une échoue, les autres continuent.
+# ---------------------------------------------------------------------
+def _domain_hit(text: str, terms) -> str:
+    t = norm(text)
+    return next((x for x in terms if term_regex(x).search(t)), "")
+
+
+def _keep_or_term(matcher, title, descr, buyer, cpvs, term_hit):
+    """Règle normale, ou retenu si la recherche spécialisée (mot du domaine) a trouvé l'avis."""
+    reasons, targets, score, keep = matcher.evaluate(title, descr, buyer, cpvs)
+    if not keep and term_hit:
+        reasons, score, keep = (reasons or [term_hit]), max(score, matcher.threshold), True
+    return reasons, targets, score, keep
+
+
+WB_URL = "https://search.worldbank.org/api/v2/procnotices"
+WB_TERMS = ["broadcast", "broadcasting", "television", "digital terrestrial", "satellite", "playout",
+            "radio station", "media center", "video streaming"]
+
+
+def fetch_worldbank(cfg, state, matcher):
+    items, seen = [], set()
+    since = since_date(state, "Banque mondiale", 30).isoformat()
+    for term in WB_TERMS:
+        r = HTTP.get(WB_URL, params={"format": "json", "qterm": term, "rows": 100, "os": 0,
+                                     "srt": "submission_date", "order": "desc"}, timeout=TIMEOUT)
+        r.raise_for_status()
+        data = r.json()
+        notices = data.get("procnotices") or next((v for v in data.values() if isinstance(v, list)), [])
+        for n in notices:
+            ref = str(n.get("id") or n.get("bid_reference_no") or "")
+            published = to_date(n.get("submission_date")) or to_date(n.get("noticedate"))
+            if not ref or ref in seen or (published and published < since):
+                continue
+            seen.add(ref)
+            title = n.get("bid_description") or n.get("project_name") or ""
+            descr = re.sub(r"<[^>]+>", " ", str(n.get("notice_text") or ""))[:2000]
+            buyer = n.get("contact_organization") or n.get("project_name") or ""
+            hit = _domain_hit(title, WB_TERMS)
+            reasons, targets, score, keep = _keep_or_term(matcher, title, descr, buyer, [], hit)
+            if not keep:
+                continue
+            items.append(make_item("Banque mondiale", ref, title, buyer, n.get("project_ctry_name", ""), published,
+                                   to_date(n.get("submission_deadline_date")),
+                                   f"https://projects.worldbank.org/en/projects-operations/procurement-detail/{ref}",
+                                   n.get("notice_type", ""), [], reasons, targets, description=descr[:300], score=score))
+        time.sleep(1)
+    return items, []
+
+
+UNDP_RSS = "https://procurement-notices.undp.org/rss_feeds/rss.xml"
+
+
+def fetch_undp(cfg, state, matcher):
+    r = HTTP.get(UNDP_RSS, timeout=TIMEOUT)
+    r.raise_for_status()
+    root = ET.fromstring(r.content)
+    items = []
+    for entry in root.iter():
+        if not entry.tag.endswith("item"):
+            continue
+        fields = {c.tag.rsplit("}", 1)[-1]: (c.text or "") for c in entry}
+        title, link = html.unescape(fields.get("title", "")), fields.get("link", "")
+        descr = html.unescape(re.sub(r"<[^>]+>", " ", fields.get("description", "")))
+        reasons, targets, score, keep = matcher.evaluate(title, descr, "", [])
+        if not keep or not link:
+            continue
+        m = re.search(r"Deadline:\s*([^<\n]+)", descr)
+        items.append(make_item("PNUD (ONU)", link, title, "UNDP", "", to_date(fields.get("date", "")),
+                               to_date(m.group(1)) if m else "", link, "Avis de marché", [], reasons, targets,
+                               description=descr[:300], score=score))
+    return items, []
+
+
+SIMAP_URL = "https://www.simap.ch/api/publications/v2/project/project-search"
+SIMAP_TERMS = ["SRG", "SSR", "Fernsehen", "Rundfunk", "télévision", "televisione", "Satellit", "satellite",
+               "Broadcast", "Streaming", "Videoproduktion", "production vidéo"]
+
+
+def fetch_simap(cfg, state, matcher):
+    items, seen = [], set()
+    since = since_date(state, "Suisse (simap)", 60).isoformat()
+    for term in SIMAP_TERMS:
+        r = HTTP.get(SIMAP_URL, params={"lang": "fr", "search": term, "newestPubTypes": "tender",
+                                        "newestPublicationFrom": since}, timeout=TIMEOUT)
+        r.raise_for_status()
+        data = r.json()
+        projects = data.get("projects") or next((v for v in data.values() if isinstance(v, list)), [])
+        for pr in projects:
+            pid = str(pr.get("id") or pr.get("projectId") or "")
+            if not pid or pid in seen:
+                continue
+            seen.add(pid)
+            title = pick_text(pr.get("title") or pr.get("projectTitle"), ("fr", "de", "it", "en"))
+            buyer = pick_text(pr.get("procOfficeName") or pr.get("orderAddress") or pr.get("procOffice"),
+                              ("fr", "de", "it", "en"))
+            reasons, targets, score, keep = _keep_or_term(matcher, title, "", buyer, [], f"simap : {term}")
+            items.append(make_item("Suisse (simap)", pid, title, buyer, "CHE",
+                                   to_date(pr.get("publicationDate") or pr.get("newestPublicationDate")),
+                                   to_date(pr.get("offerDeadline") or pr.get("deadline")),
+                                   f"https://www.simap.ch/fr/project-detail/{pid}",
+                                   "Avis de marché", [], reasons, targets, score=score))
+        time.sleep(1)
+    return items, []
+
+
+CANADA_CSV = "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv"
+
+
+def fetch_canada(cfg, state, matcher):
+    import csv, io
+    r = HTTP.get(CANADA_CSV, timeout=120)
+    r.raise_for_status()
+    rows = csv.DictReader(io.StringIO(r.content.decode("utf-8-sig", errors="replace")))
+
+    def col(row, *needles):
+        for k, v in row.items():
+            if k and all(n in k.lower() for n in needles) and v:
+                return v
+        return ""
+    items = []
+    for row in rows:
+        title = col(row, "title", "eng") or col(row, "title")
+        descr = col(row, "description", "eng")
+        buyer = col(row, "contractingentity", "eng") or col(row, "entity", "eng") or col(row, "organization")
+        ref = col(row, "referencenumber") or col(row, "solicitationnumber") or title
+        gsin = " ".join(v for k, v in row.items() if k and ("unspsc" in k.lower() or "gsin" in k.lower()) and v)
+        reasons, targets, score, keep = matcher.evaluate(title, descr + " " + gsin, buyer, [])
+        if not keep:
+            continue
+        link = col(row, "noticeurl", "eng") or col(row, "url") or \
+            "https://canadabuys.canada.ca/en/tender-opportunities?search_filter=" + urllib.parse.quote(ref)
+        items.append(make_item("Canada (CanadaBuys)", ref, title, buyer, "CAN",
+                               to_date(col(row, "publicationdate")), to_date(col(row, "closingdate")),
+                               link, "Avis de marché", [], reasons, targets, description=descr[:300], score=score))
+    return items, []
+
+
+PLACSP_ATOM = "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom"
+
+
+def fetch_spain(cfg, state, matcher):
+    """Espagne : flux ATOM officiel (500 avis par page) ; on remonte jusqu'à la date du dernier passage."""
+    items, url = [], PLACSP_ATOM
+    since = since_date(state, "Espagne (PLACSP)", 7).isoformat()
+    for _ in range(15):
+        r = HTTP.get(url, timeout=120)
+        r.raise_for_status()
+        root = ET.fromstring(r.content)
+        oldest, nxt = "9999", None
+        for el in root:
+            tag = el.tag.rsplit("}", 1)[-1]
+            if tag == "link" and el.get("rel") == "next":
+                nxt = el.get("href")
+            if tag != "entry":
+                continue
+            raw = ET.tostring(el, encoding="unicode")
+            get = lambda name: next((c.text or "" for c in el if c.tag.endswith(name)), "")
+            updated = to_date(get("updated"))
+            oldest = min(oldest, updated or oldest)
+            title = html.unescape(get("title"))
+            descr = html.unescape(re.sub(r"<[^>]+>", " ", get("summary")))
+            cpvs = sorted(set(re.findall(r"ItemClassificationCode[^>]*>(\d{8})<", raw)))
+            buyer_m = re.search(r"PartyName>\s*<[^>]*Name>([^<]+)<", raw)
+            reasons, targets, score, keep = matcher.evaluate(title, descr, buyer_m.group(1) if buyer_m else "", cpvs)
+            if not keep:
+                continue
+            link = next((c.get("href") for c in el if c.tag.endswith("link") and c.get("href")), "")
+            end_m = re.search(r"EndDate>(\d{4}-\d{2}-\d{2})", raw)
+            items.append(make_item("Espagne (PLACSP)", get("id") or link, title,
+                                   buyer_m.group(1) if buyer_m else "", "ESP", updated,
+                                   end_m.group(1) if end_m else "", link, "Avis de marché", cpvs, reasons, targets,
+                                   description=descr[:300], score=score))
+        if not nxt or oldest < since:
+            break
+        url = nxt
+        time.sleep(1)
+    return items, []
+
+
+# ---------------------------------------------------------------------
 # Source 6 : sites surveillés (Dematis, plateformes d'achat, sites de prospects)
 #   Ouvre chaque page, liste ses liens, et signale les liens nouveaux qui
 #   ressemblent à une consultation.
@@ -652,6 +839,11 @@ SOURCES = [
     ("boamp", "BOAMP", "France : marchés publics", fetch_boamp),
     ("find_a_tender", "Find a Tender (UK)", "Royaume-Uni", fetch_fts),
     ("sam_gov", "SAM.gov (US)", "États-Unis : marchés fédéraux", fetch_sam),
+    ("banque_mondiale", "Banque mondiale", "Monde : projets financés par la Banque mondiale", fetch_worldbank),
+    ("pnud", "PNUD (ONU)", "Monde : agences de l'ONU (PNUD)", fetch_undp),
+    ("simap", "Suisse (simap)", "Suisse : marchés publics", fetch_simap),
+    ("canada", "Canada (CanadaBuys)", "Canada : marchés fédéraux", fetch_canada),
+    ("espagne", "Espagne (PLACSP)", "Espagne : tous les marchés publics, y compris les petits", fetch_spain),
     ("sites", "Sites surveillés", "Plateformes d'achat, sites de prospects", fetch_pages),
     ("presse", "Presse", "Google Actualités : acteurs privés", fetch_news),
 ]
