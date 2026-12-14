@@ -506,7 +506,9 @@
   "pourquoi": [
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
-  "comptes": [],
+  "comptes": [
+   "France Télévisions"
+  ],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-14"
@@ -3246,7 +3248,8 @@
    "multiplex"
   ],
   "comptes": [
-   "France Télévisions"
+   "France Télévisions",
+   "GR1"
   ],
   "nature": "rfp",
   "resume": "",
@@ -4088,7 +4091,9 @@
    "recherche : beIN tender broadcast",
    "recherche : \"Canal+\" tender broadcast"
   ],
-  "comptes": [],
+  "comptes": [
+   "Ligue de Football Professionnel"
+  ],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-11-18"
@@ -4249,7 +4254,9 @@
   "pourquoi": [
    "recherche : \"Canal+\" tender broadcast"
   ],
-  "comptes": [],
+  "comptes": [
+   "Ligue de Football Professionnel"
+  ],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-11-05"
@@ -4500,7 +4507,8 @@
    "CPV 64228100"
   ],
   "comptes": [
-   "France Télévisions"
+   "France Télévisions",
+   "GR1"
   ],
   "nature": "rfp",
   "resume": "",
@@ -5549,7 +5557,9 @@
   "pourquoi": [
    "recherche : \"Canal+\" tender broadcast"
   ],
-  "comptes": [],
+  "comptes": [
+   "Ligue de Football Professionnel"
+  ],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-10-21"
@@ -5848,7 +5858,9 @@
   "pourquoi": [
    "recherche : host broadcaster tender"
   ],
-  "comptes": [],
+  "comptes": [
+   "SRG SSR"
+  ],
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-11-09"
