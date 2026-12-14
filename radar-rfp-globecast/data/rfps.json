@@ -57,48 +57,6 @@
   "vu_le": "2026-12-14"
  },
  {
-  "score": 3,
-  "id": "Suisse (simap):02bdd57c-b4ac-46da-bd43-95df012a24fb",
-  "source": "Suisse (simap)",
-  "ref": "02bdd57c-b4ac-46da-bd43-95df012a24fb",
-  "titre": "(26189) 704 Analyse des processus et de l’organisation SPE / AC",
-  "acheteur": "Secrétariat d’État à l’économie SECO",
-  "pays": "CHE",
-  "publie": "2026-12-14",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/02bdd57c-b4ac-46da-bd43-95df012a24fb",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):03cf7858-cfdb-4eca-b77e-da557309baf0",
-  "source": "Suisse (simap)",
-  "ref": "03cf7858-cfdb-4eca-b77e-da557309baf0",
-  "titre": "Université de Saint-Gall | Rénovation des installations de chauffage et de climatisation - CFC 242 Installations de chauffage et de climatisation",
-  "acheteur": "Kanton St.Gallen, Bau- und Umweltdepartement, Hochbauamt",
-  "pays": "CHE",
-  "publie": "2026-12-14",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/03cf7858-cfdb-4eca-b77e-da557309baf0",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
   "score": 0,
   "id": "Presse:https://news.google.com/rss/articles/CBMilgFBVV95cUxQTE83Q1pfS1RRWU1zelVlblNXRFhnQnVFV2hMYmdaZHB5eVdjaE5tQ2tZZzVSLUZ2UjJsc00wcFZsQ2hGYS14NnRPclY4QWZsWmw0VnltU1VxcUE5b1cxQWlWemZMLUFtdDRBZ1dWcFFuS1lKMnNFZUZkZEUyMGpEMDBsdkt2cUF1anhKMERYazl1dHpzb3c?oc=5",
   "source": "Presse",
@@ -116,69 +74,6 @@
   ],
   "comptes": [],
   "nature": "signal",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):aff273ba-9fe2-4c40-8f10-a6f726e29afa",
-  "source": "Suisse (simap)",
-  "ref": "aff273ba-9fe2-4c40-8f10-a6f726e29afa",
-  "titre": "N05.60 MP-230028 - BSA Grandson - Areuse renouvellement - Fourniture, installation et mise en service EES courant fort/faible des tunnels Onnens/Concise/Lance (ID 12066)",
-  "acheteur": "Office fédéral des routes OFROU, Division Infrastructure routière Ouest, filiale Estavayer-le-Lac",
-  "pays": "CHE",
-  "publie": "2026-12-12",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/aff273ba-9fe2-4c40-8f10-a6f726e29afa",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):90b09a41-675d-454c-aee5-fc39b751cfa0",
-  "source": "Suisse (simap)",
-  "ref": "90b09a41-675d-454c-aee5-fc39b751cfa0",
-  "titre": "Projet GVA Core - Intégration solution ERP - SAP S4/HANA",
-  "acheteur": "Genève Aéroport",
-  "pays": "CHE",
-  "publie": "2026-12-11",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/90b09a41-675d-454c-aee5-fc39b751cfa0",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : Satellit"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):3851e359-29c1-4882-8432-e1691e13db65",
-  "source": "Suisse (simap)",
-  "ref": "3851e359-29c1-4882-8432-e1691e13db65",
-  "titre": "Benannte Stelle / Benannte beauftragte Stelle Zimmerberg-Basistunnel 2 und Ausbau Baar – Zug",
-  "acheteur": "Chemins de fer fédéraux suisses CFF, Infrastructure – Achats, Supply Chain et production, Achats projets de construction, Région Est",
-  "pays": "CHE",
-  "publie": "2026-12-11",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/3851e359-29c1-4882-8432-e1691e13db65",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-14"
  },
@@ -444,69 +339,6 @@
  },
  {
   "score": 3,
-  "id": "Suisse (simap):0bd6cc0d-9180-4249-b123-7f90e214f028",
-  "source": "Suisse (simap)",
-  "ref": "0bd6cc0d-9180-4249-b123-7f90e214f028",
-  "titre": "Installation audio/vidéo et programmation",
-  "acheteur": "ETH Zürich - Abt. Procurement Services VPIN",
-  "pays": "CHE",
-  "publie": "2026-12-10",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/0bd6cc0d-9180-4249-b123-7f90e214f028",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):019f8519-258e-4b58-b6ba-2f03f65d598c",
-  "source": "Suisse (simap)",
-  "ref": "019f8519-258e-4b58-b6ba-2f03f65d598c",
-  "titre": "EBP-652_Isolationsarbeiten /-material",
-  "acheteur": "Energie Wasser Bern",
-  "pays": "CHE",
-  "publie": "2026-12-10",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/019f8519-258e-4b58-b6ba-2f03f65d598c",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):f5c16b33-5d9c-460c-a250-ead89205a5bd",
-  "source": "Suisse (simap)",
-  "ref": "f5c16b33-5d9c-460c-a250-ead89205a5bd",
-  "titre": "Conversion des sous-stations de chauffage et de refroidissement Lot 3 F2/F3/GAC, BKP 242 Production de chaleur et BKP 246 Systèmes de refroidissement",
-  "acheteur": "Aéroport de Zurich SA",
-  "pays": "CHE",
-  "publie": "2026-12-10",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/f5c16b33-5d9c-460c-a250-ead89205a5bd",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
   "id": "TED:855659-2026",
   "source": "TED",
   "ref": "855659-2026",
@@ -599,90 +431,6 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-11"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):86d5928b-e4a1-42f5-a919-bcf19d25102f",
-  "source": "Suisse (simap)",
-  "ref": "86d5928b-e4a1-42f5-a919-bcf19d25102f",
-  "titre": "ARA Briglina Realisierung - BKP 272.5 Beckenabdeckungen",
-  "acheteur": "Zweckverband ARA Briglina – Ausbau und EMV (SPI)",
-  "pays": "CHE",
-  "publie": "2026-12-09",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/86d5928b-e4a1-42f5-a919-bcf19d25102f",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):5601f09b-fb55-4aa6-8fd4-b74357ef01e8",
-  "source": "Suisse (simap)",
-  "ref": "5601f09b-fb55-4aa6-8fd4-b74357ef01e8",
-  "titre": "1.1_Ausschreibung_PLANER",
-  "acheteur": "Chemins de fer fédéraux suisses CFF, Infrastructure - Achats, Supply Chain et production - Achats projets de construction, Région Centre",
-  "pays": "CHE",
-  "publie": "2026-12-09",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/5601f09b-fb55-4aa6-8fd4-b74357ef01e8",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):574e01a7-e329-4cc4-8b85-eee0fb3a44cf",
-  "source": "Suisse (simap)",
-  "ref": "574e01a7-e329-4cc4-8b85-eee0fb3a44cf",
-  "titre": "Intégrateur zenon Energy Edition pour RTB Regionale Technische Betriebe et SWL Energie AG",
-  "acheteur": "RTB Regionale Technische Betriebe et SWL Energie AG (Sollberger Ingenieure)",
-  "pays": "CHE",
-  "publie": "2026-12-09",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/574e01a7-e329-4cc4-8b85-eee0fb3a44cf",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):05367e1d-c2ed-4cb4-815b-3390e402796e",
-  "source": "Suisse (simap)",
-  "ref": "05367e1d-c2ed-4cb4-815b-3390e402796e",
-  "titre": "Contratto quadro Registrazione e aggiornamento progetti nel RIS  Designer Regione Sud",
-  "acheteur": "Chemins de fer fédéraux suisses CFF SA – Achats, Supply Chain et Production – Achats de projets de construction.",
-  "pays": "CHE",
-  "publie": "2026-12-09",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/05367e1d-c2ed-4cb4-815b-3390e402796e",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
  },
  {
   "score": 0,
@@ -816,69 +564,6 @@
  },
  {
   "score": 3,
-  "id": "Suisse (simap):f36d0df4-38a2-42b9-af49-615d94b091d8",
-  "source": "Suisse (simap)",
-  "ref": "f36d0df4-38a2-42b9-af49-615d94b091d8",
-  "titre": "PRESTATIONS DE MANDATS- NETTOYAGE TRAVAUX SPECIAUX",
-  "acheteur": "Services industriels de Genève",
-  "pays": "CHE",
-  "publie": "2026-12-08",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/f36d0df4-38a2-42b9-af49-615d94b091d8",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):963005f7-8de4-4800-adcb-6e1d3d6e902e",
-  "source": "Suisse (simap)",
-  "ref": "963005f7-8de4-4800-adcb-6e1d3d6e902e",
-  "titre": "Projet d’extension du groupe scolaire - Marché de contracting énergétique pour la production de chaleur et d’eau chaude sanitaire par des PAC air / eau",
-  "acheteur": "Commune de Puplinge",
-  "pays": "CHE",
-  "publie": "2026-12-08",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/963005f7-8de4-4800-adcb-6e1d3d6e902e",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):d722150b-08c3-45fb-a123-396ba9667e86",
-  "source": "Suisse (simap)",
-  "ref": "d722150b-08c3-45fb-a123-396ba9667e86",
-  "titre": "NOSTRAL – Station de traitement d’eau potable du Col du Lein – Conception du procédé, équipements électromécaniques et tuyauterie",
-  "acheteur": "ALTIS Groupe SA",
-  "pays": "CHE",
-  "publie": "2026-12-08",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/d722150b-08c3-45fb-a123-396ba9667e86",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
   "id": "TED:849054-2026",
   "source": "TED",
   "ref": "849054-2026",
@@ -926,27 +611,6 @@
  },
  {
   "score": 3,
-  "id": "Suisse (simap):f21bd1e3-7896-4dad-abc5-90264d75449d",
-  "source": "Suisse (simap)",
-  "ref": "f21bd1e3-7896-4dad-abc5-90264d75449d",
-  "titre": "Construction de remplacement de la caserne des pompiers et du bâtiment des services techniques communaux / CFC 240 – Installations de chauffage",
-  "acheteur": "Politische Gemeinde Bad Ragaz",
-  "pays": "CHE",
-  "publie": "2026-12-07",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/f21bd1e3-7896-4dad-abc5-90264d75449d",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
   "id": "Banque mondiale:OP00485869",
   "source": "Banque mondiale",
   "ref": "OP00485869",
@@ -959,7 +623,7 @@
   "type": "Contract Award",
   "cpv": [],
   "pourquoi": [
-   "broadcasting"
+   "broadcast"
   ],
   "comptes": [],
   "nature": "rfp",
@@ -2397,27 +2061,6 @@
   "vu_le": "2026-12-14"
  },
  {
-  "score": 3,
-  "id": "Suisse (simap):6f8cb497-ac4f-4eb8-91a7-1574408dac78",
-  "source": "Suisse (simap)",
-  "ref": "6f8cb497-ac4f-4eb8-91a7-1574408dac78",
-  "titre": "PEG52 Alte Gewerbeschule, Sanierung und Anpassung - BKP 271 Gipserarbeiten (Los 2 Stuckaturen)",
-  "acheteur": "Bau- und Verkehrsdepartement des Kantons Basel-Stadt, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)",
-  "pays": "CHE",
-  "publie": "2026-12-03",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/6f8cb497-ac4f-4eb8-91a7-1574408dac78",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
   "score": 0,
   "id": "Presse:https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQUhBLVFVZ2NmZDNwV2hrYWlEVzFycGpRZzdtT3ROX3c1aGs2NEJGYlExWlg5Tl82c0xwVmZxNDVWMlFHQ0NiNXpuSk95SzNadnUzNUxXRHlyVnNJVTdzNXYzV0Nhb1JZbkQzcHR1ZFo2LUhnOVBISkg4YkVuYnl3XzdUaHBnTHBfdXBfdzZUR0pQTi1SdmpLYnpXTTNxUzc0OUZDR3hpbXF4azlydjl5cmNLTXp5OGRhS2JodDJ4c0JYVmZsenZld0tWU2F6YXJNVi15eEM3enpCVnFDRzVqLVNvNG1jQVkzMzhBUnlBMkhjc2s?oc=5",
   "source": "Presse",
@@ -2483,69 +2126,6 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-03"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):da83eb48-b955-4118-b370-15274efdfaba",
-  "source": "Suisse (simap)",
-  "ref": "da83eb48-b955-4118-b370-15274efdfaba",
-  "titre": "Mise en conformité des quais et renouvellement LC - Gare de Villeneuve",
-  "acheteur": "Chemins de fer fédéraux suisses CFF, Infrastructure – Achats, Supply Chain et production, Achats projets de construction Région Ouest",
-  "pays": "CHE",
-  "publie": "2026-12-02",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/da83eb48-b955-4118-b370-15274efdfaba",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):def55a1c-2a12-4b8b-a308-7274f990a016",
-  "source": "Suisse (simap)",
-  "ref": "def55a1c-2a12-4b8b-a308-7274f990a016",
-  "titre": "(b26043-9) Remise en état Taubenstrasse 16, Berne / CFC 561",
-  "acheteur": "Office fédéral des constructions et de la logistique OFCL",
-  "pays": "CHE",
-  "publie": "2026-12-02",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/def55a1c-2a12-4b8b-a308-7274f990a016",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):14b1170f-e013-4d6d-89b9-b4dcecc268d8",
-  "source": "Suisse (simap)",
-  "ref": "14b1170f-e013-4d6d-89b9-b4dcecc268d8",
-  "titre": "Prestations de conseil et de mise en œuvre informatiques",
-  "acheteur": "Eidgenössische Hochschule für Berufsbildung EHB",
-  "pays": "CHE",
-  "publie": "2026-12-02",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/14b1170f-e013-4d6d-89b9-b4dcecc268d8",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
  },
  {
   "score": 3,
@@ -2700,27 +2280,6 @@
   "comptes": [
    "TVP"
   ],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):8ff1f280-0142-45ed-84ba-471fcc8a412b",
-  "source": "Suisse (simap)",
-  "ref": "8ff1f280-0142-45ed-84ba-471fcc8a412b",
-  "titre": "MP-160010, N01/42, 46 échang. ZH-Nord – échang. ZH-Est – échang. Brüttisellen",
-  "acheteur": "Office fédéral des routes OFROU - Filiale de Winterthour",
-  "pays": "CHE",
-  "publie": "2026-12-01",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/8ff1f280-0142-45ed-84ba-471fcc8a412b",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : production vidéo"
-  ],
-  "comptes": [],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-14"
@@ -3780,7 +3339,7 @@
   "type": "Avis de marché",
   "cpv": [],
   "pourquoi": [
-   "simap : Satellit"
+   "satellit"
   ],
   "comptes": [],
   "nature": "rfp",
@@ -4225,27 +3784,6 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "Contract Award   Project: P170664-Adolescent Girls Initiative for Learning and Empowerment  Loan/Credit/TF Info: IDA-74060  Bid/Contract Reference No: NG-ENUGU ADF-564348-GO-RFQ  Procurement Method: RFQ-Request for Quotations  Scope of Contract:  PROCUREMENT OF ICT EQUIPMENT FOR ENUGU AGILE SPIU O",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):6c376bab-929a-49ef-bbe1-c426144ea6f5",
-  "source": "Suisse (simap)",
-  "ref": "6c376bab-929a-49ef-bbe1-c426144ea6f5",
-  "titre": "Acquisition d'un véhicule d'inspection télévisée des canaux",
-  "acheteur": "TED - Entsorgung + Recycling Zürich (ERZ) Bändlistrasse 108, 8010 Zürich",
-  "pays": "CHE",
-  "publie": "2026-11-16",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/6c376bab-929a-49ef-bbe1-c426144ea6f5",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "simap : télévision"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
   "vu_le": "2026-12-14"
  },
  {
