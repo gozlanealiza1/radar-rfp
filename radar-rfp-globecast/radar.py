@@ -553,16 +553,27 @@ def fetch_news(cfg, state, matcher):
 # Sources internationales (lot 1) : Banque mondiale, PNUD, Suisse, Canada, Espagne
 # Chaque source est indépendante : si l'une échoue, les autres continuent.
 # ---------------------------------------------------------------------
-def _domain_hit(text: str, terms) -> str:
-    t = norm(text)
-    return next((x for x in terms if term_regex(x).search(t)), "")
+# Titres souvent en allemand/italien (Suisse) ou très courts (Banque mondiale) : en plus de la règle
+# normale, on garde un avis si son TITRE contient un de ces mots du métier (et aucun mot parasite).
+TITLE_STEMS = {
+    "Suisse (simap)": ["fernseh", "rundfunk", "sendeanlage", "senderanlage", "satellit", "broadcast", "streaming",
+                       "livestream", "videoproduktion", "ubertragungswagen", "television", "radiodiffus",
+                       "radiotelevis", "playout", "uplink", "teleport"],
+    "Banque mondiale": ["broadcast", "television", "digital terrestrial", "satellite", "playout", "radio station",
+                        "video streaming", "media center"],
+}
+TITLE_NOISE = ["satellitenbild", "imagerie satellit", "immagini satellit", "satellite imagery", "erdbeobachtung",
+               "gnss", "gps", "fernsehgerat", "televiseur", "bildschirm"]
 
 
-def _keep_or_term(matcher, title, descr, buyer, cpvs, term_hit):
-    """Règle normale, ou retenu si la recherche spécialisée (mot du domaine) a trouvé l'avis."""
+def _keep_or_term(matcher, source, title, descr, buyer, cpvs):
+    """Règle normale ; sinon, pour la Suisse et la Banque mondiale, mot du métier dans le titre."""
     reasons, targets, score, keep = matcher.evaluate(title, descr, buyer, cpvs)
-    if not keep and term_hit:
-        reasons, score, keep = (reasons or [term_hit]), max(score, matcher.threshold), True
+    t = norm(title)
+    hit = next((s for s in TITLE_STEMS.get(source, []) if s in t), "")
+    if not keep and hit and not any(x in t for x in TITLE_NOISE) \
+            and not any(rx.search(t) for _, rx in matcher.excluded):
+        reasons, score, keep = [hit], matcher.threshold, True
     return reasons, targets, score, keep
 
 
@@ -589,8 +600,7 @@ def fetch_worldbank(cfg, state, matcher):
             title = n.get("bid_description") or n.get("project_name") or ""
             descr = re.sub(r"<[^>]+>", " ", str(n.get("notice_text") or ""))[:2000]
             buyer = n.get("contact_organization") or n.get("project_name") or ""
-            hit = _domain_hit(title, WB_TERMS)
-            reasons, targets, score, keep = _keep_or_term(matcher, title, descr, buyer, [], hit)
+            reasons, targets, score, keep = _keep_or_term(matcher, "Banque mondiale", title, descr, buyer, [])
             if not keep:
                 continue
             items.append(make_item("Banque mondiale", ref, title, buyer, n.get("project_ctry_name", ""), published,
@@ -647,7 +657,9 @@ def fetch_simap(cfg, state, matcher):
             title = pick_text(pr.get("title") or pr.get("projectTitle"), ("fr", "de", "it", "en"))
             buyer = pick_text(pr.get("procOfficeName") or pr.get("orderAddress") or pr.get("procOffice"),
                               ("fr", "de", "it", "en"))
-            reasons, targets, score, keep = _keep_or_term(matcher, title, "", buyer, [], f"simap : {term}")
+            reasons, targets, score, keep = _keep_or_term(matcher, "Suisse (simap)", title, "", buyer, [])
+            if not keep:
+                continue
             items.append(make_item("Suisse (simap)", pid, title, buyer, "CHE",
                                    to_date(pr.get("publicationDate") or pr.get("newestPublicationDate")),
                                    to_date(pr.get("offerDeadline") or pr.get("deadline")),
@@ -697,7 +709,7 @@ def fetch_spain(cfg, state, matcher):
     items, url = [], PLACSP_ATOM
     since = since_date(state, "Espagne (PLACSP)", 7).isoformat()
     for _ in range(15):
-        r = HTTP.get(url, timeout=120)
+        r = HTTP.get(url, timeout=(15, 120))  # site parfois injoignable : on abandonne vite
         r.raise_for_status()
         root = ET.fromstring(r.content)
         oldest, nxt = "9999", None
@@ -942,8 +954,8 @@ def main() -> int:
     refiltered = []
     for it in existing:
         buyer = "" if it.get("nature") == "signal" else it.get("acheteur", "")
-        reasons, targets, score, keep = matcher.evaluate(it.get("titre", ""), it.get("resume", ""),
-                                                         buyer, it.get("cpv", []))
+        reasons, targets, score, keep = _keep_or_term(matcher, it.get("source", ""), it.get("titre", ""),
+                                                      it.get("resume", ""), buyer, it.get("cpv", []))
         if it.get("nature") == "signal":
             keep = matcher.is_tender_title(it.get("titre", ""))
             reasons = reasons or it.get("pourquoi", [])
