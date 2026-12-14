@@ -330,15 +330,25 @@ def fetch_ted(cfg, state, matcher):
 
     # Comptes cibles : tout ce qu'ils publient, sur une période plus longue
     since_t = since_date(state, "TED", first.get("ted_comptes_cibles", 365)).strftime("%Y%m%d")
+    # Un nom ajouté depuis le dernier passage est recherché une fois sur toute la période
+    # (365 jours par défaut), pour récupérer ses RFP encore ouvertes ; les autres sur les derniers jours.
     names = sorted({n.replace('"', "") for t in cfg.get("comptes_cibles", []) for n in t["noms"]})
-    for i in range(0, len(names), 15):
-        chunk = names[i:i + 15]
-        q = "(" + " OR ".join(f'buyer-name~"{n}"' for n in chunk) + f") AND publication-date>={since_t}"
-        try:
-            notices += ted_query(q, max_pages=5)
-        except Exception as e:  # un paquet qui échoue ne bloque pas les autres
-            warnings.append(f"Comptes {chunk[0]}…{chunk[-1]} : {str(e)[:120]}")
-        time.sleep(1)
+    known = set(state.get("comptes_connus", []))
+    since_new = (TODAY - dt.timedelta(days=first.get("ted_comptes_cibles", 365))).strftime("%Y%m%d")
+    done = [n for n in names if n in known]
+    for group, since_g, pages in (([n for n in names if n not in known], since_new, 10),
+                                  ([n for n in names if n in known], since_t, 5)):
+        for i in range(0, len(group), 15):
+            chunk = group[i:i + 15]
+            q = "(" + " OR ".join(f'buyer-name~"{n}"' for n in chunk) + f") AND publication-date>={since_g}"
+            try:
+                notices += ted_query(q, max_pages=pages)
+                if since_g == since_new:
+                    done += chunk  # rattrapage réussi : ces noms passent au rythme normal
+            except Exception as e:  # un paquet qui échoue ne bloque pas les autres (réessayé au prochain passage)
+                warnings.append(f"Comptes {chunk[0]}…{chunk[-1]} : {str(e)[:120]}")
+            time.sleep(1)
+    state["comptes_connus"] = sorted(set(done))
 
     for n in notices:
         it = ted_item(n, matcher)
