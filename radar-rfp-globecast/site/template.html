@@ -57,6 +57,10 @@
   .row.target.prospect { border-left-color: #c26a00; }
   .chip.client { background: #e3f0fd; color: #0b5cad; font-weight: 600; }
   .chip.prospect { background: #fdf1e1; color: #a35a00; font-weight: 600; }
+  .chip.sol { background: #fff; color: #33475b; border: 1px solid #c9d3dd; }
+  .solbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 6px 0 4px; }
+  .solbar select { font: inherit; font-size: 15px; padding: 9px 12px; border: 1px solid #b9c6d4; border-radius: 8px; background: #fff; min-width: 260px; }
+  .soldesc { color: var(--muted); font-size: 14px; margin: 8px 0 14px; }
   .switch { display: inline-flex; background: #e9edf1; border-radius: 10px; padding: 4px; gap: 4px; margin: 6px 0 4px; }
   .switch button { appearance: none; border: 0; font: inherit; font-size: 15px; padding: 9px 22px; border-radius: 8px;
     background: transparent; color: var(--muted); cursor: pointer; font-weight: 600; }
@@ -146,11 +150,14 @@ const TABS = [
     pick: () => rfps.filter(isOpen), sort: (a, b) => (a.date_limite || "9999").localeCompare(b.date_limite || "9999"), noAwards: true },
   { id: "targets", label: "Comptes cibles", intro: "Appels d'offres encore ouverts des comptes suivis, choisissez Clients ou Prospects ci-dessous.",
     pick: () => DATA.items.filter(it => (it.comptes || []).length && (!it.date_limite || it.date_limite >= TODAY) && !isAward(it)), sort: (a, b) => (b.publie || b.vu_le).localeCompare(a.publie || a.vu_le), grouped: true },
+  { id: "solutions", label: "Par solution", intro: "Appels d'offres ouverts et signaux presse, triés par solution Globecast.",
+    pick: () => DATA.items.filter(it => (it.solutions || []).length && (it.nature === "signal" || ((it.pourquoi || []).length && isOpen(it)))),
+    sort: (a, b) => (b.publie || b.vu_le || "").localeCompare(a.publie || a.vu_le || ""), bySolution: true, noAwards: true },
   { id: "press", label: "Signaux presse", intro: "Articles récents qui évoquent des appels d'offres, utiles pour les acteurs privés qui ne publient pas sur les portails publics.",
     pick: () => signals, sort: (a, b) => (b.publie || "").localeCompare(a.publie || ""), noAwards: true },
 ];
 
-let current = "new", shown = 60, currentList = null;
+let current = "new", shown = 60, currentList = null, currentSol = null, currentKind = "rfp";
 const LISTE_OF = Object.fromEntries((DATA.comptes || []).map(c => [c.nom, c.liste]));
 const listeClass = (l) => /prospect/i.test(l || "") ? "prospect" : "client";
 
@@ -161,7 +168,7 @@ function filtered(tab) {
   return tab.pick().filter(it =>
     (!src || it.source === src) &&
     (tab.noAwards || withAwards || tab.id === "targets" || !isAward(it)) &&
-    (!q || [it.titre, it.acheteur, it.resume, ...(it.pourquoi || []), ...(it.comptes || [])].join(" ").toLowerCase().includes(q))
+    (!q || [it.titre, it.acheteur, it.resume, ...(it.pourquoi || []), ...(it.comptes || []), ...(it.solutions || [])].join(" ").toLowerCase().includes(q))
   ).sort(tab.sort);
 }
 
@@ -183,7 +190,8 @@ function row(it) {
     (it.score || 0) >= 6 ? `<span class="chip hot">Très pertinent</span>` : "",
     it.type ? `<span class="chip ${isAward(it) ? "award" : ""}">${esc(it.type)}</span>` : "",
     ...(it.comptes || []).map(c => `<span class="chip ${listeClass(LISTE_OF[c])}">${esc(LISTE_OF[c] || "Compte")} · ${esc(c)}</span>`),
-    ...(it.pourquoi || []).slice(0, 4).map(w => `<span class="chip why">${esc(w)}</span>`),
+    ...(it.solutions || []).map(s => `<span class="chip sol">${esc(s)}</span>`),
+    ...(it.pourquoi || []).slice(0, 3).map(w => `<span class="chip why">${esc(w)}</span>`),
   ].join("");
   const meta = [it.acheteur, it.pays].filter(Boolean).map(esc).join(" · ");
   return `<article class="row ${target ? "target " + listeClass(LISTE_OF[it.comptes[0]]) : ""}">
@@ -199,7 +207,21 @@ function render() {
   $("awardsWrap").style.visibility = (tab.noAwards || tab.id === "targets") ? "hidden" : "visible";
   const list = filtered(tab);
   let out = "";
-  if (tab.grouped) {
+  if (tab.bySolution) {
+    const sols = DATA.solutions || [];
+    const kindOk = (it) => currentKind === "all" || it.nature === currentKind;
+    const count = (s) => list.filter(it => kindOk(it) && it.solutions.includes(s)).length;
+    if (!sols.some(s => s.nom === currentSol)) currentSol = (sols.find(s => count(s.nom)) || sols[0] || {}).nom;
+    const kinds = [["rfp", "Appels d'offres ouverts"], ["signal", "Signaux presse"], ["all", "Les deux"]];
+    const sol = sols.find(s => s.nom === currentSol) || {};
+    const sub = list.filter(it => kindOk(it) && (it.solutions || []).includes(currentSol));
+    out += `<div class="solbar"><select id="solSel">${sols.map(s => `<option value="${esc(s.nom)}" ${s.nom === currentSol ? "selected" : ""}>${esc(s.nom)} (${count(s.nom)})</option>`).join("")}</select>
+      <select id="kindSel">${kinds.map(([k, l]) => `<option value="${k}" ${k === currentKind ? "selected" : ""}>${l}</option>`).join("")}</select></div>
+      <p class="soldesc">${esc(sol.description || "")}</p>`;
+    out += sub.length ? `<div class="list">${sub.slice(0, shown).map(row).join("")}</div>` +
+      (sub.length > shown ? `<button class="more" id="more">Afficher plus (${sub.length - shown} restants)</button>` : "")
+      : `<div class="empty">Rien pour cette solution en ce moment.</div>`;
+  } else if (tab.grouped) {
     const listes = [...new Set(DATA.comptes.map(c => c.liste))];
     if (!listes.includes(currentList)) currentList = listes[0];
     const hitsOf = (l) => DATA.comptes.filter(c => c.liste === l && list.some(it => it.comptes.includes(c.nom))).length;
@@ -223,6 +245,8 @@ function render() {
       : `<div class="empty">Rien à afficher ici pour le moment.</div>`;
   }
   $("content").innerHTML = out;
+  if ($("solSel")) $("solSel").onchange = (e) => { currentSol = e.target.value; shown = 60; render(); };
+  if ($("kindSel")) $("kindSel").onchange = (e) => { currentKind = e.target.value; shown = 60; render(); };
   $("content").querySelectorAll(".switch button").forEach(b => b.onclick = () => { currentList = b.dataset.liste; render(); });
   const more = $("more");
   if (more) more.onclick = () => { shown += 60; render(); };
