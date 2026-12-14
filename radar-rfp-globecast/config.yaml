@@ -227,7 +227,7 @@ presse_mots_obligatoires:
   - bid
 
 # ---------------------------------------------------------------------
-# 6. Sources activées (true = oui, false = non)
+# 6. s activées (true = oui, false = non)
 # ---------------------------------------------------------------------
 sources:
   ted: true            # Europe (Journal officiel de l'UE)
@@ -236,6 +236,7 @@ sources:
   sam_gov: true        # États-Unis (ne s'active que si une clé SAM_API_KEY est fournie)
   sites: true          # Sites surveillés (section 4)
   presse: true         # Google Actualités
+  espagne: false
 
 # Historique récupéré au tout premier lancement (en jours)
 premier_lancement_jours:
