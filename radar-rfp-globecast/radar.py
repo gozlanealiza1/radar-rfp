@@ -33,6 +33,7 @@ DATA_FILE = ROOT / "data" / "rfps.json"
 STATE_FILE = ROOT / "data" / "state.json"
 TEMPLATE_FILE = ROOT / "site" / "template.html"
 ACCOUNTS_FILE = ROOT / "comptes.csv"
+SOLUTIONS_FILE = ROOT / "solutions.yaml"
 OUTPUT_FILE = ROOT / "docs" / "index.html"
 
 TODAY = dt.date.today()
@@ -679,6 +680,21 @@ def merge(existing: list[dict], new: list[dict], keep_days: int) -> list[dict]:
     return kept
 
 
+def tag_solutions(items: list[dict]) -> list[dict]:
+    """Rattache chaque avis aux solutions Globecast (solutions.yaml) d'après ses mots et ses codes CPV."""
+    if not SOLUTIONS_FILE.exists():
+        return []
+    sols = yaml.safe_load(SOLUTIONS_FILE.read_text(encoding="utf-8")) or []
+    rules = [(s["nom"], [term_regex(m) for m in s.get("mots") or [] if str(m).strip()],
+              [str(c) for c in s.get("cpv") or []]) for s in sols]
+    for it in items:
+        text = norm(" ".join([it.get("titre", ""), it.get("resume", "")]))
+        it["solutions"] = [name for name, rxs, cpvs in rules
+                           if any(rx.search(text) for rx in rxs)
+                           or any(str(c).startswith(p) for c in it.get("cpv", []) for p in cpvs)]
+    return [{"nom": s["nom"], "description": s.get("description", "")} for s in sols]
+
+
 def build_page(cfg: dict, items: list[dict], state: dict) -> None:
     template = TEMPLATE_FILE.read_text(encoding="utf-8")
     payload = {
@@ -686,6 +702,7 @@ def build_page(cfg: dict, items: list[dict], state: dict) -> None:
         "maj": NOW_ISO,
         "aujourdhui": TODAY.isoformat(),
         "comptes": [{"nom": t["nom"], "liste": t["liste"]} for t in cfg.get("comptes_cibles", [])],
+        "solutions": tag_solutions(items),
         "sources": {k: v for k, v in state.get("sources", {}).items() if k in {s[1] for s in SOURCES}},
         "items": items,
     }

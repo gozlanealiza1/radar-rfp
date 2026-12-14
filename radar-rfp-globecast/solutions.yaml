@@ -1,0 +1,246 @@
+# =====================================================================
+#  Solutions Globecast : sert à trier les RFP et signaux par solution
+#  (onglet "Par solution"). Une RFP peut correspondre à plusieurs solutions.
+#  Pour ajuster : ajouter / enlever des mots dans la liste "mots" d'une solution.
+#  "cpv" : codes de marchés publics qui suffisent à rattacher une RFP à la solution.
+#  Vocabulaire repris des briefs business Globecast (déc. 2025 - mars 2026).
+# =====================================================================
+
+- nom: "Content Exchange"
+  description: "Transport média : acquisition, contribution et distribution par satellite, fibre et IP"
+  cpv: ["64228"]
+  mots:
+    - content exchange
+    - news exchange
+    - échange de contenus
+    - échange de programmes
+    - media transport
+    - transport de flux
+    - transport vidéo
+    - video transport
+    - contribution
+    - acquisition de signaux
+    - signal acquisition
+    - liaison satellite
+    - liaisons satellite
+    - transmission satellite
+    - diffusion satellite
+    - distribution satellite
+    - satellite distribution
+    - capacité satellite
+    - satellite capacity
+    - segment spatial
+    - space segment
+    - téléport
+    - teleport
+    - uplink
+    - downlink
+    - occasional use
+    - live feed
+    - live feeds
+    - international feed
+    - distribution des flux
+    - feed distribution
+    - takers
+    - ayants droit
+    - rights holders
+    - fibre
+    - fiber
+    - biss
+    - dvb-s2
+    - c-band
+    - ku-band
+    - transmission de programmes
+    - retransmission de programmes
+
+- nom: "TV Headend"
+  description: "Tête de réseau TV : traitement et livraison de bouquets de chaînes (IPTV, OTT, DTH)"
+  cpv: []
+  mots:
+    - tête de réseau
+    - têtes de réseau
+    - headend
+    - head-end
+    - iptv
+    - dth
+    - multiplex
+    - multiplexage
+    - statmux
+    - bouquet de chaînes
+    - bouquet tv
+    - channel line-up
+    - line-up
+    - plan de services
+    - accès conditionnel
+    - conditional access
+    - epg
+    - guide des programmes
+    - encodage
+    - encoding
+    - réception satellite
+    - time-shift
+    - start-over
+    - npvr
+
+- nom: "Video OTT"
+  description: "Plateforme OTT / direct-to-consumer : live, replay, VOD, apps, CDN, DRM"
+  cpv: []
+  mots:
+    - ott
+    - plateforme ott
+    - ott platform
+    - streaming
+    - live streaming
+    - video streaming
+    - plateforme de streaming
+    - diffusion en ligne
+    - diffusion sur internet
+    - web tv
+    - webtv
+    - vod
+    - vidéo à la demande
+    - video on demand
+    - replay
+    - catch-up
+    - tv everywhere
+    - direct-to-consumer
+    - d2c
+    - fast channel
+    - cdn
+    - drm
+    - hls
+    - dash
+    - lecteur vidéo
+    - video player
+    - pay-per-view
+    - paiement à la séance
+
+- nom: "Media Preparation"
+  description: "Préparation des contenus : sous-titrage, localisation, versions, contrôle qualité"
+  cpv: []
+  mots:
+    - media preparation
+    - préparation des contenus
+    - préparation de contenus
+    - sous-titrage
+    - sous-titres
+    - subtitling
+    - subtitles
+    - doublage
+    - dubbing
+    - audiodescription
+    - audio description
+    - localisation des contenus
+    - content localization
+    - versioning
+    - contrôle qualité
+    - quality control
+    - compliance recording
+    - enregistrement de conformité
+    - transcodage
+    - transcoding
+    - livraison de fichiers
+    - file delivery
+    - préparation vod
+    - vod preparation
+    - closed captions
+
+- nom: "Remote Production"
+  description: "Production live à distance : contribution des sites, réalisation, commentaires, habillage"
+  cpv: ["92221"]
+  mots:
+    - remote production
+    - production à distance
+    - production déportée
+    - remi
+    - cloud production
+    - live production
+    - production live
+    - production en direct
+    - captation
+    - captation vidéo
+    - retransmission en direct
+    - retransmission des matchs
+    - retransmission d'événements
+    - production des matchs
+    - matchs en direct
+    - car régie
+    - car-régie
+    - outside broadcast
+    - ob van
+    - host broadcast
+    - host broadcaster
+    - commentaires à distance
+    - remote commentary
+    - multicam
+    - multi-caméras
+    - événements sportifs
+    - sports events
+    - live events
+
+- nom: "Asset Management"
+  description: "Gestion des médias (MAM) : ingest, indexation IA, archives, clips, marketplace"
+  cpv: []
+  mots:
+    - asset management
+    - media asset management
+    - mam
+    - gestion des médias
+    - gestion d'actifs médias
+    - gestion des contenus vidéo
+    - archives audiovisuelles
+    - archivage vidéo
+    - archivage audiovisuel
+    - numérisation des archives
+    - indexation
+    - catalogage
+    - métadonnées
+    - metadata
+    - highlights
+    - clipping
+    - media marketplace
+    - ingest
+
+- nom: "Live Playout"
+  description: "Playout live intégré : chaînes sport et info, multi-chaînes, régie finale"
+  cpv: []
+  mots:
+    - live playout
+    - playout live
+    - régie finale
+    - master control
+    - mcr
+    - chaîne d'information
+    - chaîne d'info
+    - news channel
+    - chaîne sportive
+    - chaînes sportives
+    - sports channel
+    - habillage antenne
+    - graphics insertion
+    - scte
+
+- nom: "Channel Playout"
+  description: "Playout de chaînes à partir de fichiers, dans le cloud : lancement de chaînes, PRA"
+  cpv: []
+  mots:
+    - playout
+    - channel playout
+    - cloud playout
+    - playout cloud
+    - channel origination
+    - diffusion de chaînes
+    - diffusion des chaînes
+    - régie de diffusion
+    - automatisation de diffusion
+    - automatisation de la diffusion
+    - playlist
+    - grille de programmes
+    - chaîne thématique
+    - pop-up channel
+    - chaîne éphémère
+    - disaster recovery
+    - plan de reprise
+    - simulcast
+    - lancement de chaîne
+    - channel launch
