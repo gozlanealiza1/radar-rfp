@@ -57,6 +57,27 @@
   "vu_le": "2026-12-15"
  },
  {
+  "score": 3,
+  "id": "Banque mondiale:OP00487332",
+  "source": "Banque mondiale",
+  "ref": "OP00487332",
+  "titre": "Recrutement d’un prestataire pour les diffusions et la gestion des espaces médiatiques (télévision, radio, transports en commun et médias en ligne) pour la campagne de communication de l’enregistrement de masse de la population à l’identifiant unique",
+  "acheteur": "West Africa Unique Identification for Regional Integration and Inclusion - Phase 2",
+  "pays": "Western and Central Africa",
+  "publie": "2026-12-14",
+  "date_limite": "",
+  "lien": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487332",
+  "type": "Contract Award",
+  "cpv": [],
+  "pourquoi": [
+   "television"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "Contract Award   Project: P169594-West Africa Unique Identification for Regional Integration and Inclusion - Phase 2  Loan/Credit/TF Info: IDA-D6090  Bid/Contract Reference No: BF-WURI - BURKINA FASO-577071-NC-RFQ  Procurement Method: RFQ-Demande de prix  Scope of Contract:  Recrutement d'un prest",
+  "vu_le": "2026-12-15"
+ },
+ {
   "score": 0,
   "id": "Presse:https://news.google.com/rss/articles/CBMilgFBVV95cUxQTE83Q1pfS1RRWU1zelVlblNXRFhnQnVFV2hMYmdaZHB5eVdjaE5tQ2tZZzVSLUZ2UjJsc00wcFZsQ2hGYS14NnRPclY4QWZsWmw0VnltU1VxcUE5b1cxQWlWemZMLUFtdDRBZ1dWcFFuS1lKMnNFZUZkZEUyMGpEMDBsdkt2cUF1anhKMERYazl1dHpzb3c?oc=5",
   "source": "Presse",
@@ -2729,6 +2750,27 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-10"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMikwFBVV95cUxNektIdXVFbi1ZZk9INm1oTTRrNThwTmhGWi1GSEFlcmctZ1lzc2pYYmUyWVN4ZVJWcjRUdjIzaEFIb2ZiYW5ZX0dRMDc5UmlhMGgtNDFVbTNLOTJZNGN6bFJwd1dhQVJxUkJSOGxsWjdEVHpoeUVrVTR3ZlFVUTV6TWZ1TWNTaHFtYlFxWFZGcnRoY2c?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNektIdXVFbi1ZZk9INm1oTTRrNThwTmhGWi1GSEFlcmctZ1lzc2pYYmUyWVN4ZVJWcjRUdjIzaEFIb2ZiYW5ZX0dRMDc5UmlhMGgtNDFVbTNLOTJZNGN6bFJwd1dhQVJxUkJSOGxsWjdEVHpoeUVrVTR3ZlFVUTV6TWZ1TWNTaHFtYlFxWFZGcnRoY2c?oc=5",
+  "titre": "ICC opens Australia media rights tender for 2028–2031 events - MediaNews4U",
+  "acheteur": "MediaNews4U",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNektIdXVFbi1ZZk9INm1oTTRrNThwTmhGWi1GSEFlcmctZ1lzc2pYYmUyWVN4ZVJWcjRUdjIzaEFIb2ZiYW5ZX0dRMDc5UmlhMGgtNDFVbTNLOTJZNGN6bFJwd1dhQVJxUkJSOGxsWjdEVHpoeUVrVTR3ZlFVUTV6TWZ1TWNTaHFtYlFxWFZGcnRoY2c?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-15"
  },
  {
   "score": 0,
