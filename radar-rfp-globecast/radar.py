@@ -907,7 +907,8 @@ def build_page(cfg: dict, items: list[dict], state: dict) -> None:
         "aujourdhui": TODAY.isoformat(),
         "comptes": [{"nom": t["nom"], "liste": t["liste"]} for t in cfg.get("comptes_cibles", [])],
         "solutions": tag_solutions(items),
-        "sources": {k: v for k, v in state.get("sources", {}).items() if k in {s[1] for s in SOURCES}},
+        "sources": {k: v for k, v in state.get("sources", {}).items()  # les sources désactivées ne s'affichent pas
+                    if k in {s[1] for s in SOURCES} and v.get("etat") != "désactivée"},
         "items": items,
     }
     blob = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
