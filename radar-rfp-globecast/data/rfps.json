@@ -1,6 +1,89 @@
 [
  {
   "score": 3,
+  "id": "TED:871459-2026",
+  "source": "TED",
+  "ref": "871459-2026",
+  "titre": "France – Services de production télévisuelle – Exploitation, encodage et production des évènements sportifs de France Télévisions",
+  "acheteur": "France Télévisions",
+  "pays": "FRA",
+  "publie": "2026-12-16",
+  "date_limite": "2027-01-05",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/871459-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "92221000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [
+   "France Télévisions"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-16"
+ },
+ {
+  "score": 3,
+  "id": "TED:872180-2026",
+  "source": "TED",
+  "ref": "872180-2026",
+  "titre": "Pologne – Services internet – Świadczenie usług dostępu do internetu i TV w internatach",
+  "acheteur": "Agencja Mienia Wojskowego",
+  "pays": "POL",
+  "publie": "2026-12-16",
+  "date_limite": "2027-01-05",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/872180-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72400000",
+   "64228000",
+   "72400000",
+   "64228100"
+  ],
+  "pourquoi": [
+   "CPV 64228100",
+   "CPV 64228000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-16"
+ },
+ {
+  "score": 3,
+  "id": "TED:872579-2026",
+  "source": "TED",
+  "ref": "872579-2026",
+  "titre": "Estonie – Services d'organisation d'événements – TV saatesarja Noor Meister 2027 kaheksa (8) eriala kutsemeistrivõistluste korraldamine",
+  "acheteur": "Haridus- ja Noorteamet",
+  "pays": "EST",
+  "publie": "2026-12-16",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/872579-2026",
+  "type": "Attribution",
+  "cpv": [
+   "79952000",
+   "92221000",
+   "80212000",
+   "79952000",
+   "79952000",
+   "92221000",
+   "80212000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-16"
+ },
+ {
+  "score": 3,
   "id": "TED:865246-2026",
   "source": "TED",
   "ref": "865246-2026",
@@ -29,6 +112,27 @@
   "vu_le": "2026-12-14"
  },
  {
+  "score": 3,
+  "id": "Banque mondiale:OP00487332",
+  "source": "Banque mondiale",
+  "ref": "OP00487332",
+  "titre": "Recrutement d’un prestataire pour les diffusions et la gestion des espaces médiatiques (télévision, radio, transports en commun et médias en ligne) pour la campagne de communication de l’enregistrement de masse de la population à l’identifiant unique",
+  "acheteur": "West Africa Unique Identification for Regional Integration and Inclusion - Phase 2",
+  "pays": "Western and Central Africa",
+  "publie": "2026-12-14",
+  "date_limite": "",
+  "lien": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487332",
+  "type": "Contract Award",
+  "cpv": [],
+  "pourquoi": [
+   "television"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "Contract Award   Project: P169594-West Africa Unique Identification for Regional Integration and Inclusion - Phase 2  Loan/Credit/TF Info: IDA-D6090  Bid/Contract Reference No: BF-WURI - BURKINA FASO-577071-NC-RFQ  Procurement Method: RFQ-Demande de prix  Scope of Contract:  Recrutement d'un prest",
+  "vu_le": "2026-12-15"
+ },
+ {
   "score": 1,
   "id": "Find a Tender (UK):118118-2026",
   "source": "Find a Tender (UK)",
@@ -54,28 +158,7 @@
   ],
   "nature": "rfp",
   "resume": "The BBC requires a supplier to design, supply, install, operate and remove audio systems for the BBC Proms at the Royal Albert Hall, with potential support for performances at other UK venues and off-site rehearsals. Requirements range from sound playback and light sound enhancement to full amplific",
-  "vu_le": "2026-12-15"
- },
- {
-  "score": 3,
-  "id": "Banque mondiale:OP00487332",
-  "source": "Banque mondiale",
-  "ref": "OP00487332",
-  "titre": "Recrutement d’un prestataire pour les diffusions et la gestion des espaces médiatiques (télévision, radio, transports en commun et médias en ligne) pour la campagne de communication de l’enregistrement de masse de la population à l’identifiant unique",
-  "acheteur": "West Africa Unique Identification for Regional Integration and Inclusion - Phase 2",
-  "pays": "Western and Central Africa",
-  "publie": "2026-12-14",
-  "date_limite": "",
-  "lien": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487332",
-  "type": "Contract Award",
-  "cpv": [],
-  "pourquoi": [
-   "television"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "Contract Award   Project: P169594-West Africa Unique Identification for Regional Integration and Inclusion - Phase 2  Loan/Credit/TF Info: IDA-D6090  Bid/Contract Reference No: BF-WURI - BURKINA FASO-577071-NC-RFQ  Procurement Method: RFQ-Demande de prix  Scope of Contract:  Recrutement d'un prest",
-  "vu_le": "2026-12-15"
+  "vu_le": "2026-12-16"
  },
  {
   "score": 0,
@@ -3339,6 +3422,27 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-09"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3VQWGdpYnlRVHN3RGxvNkN1U1JRdmUtUHpOVnVMVDhuWG93Y0p2SVNHbGtyd3hsY3Y5SlI5YTUtTG9YSnV3UkRMQ05nUXB5akxLRk8xaGd4LWRCMkdfdWM5Q3p0OVZ4WTNRenVtQUJBZlpPMlgtaWZSTVlHWG12bDBiTEtpNFI0S2xJS2xkcGpobzFoZk0wcjVoYk5yQWVaS2wybE5nTlBfVHZFaGJ3X0RmYU1wZw?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3VQWGdpYnlRVHN3RGxvNkN1U1JRdmUtUHpOVnVMVDhuWG93Y0p2SVNHbGtyd3hsY3Y5SlI5YTUtTG9YSnV3UkRMQ05nUXB5akxLRk8xaGd4LWRCMkdfdWM5Q3p0OVZ4WTNRenVtQUJBZlpPMlgtaWZSTVlHWG12bDBiTEtpNFI0S2xJS2xkcGpobzFoZk0wcjVoYk5yQWVaS2wybE5nTlBfVHZFaGJ3X0RmYU1wZw?oc=5",
+  "titre": "FIFA picks US-led bid as 2031 Women's World Cup host and UK project for 2035 edition - ABC7 Chicago",
+  "acheteur": "ABC7 Chicago",
+  "pays": "",
+  "publie": "2026-11-23",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3VQWGdpYnlRVHN3RGxvNkN1U1JRdmUtUHpOVnVMVDhuWG93Y0p2SVNHbGtyd3hsY3Y5SlI5YTUtTG9YSnV3UkRMQ05nUXB5akxLRk8xaGd4LWRCMkdfdWM5Q3p0OVZ4WTNRenVtQUJBZlpPMlgtaWZSTVlHWG12bDBiTEtpNFI0S2xJS2xkcGpobzFoZk0wcjVoYk5yQWVaS2wybE5nTlBfVHZFaGJ3X0RmYU1wZw?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-16"
  },
  {
   "score": 0,
