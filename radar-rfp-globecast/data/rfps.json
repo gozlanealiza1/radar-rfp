@@ -1,6 +1,127 @@
 [
  {
   "score": 3,
+  "id": "TED:875959-2026",
+  "source": "TED",
+  "ref": "875959-2026",
+  "titre": "Roumanie – Services de publicité – Acord-cadru Lot I - Servicii de publicitate în presa scrisă și online Lot II – Servicii de informare și publicitate în faza implementării proiectelor derulate de Municipiul Arad",
+  "acheteur": "MUNICIPIUL ARAD",
+  "pays": "ROU",
+  "publie": "2026-12-17",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/875959-2026",
+  "type": "Attribution",
+  "cpv": [
+   "79341000",
+   "79341000",
+   "79341000",
+   "22462000",
+   "79342200",
+   "92211000",
+   "92221000"
+  ],
+  "pourquoi": [
+   "CPV 92221000",
+   "CPV 92211000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-17"
+ },
+ {
+  "score": 3,
+  "id": "TED:877842-2026",
+  "source": "TED",
+  "ref": "877842-2026",
+  "titre": "Espagne – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Mantenimiento del Port Community System Teleport 2.0",
+  "acheteur": "Presidencia de la Autoridad Portuaria de la Bahía de Algeciras",
+  "pays": "ESP",
+  "publie": "2026-12-17",
+  "date_limite": "2027-01-25",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/877842-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72000000",
+   "72222300",
+   "72227000",
+   "72267100",
+   "72600000",
+   "72000000",
+   "72222300",
+   "72227000"
+  ],
+  "pourquoi": [
+   "teleport"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-17"
+ },
+ {
+  "score": 3,
+  "id": "TED:878979-2026",
+  "source": "TED",
+  "ref": "878979-2026",
+  "titre": "Norvège – Système de surveillance vidéo – Framework agreement for a camera monitoring system and operation.",
+  "acheteur": "Domstoladministrasjonen",
+  "pays": "NOR",
+  "publie": "2026-12-17",
+  "date_limite": "2027-01-29",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/878979-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32323500",
+   "30200000",
+   "32234000",
+   "32235000",
+   "32333200",
+   "35125000",
+   "35125300",
+   "48000000"
+  ],
+  "pourquoi": [
+   "CPV 92222000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-17"
+ },
+ {
+  "score": 3,
+  "id": "TED:879597-2026",
+  "source": "TED",
+  "ref": "879597-2026",
+  "titre": "Finlande – Services internet – Kaapeli-TV ja laajakaistaliittymät",
+  "acheteur": "Wartalo Kodit Oy",
+  "pays": "FIN",
+  "publie": "2026-12-17",
+  "date_limite": "2027-01-29",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/879597-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "72400000",
+   "64228000",
+   "72318000",
+   "92232000",
+   "72400000",
+   "64228000",
+   "72318000",
+   "92232000"
+  ],
+  "pourquoi": [
+   "CPV 64228000",
+   "CPV 92232000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-17"
+ },
+ {
+  "score": 3,
   "id": "TED:871459-2026",
   "source": "TED",
   "ref": "871459-2026",
@@ -158,7 +279,7 @@
   ],
   "nature": "rfp",
   "resume": "The BBC requires a supplier to design, supply, install, operate and remove audio systems for the BBC Proms at the Royal Albert Hall, with potential support for performances at other UK venues and off-site rehearsals. Requirements range from sound playback and light sound enhancement to full amplific",
-  "vu_le": "2026-12-16"
+  "vu_le": "2026-12-17"
  },
  {
   "score": 0,
@@ -1914,8 +2035,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Canal+",
-   "Disney"
+   "Disney",
+   "Canal+"
   ],
   "nature": "signal",
   "resume": "",
@@ -2099,8 +2220,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Canal+",
-   "Disney"
+   "Disney",
+   "Canal+"
   ],
   "nature": "signal",
   "resume": "",
@@ -2123,8 +2244,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Canal+",
-   "Disney"
+   "Disney",
+   "Canal+"
   ],
   "nature": "signal",
   "resume": "",
