@@ -61,36 +61,6 @@
  },
  {
   "score": 3,
-  "id": "TED:878979-2026",
-  "source": "TED",
-  "ref": "878979-2026",
-  "titre": "Norvège – Système de surveillance vidéo – Framework agreement for a camera monitoring system and operation.",
-  "acheteur": "Domstoladministrasjonen",
-  "pays": "NOR",
-  "publie": "2026-12-17",
-  "date_limite": "2027-01-29",
-  "lien": "https://ted.europa.eu/fr/notice/-/detail/878979-2026",
-  "type": "Avis de marché",
-  "cpv": [
-   "32323500",
-   "30200000",
-   "32234000",
-   "32235000",
-   "32333200",
-   "35125000",
-   "35125300",
-   "48000000"
-  ],
-  "pourquoi": [
-   "CPV 92222000"
-  ],
-  "comptes": [],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-17"
- },
- {
-  "score": 3,
   "id": "TED:879597-2026",
   "source": "TED",
   "ref": "879597-2026",
@@ -114,6 +84,36 @@
   "pourquoi": [
    "CPV 64228000",
    "CPV 92232000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-17"
+ },
+ {
+  "score": 3,
+  "id": "TED:878979-2026",
+  "source": "TED",
+  "ref": "878979-2026",
+  "titre": "Norvège – Système de surveillance vidéo – Framework agreement for a camera monitoring system and operation.",
+  "acheteur": "Domstoladministrasjonen",
+  "pays": "NOR",
+  "publie": "2026-12-17",
+  "date_limite": "2027-01-29",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/878979-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "32323500",
+   "30200000",
+   "32234000",
+   "32235000",
+   "32333200",
+   "35125000",
+   "35125300",
+   "48000000"
+  ],
+  "pourquoi": [
+   "CPV 92222000"
   ],
   "comptes": [],
   "nature": "rfp",
@@ -252,34 +252,6 @@
   "nature": "rfp",
   "resume": "Contract Award   Project: P169594-West Africa Unique Identification for Regional Integration and Inclusion - Phase 2  Loan/Credit/TF Info: IDA-D6090  Bid/Contract Reference No: BF-WURI - BURKINA FASO-577071-NC-RFQ  Procurement Method: RFQ-Demande de prix  Scope of Contract:  Recrutement d'un prest",
   "vu_le": "2026-12-15"
- },
- {
-  "score": 1,
-  "id": "Find a Tender (UK):118118-2026",
-  "source": "Find a Tender (UK)",
-  "ref": "118118-2026",
-  "titre": "Proms Audio Solution 2026",
-  "acheteur": "BBC (British Broadcasting Corporation)",
-  "pays": "GBR",
-  "publie": "2026-12-14",
-  "date_limite": "2027-01-15",
-  "lien": "https://www.find-tender.service.gov.uk/Notice/118118-2026",
-  "type": "Avis de marché",
-  "cpv": [
-   "32340000",
-   "32350000",
-   "32360000",
-   "92370000"
-  ],
-  "pourquoi": [
-   "broadcast"
-  ],
-  "comptes": [
-   "BBC"
-  ],
-  "nature": "rfp",
-  "resume": "The BBC requires a supplier to design, supply, install, operate and remove audio systems for the BBC Proms at the Royal Albert Hall, with potential support for performances at other UK venues and off-site rehearsals. Requirements range from sound playback and light sound enhancement to full amplific",
-  "vu_le": "2026-12-17"
  },
  {
   "score": 0,
@@ -704,7 +676,7 @@
   "id": "Presse:https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0pVNDJHRHRCcHFfalJzdFkxLWp5QVhwSGtvbEtNc1Y0ekFIMTdBVDU5MkFQb0htaWZPRGhEeU1NU2NUVDRIaVVDMXdVTEZlVHc5bENNSV83RURNZXZjTHlOendEbnNZRW02aTZrNU1TQjFvTnVjczRoUlhRX3FPdUI3RkFONjhVUm5LYUVsT3l3eUtZdUFwWk1abGtKSUFXaHhLSV82d1JycE5RWVdMMXFKb2xJZ2lPSzFEeFg3VQ?oc=5",
   "source": "Presse",
   "ref": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0pVNDJHRHRCcHFfalJzdFkxLWp5QVhwSGtvbEtNc1Y0ekFIMTdBVDU5MkFQb0htaWZPRGhEeU1NU2NUVDRIaVVDMXdVTEZlVHc5bENNSV83RURNZXZjTHlOendEbnNZRW02aTZrNU1TQjFvTnVjczRoUlhRX3FPdUI3RkFONjhVUm5LYUVsT3l3eUtZdUFwWk1abGtKSUFXaHhLSV82d1JycE5RWVdMMXFKb2xJZ2lPSzFEeFg3VQ?oc=5",
-  "titre": "Ligue 1 : beIN Sports signe son grand retour en remportant l'appel d'offres - Les Echos",
+  "titre": "Ligue 1 : BeIN Sports signe son grand retour en remportant l'appel d'offres - Les Echos",
   "acheteur": "Les Echos",
   "pays": "",
   "publie": "2026-12-08",
@@ -2035,8 +2007,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Disney",
-   "Canal+"
+   "Canal+",
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -2220,8 +2192,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Disney",
-   "Canal+"
+   "Canal+",
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
@@ -2244,8 +2216,8 @@
    "recherche : \"Canal+\" \"appel d'offres\""
   ],
   "comptes": [
-   "Disney",
-   "Canal+"
+   "Canal+",
+   "Disney"
   ],
   "nature": "signal",
   "resume": "",
