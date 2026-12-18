@@ -106,6 +106,57 @@
  },
  {
   "score": 3,
+  "id": "Find a Tender (UK):120351-2026",
+  "source": "Find a Tender (UK)",
+  "ref": "120351-2026",
+  "titre": "Transport Technology (Second Framework)",
+  "acheteur": "Government Commercial Agency",
+  "pays": "GBR",
+  "publie": "2026-12-18",
+  "date_limite": "",
+  "lien": "https://www.find-tender.service.gov.uk/Notice/120351-2026",
+  "type": "Préinformation",
+  "cpv": [
+   "09330000",
+   "18100000",
+   "30120000",
+   "30160000",
+   "30200000",
+   "31000000",
+   "32000000",
+   "34000000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "RM6347.2 Transport Technology is the second successive Framework in the Transport Technology open framework series. This open framework series went live with RM6347 Transport Technology (OCID number: ocds-h6vhtk-04ec9e) in October 2025. It is now reopening to enable new suppliers to join.  \nRM6347.2",
+  "vu_le": "2026-12-18"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkltN3hhUEpZUDNBaF83R2FEMl9iQ0I0b1NHeENRSHlLcDc0akxFdV9PT3NXOENNcEU3UDNsa3huSHRyZjdKcU5kSkR1Y0FyZDFncmt0RnFiQTZhSFpaX0w3MUMtMHJNVkw5dmZqNnluTEo3d01lMkVHalljN3otcG1aUDdPV3NpSVNZ?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkltN3hhUEpZUDNBaF83R2FEMl9iQ0I0b1NHeENRSHlLcDc0akxFdV9PT3NXOENNcEU3UDNsa3huSHRyZjdKcU5kSkR1Y0FyZDFncmt0RnFiQTZhSFpaX0w3MUMtMHJNVkw5dmZqNnluTEo3d01lMkVHalljN3otcG1aUDdPV3NpSVNZ?oc=5",
+  "titre": "Greece’s Eurovision 2027 Selection to Go Ahead Despite Tender Uncertainty - GreekReporter.com",
+  "acheteur": "GreekReporter.com",
+  "pays": "",
+  "publie": "2026-12-18",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkltN3hhUEpZUDNBaF83R2FEMl9iQ0I0b1NHeENRSHlLcDc0akxFdV9PT3NXOENNcEU3UDNsa3huSHRyZjdKcU5kSkR1Y0FyZDFncmt0RnFiQTZhSFpaX0w3MUMtMHJNVkw5dmZqNnluTEo3d01lMkVHalljN3otcG1aUDdPV3NpSVNZ?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-18"
+ },
+ {
+  "score": 3,
   "id": "TED:875959-2026",
   "source": "TED",
   "ref": "875959-2026",
