@@ -3,45 +3,45 @@
   "TED": {
    "description": "Europe : Journal officiel de l'UE",
    "etat": "ok",
-   "dernier_essai": "2026-12-17T16:31:45Z",
-   "dernier_succes": "2026-12-17T16:31:45Z",
-   "trouves_dernier_passage": 8,
+   "dernier_essai": "2026-12-18T01:29:56Z",
+   "dernier_succes": "2026-12-18T01:29:56Z",
+   "trouves_dernier_passage": 14,
    "message": ""
   },
   "BOAMP": {
    "description": "France : marchés publics",
-   "etat": "ok",
-   "dernier_essai": "2026-12-17T16:31:45Z",
+   "etat": "erreur",
+   "dernier_essai": "2026-12-18T01:29:56Z",
    "dernier_succes": "2026-12-17T16:31:45Z",
    "trouves_dernier_passage": 0,
-   "message": ""
+   "message": "HTTPError : 500 Server Error: Internal Server Error for url: https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/records?where=dateparution%3Ddate%272026-12-15%27&limit=100&offset=0&order_by=idweb"
   },
   "Find a Tender (UK)": {
    "description": "Royaume-Uni",
    "etat": "ok",
-   "dernier_essai": "2026-12-17T16:31:45Z",
+   "dernier_essai": "2026-12-18T01:29:56Z",
    "message": "",
-   "dernier_succes": "2026-12-17T16:31:45Z",
+   "dernier_succes": "2026-12-18T01:29:56Z",
    "trouves_dernier_passage": 0
   },
   "SAM.gov (US)": {
    "description": "États-Unis : marchés fédéraux",
    "etat": "désactivée",
    "message": "Désactivé : ajoutez une clé SAM_API_KEY pour les États-Unis (voir le guide).",
-   "dernier_essai": "2026-12-17T16:31:45Z"
+   "dernier_essai": "2026-12-18T01:29:56Z"
   },
   "Presse": {
    "description": "Google Actualités : acteurs privés",
    "etat": "ok",
-   "dernier_essai": "2026-12-17T16:31:45Z",
-   "dernier_succes": "2026-12-17T16:31:45Z",
-   "trouves_dernier_passage": 34,
-   "message": ""
+   "dernier_essai": "2026-12-18T01:29:56Z",
+   "dernier_succes": "2026-12-18T01:29:56Z",
+   "trouves_dernier_passage": 24,
+   "message": "Avertissement : 2 recherche(s) sur 16 refusée(s) par Google"
   },
   "Sites surveillés": {
    "description": "Plateformes d'achat, sites de prospects",
    "etat": "désactivée",
-   "dernier_essai": "2026-12-17T16:31:45Z",
+   "dernier_essai": "2026-12-18T01:29:56Z",
    "dernier_succes": "2026-11-03T13:36:11Z",
    "trouves_dernier_passage": 0,
    "message": "Aucun site dans pages_a_surveiller (config.yaml)."
@@ -49,43 +49,43 @@
   "Banque mondiale": {
    "description": "Monde : projets financés par la Banque mondiale",
    "etat": "ok",
-   "dernier_essai": "2026-12-17T16:31:45Z",
-   "dernier_succes": "2026-12-17T16:31:45Z",
+   "dernier_essai": "2026-12-18T01:29:56Z",
+   "dernier_succes": "2026-12-18T01:29:56Z",
    "trouves_dernier_passage": 0,
    "message": ""
   },
   "PNUD (ONU)": {
    "description": "Monde : agences de l'ONU (PNUD)",
    "etat": "ok",
-   "dernier_essai": "2026-12-17T16:31:45Z",
-   "dernier_succes": "2026-12-17T16:31:45Z",
+   "dernier_essai": "2026-12-18T01:29:56Z",
+   "dernier_succes": "2026-12-18T01:29:56Z",
    "trouves_dernier_passage": 0,
    "message": ""
   },
   "Suisse (simap)": {
    "description": "Suisse : marchés publics",
    "etat": "ok",
-   "dernier_essai": "2026-12-17T16:31:45Z",
-   "dernier_succes": "2026-12-17T16:31:45Z",
-   "trouves_dernier_passage": 0,
+   "dernier_essai": "2026-12-18T01:29:56Z",
+   "dernier_succes": "2026-12-18T01:29:56Z",
+   "trouves_dernier_passage": 1,
    "message": ""
   },
   "Canada (CanadaBuys)": {
    "description": "Canada : marchés fédéraux",
    "etat": "ok",
-   "dernier_essai": "2026-12-17T16:31:45Z",
-   "dernier_succes": "2026-12-17T16:31:45Z",
+   "dernier_essai": "2026-12-18T01:29:56Z",
+   "dernier_succes": "2026-12-18T01:29:56Z",
    "trouves_dernier_passage": 0,
    "message": ""
   },
   "Espagne (PLACSP)": {
    "description": "Espagne : tous les marchés publics, y compris les petits",
    "etat": "désactivée",
-   "dernier_essai": "2026-12-17T16:31:45Z",
+   "dernier_essai": "2026-12-18T01:29:56Z",
    "message": "Désactivée dans config.yaml"
   }
  },
- "dernier_passage": "2026-12-17T16:31:45Z",
+ "dernier_passage": "2026-12-18T01:29:56Z",
  "pages_vues": {
   "https://tv5.e-marchespublics.com/": [
    "https://tv5.e-marchespublics.com/tv5.e-marchespublics.com",

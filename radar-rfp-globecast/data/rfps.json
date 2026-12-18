@@ -1,6 +1,111 @@
 [
  {
   "score": 3,
+  "id": "Suisse (simap):f148e56b-e8dd-47e6-a64f-7dd808272656",
+  "source": "Suisse (simap)",
+  "ref": "f148e56b-e8dd-47e6-a64f-7dd808272656",
+  "titre": "(26096) 609 Internet via LEO Satellites",
+  "acheteur": "Office fédéral des constructions et de la logistique OFCL",
+  "pays": "CHE",
+  "publie": "2026-12-18",
+  "date_limite": "",
+  "lien": "https://www.simap.ch/fr/project-detail/f148e56b-e8dd-47e6-a64f-7dd808272656",
+  "type": "Avis de marché",
+  "cpv": [],
+  "pourquoi": [
+   "satellit"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-14"
+ },
+ {
+  "score": 3,
+  "id": "TED:881221-2026",
+  "source": "TED",
+  "ref": "881221-2026",
+  "titre": "Espagne – Retransmission de programmes de télévision et de radio – Transporte de señales de TV y radio, y de emisión en TDT",
+  "acheteur": "Compras de la Corporación de Radio y Televisión Española S.A.",
+  "pays": "ESP",
+  "publie": "2026-12-18",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/881221-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64228000",
+   "64228000",
+   "64228100",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92220000",
+   "CPV 64228100"
+  ],
+  "comptes": [
+   "RTVE"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-18"
+ },
+ {
+  "score": 3,
+  "id": "TED:882864-2026",
+  "source": "TED",
+  "ref": "882864-2026",
+  "titre": "Espagne – Services d'interprétation – SERVICIO DE INTERPRETACIÓN DE LENGUA DE SIGNOS ESPAÑOLA (ILSE) PARA LOS PROGRAMAS DE CANAL SUR RADIO Y TELEVISIÓN, S.A.",
+  "acheteur": "CANAL SUR RADIO Y TELEVISION, S.A.",
+  "pays": "ESP",
+  "publie": "2026-12-18",
+  "date_limite": "2027-01-18",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/882864-2026",
+  "type": "Avis de marché",
+  "cpv": [
+   "79540000",
+   "92220000",
+   "79540000",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92220000"
+  ],
+  "comptes": [],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-18"
+ },
+ {
+  "score": 3,
+  "id": "TED:884513-2026",
+  "source": "TED",
+  "ref": "884513-2026",
+  "titre": "Espagne – Retransmission de programmes de télévision et de radio – Transporte de señales de TV y radio, y de emisión en TDT",
+  "acheteur": "Compras de la Corporación de Radio y Televisión Española S.A.",
+  "pays": "ESP",
+  "publie": "2026-12-18",
+  "date_limite": "",
+  "lien": "https://ted.europa.eu/fr/notice/-/detail/884513-2026",
+  "type": "Attribution",
+  "cpv": [
+   "64228000",
+   "64228000",
+   "64228100",
+   "92220000"
+  ],
+  "pourquoi": [
+   "CPV 92220000",
+   "CPV 64228100"
+  ],
+  "comptes": [
+   "RTVE"
+  ],
+  "nature": "rfp",
+  "resume": "",
+  "vu_le": "2026-12-18"
+ },
+ {
+  "score": 3,
   "id": "TED:875959-2026",
   "source": "TED",
   "ref": "875959-2026",
@@ -118,7 +223,7 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-12-17"
+  "vu_le": "2026-12-18"
  },
  {
   "score": 3,
@@ -3602,27 +3707,6 @@
    "France Télévisions",
    "GR1"
   ],
-  "nature": "rfp",
-  "resume": "",
-  "vu_le": "2026-12-14"
- },
- {
-  "score": 3,
-  "id": "Suisse (simap):f148e56b-e8dd-47e6-a64f-7dd808272656",
-  "source": "Suisse (simap)",
-  "ref": "f148e56b-e8dd-47e6-a64f-7dd808272656",
-  "titre": "(26096) 609 Internet via LEO Satellites",
-  "acheteur": "Office fédéral des constructions et de la logistique OFCL",
-  "pays": "CHE",
-  "publie": "2026-11-20",
-  "date_limite": "",
-  "lien": "https://www.simap.ch/fr/project-detail/f148e56b-e8dd-47e6-a64f-7dd808272656",
-  "type": "Avis de marché",
-  "cpv": [],
-  "pourquoi": [
-   "satellit"
-  ],
-  "comptes": [],
   "nature": "rfp",
   "resume": "",
   "vu_le": "2026-12-14"
