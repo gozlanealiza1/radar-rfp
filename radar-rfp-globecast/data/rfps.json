@@ -105,6 +105,27 @@
   "vu_le": "2026-12-18"
  },
  {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkltN3hhUEpZUDNBaF83R2FEMl9iQ0I0b1NHeENRSHlLcDc0akxFdV9PT3NXOENNcEU3UDNsa3huSHRyZjdKcU5kSkR1Y0FyZDFncmt0RnFiQTZhSFpaX0w3MUMtMHJNVkw5dmZqNnluTEo3d01lMkVHalljN3otcG1aUDdPV3NpSVNZ?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkltN3hhUEpZUDNBaF83R2FEMl9iQ0I0b1NHeENRSHlLcDc0akxFdV9PT3NXOENNcEU3UDNsa3huSHRyZjdKcU5kSkR1Y0FyZDFncmt0RnFiQTZhSFpaX0w3MUMtMHJNVkw5dmZqNnluTEo3d01lMkVHalljN3otcG1aUDdPV3NpSVNZ?oc=5",
+  "titre": "Greece’s Eurovision 2027 Selection to Go Ahead Despite Tender Uncertainty - GreekReporter.com",
+  "acheteur": "GreekReporter.com",
+  "pays": "",
+  "publie": "2026-12-18",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkltN3hhUEpZUDNBaF83R2FEMl9iQ0I0b1NHeENRSHlLcDc0akxFdV9PT3NXOENNcEU3UDNsa3huSHRyZjdKcU5kSkR1Y0FyZDFncmt0RnFiQTZhSFpaX0w3MUMtMHJNVkw5dmZqNnluTEo3d01lMkVHalljN3otcG1aUDdPV3NpSVNZ?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : host broadcaster tender"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-18"
+ },
+ {
   "score": 3,
   "id": "Find a Tender (UK):120351-2026",
   "source": "Find a Tender (UK)",
@@ -132,28 +153,7 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "RM6347.2 Transport Technology is the second successive Framework in the Transport Technology open framework series. This open framework series went live with RM6347 Transport Technology (OCID number: ocds-h6vhtk-04ec9e) in October 2025. It is now reopening to enable new suppliers to join.  \nRM6347.2",
-  "vu_le": "2026-12-18"
- },
- {
-  "score": 0,
-  "id": "Presse:https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkltN3hhUEpZUDNBaF83R2FEMl9iQ0I0b1NHeENRSHlLcDc0akxFdV9PT3NXOENNcEU3UDNsa3huSHRyZjdKcU5kSkR1Y0FyZDFncmt0RnFiQTZhSFpaX0w3MUMtMHJNVkw5dmZqNnluTEo3d01lMkVHalljN3otcG1aUDdPV3NpSVNZ?oc=5",
-  "source": "Presse",
-  "ref": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkltN3hhUEpZUDNBaF83R2FEMl9iQ0I0b1NHeENRSHlLcDc0akxFdV9PT3NXOENNcEU3UDNsa3huSHRyZjdKcU5kSkR1Y0FyZDFncmt0RnFiQTZhSFpaX0w3MUMtMHJNVkw5dmZqNnluTEo3d01lMkVHalljN3otcG1aUDdPV3NpSVNZ?oc=5",
-  "titre": "Greece’s Eurovision 2027 Selection to Go Ahead Despite Tender Uncertainty - GreekReporter.com",
-  "acheteur": "GreekReporter.com",
-  "pays": "",
-  "publie": "2026-12-18",
-  "date_limite": "",
-  "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkltN3hhUEpZUDNBaF83R2FEMl9iQ0I0b1NHeENRSHlLcDc0akxFdV9PT3NXOENNcEU3UDNsa3huSHRyZjdKcU5kSkR1Y0FyZDFncmt0RnFiQTZhSFpaX0w3MUMtMHJNVkw5dmZqNnluTEo3d01lMkVHalljN3otcG1aUDdPV3NpSVNZ?oc=5",
-  "type": "Article",
-  "cpv": [],
-  "pourquoi": [
-   "recherche : host broadcaster tender"
-  ],
-  "comptes": [],
-  "nature": "signal",
-  "resume": "",
-  "vu_le": "2026-12-18"
+  "vu_le": "2026-12-19"
  },
  {
   "score": 3,
@@ -274,7 +274,7 @@
   "comptes": [],
   "nature": "rfp",
   "resume": "",
-  "vu_le": "2026-12-18"
+  "vu_le": "2026-12-19"
  },
  {
   "score": 3,
@@ -982,6 +982,29 @@
   "nature": "rfp",
   "resume": "The BBC has established an open framework agreement for systems integration and installation which covers a wide range of areas including solution design, equipment supply and installation, software integration, workflows, configuration and installation, testing and handover.\nThe scope of the framew",
   "vu_le": "2026-12-09"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMiT0FVX3lxTE5za1FFVGhFSG9jeFRPZnJ2TDZZOWxGdlZCU3kyS3otQ2ZXOXhNLTh6VXBWcmg1c2ROazV0dEJoajBDejF6Ri1DTmFWU2ZPU28?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5za1FFVGhFSG9jeFRPZnJ2TDZZOWxGdlZCU3kyS3otQ2ZXOXhNLTh6VXBWcmg1c2ROazV0dEJoajBDejF6Ri1DTmFWU2ZPU28?oc=5",
+  "titre": "beIN Sports raises Ligue 1 TV rights bid to near Disney+'s €280m offer - 懂球帝",
+  "acheteur": "懂球帝",
+  "pays": "",
+  "publie": "2026-12-07",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5za1FFVGhFSG9jeFRPZnJ2TDZZOWxGdlZCU3kyS3otQ2ZXOXhNLTh6VXBWcmg1c2ROazV0dEJoajBDejF6Ri1DTmFWU2ZPU28?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : beIN tender broadcast"
+  ],
+  "comptes": [
+   "Disney"
+  ],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-19"
  },
  {
   "score": 3,
@@ -3103,6 +3126,27 @@
   "nature": "signal",
   "resume": "",
   "vu_le": "2026-12-15"
+ },
+ {
+  "score": 0,
+  "id": "Presse:https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVFfbXoxR0poa01yVTRTNDF3V3VCaFJ4VVE1b3hldkE0bVFvWFhJUjdLbzdBdXNYVm1aVnhLRmtVUXM5VWlDa3NOMzI1TFliNXdnUXhVZzJmNmpHVE9LNGpuLURjb3BBTzhpSnRGcWVCV1dKYTJ6QkJDWHBMNW1YUTQ2emI1aUJVUmFydE9TRVNTY3VoVW9QRlFncmliWmdhSFpoLXNn?oc=5",
+  "source": "Presse",
+  "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVFfbXoxR0poa01yVTRTNDF3V3VCaFJ4VVE1b3hldkE0bVFvWFhJUjdLbzdBdXNYVm1aVnhLRmtVUXM5VWlDa3NOMzI1TFliNXdnUXhVZzJmNmpHVE9LNGpuLURjb3BBTzhpSnRGcWVCV1dKYTJ6QkJDWHBMNW1YUTQ2emI1aUJVUmFydE9TRVNTY3VoVW9QRlFncmliWmdhSFpoLXNn?oc=5",
+  "titre": "BeIN wins Super Lig rights with $342m bid, split between lira and dollars - Sportcal",
+  "acheteur": "Sportcal",
+  "pays": "",
+  "publie": "2026-11-30",
+  "date_limite": "",
+  "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVFfbXoxR0poa01yVTRTNDF3V3VCaFJ4VVE1b3hldkE0bVFvWFhJUjdLbzdBdXNYVm1aVnhLRmtVUXM5VWlDa3NOMzI1TFliNXdnUXhVZzJmNmpHVE9LNGpuLURjb3BBTzhpSnRGcWVCV1dKYTJ6QkJDWHBMNW1YUTQ2emI1aUJVUmFydE9TRVNTY3VoVW9QRlFncmliWmdhSFpoLXNn?oc=5",
+  "type": "Article",
+  "cpv": [],
+  "pourquoi": [
+   "recherche : beIN tender broadcast"
+  ],
+  "comptes": [],
+  "nature": "signal",
+  "resume": "",
+  "vu_le": "2026-12-19"
  },
  {
   "score": 0,
